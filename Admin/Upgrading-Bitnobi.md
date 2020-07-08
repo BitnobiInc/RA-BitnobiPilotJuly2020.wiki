@@ -1,6 +1,7 @@
 ### 1. Backup Bitnobi
-Change to the directory where Bitnobi is installed. In our Azure VM creation example, this was `/datadrive/bitnobi`. It is recommended that you backup the current state of Bitnobi just to be safe:
+Change to the directory where Bitnobi is installed (e.g. `!/ra-bitnobi`). It is recommended that you backup the current state of Bitnobi just to be safe:
 ```
+./stop-compose.sh
 sudo ./backup-bitnobi.sh
 ```
 This will create a new xxx.tar.gz file in your backup directory.
@@ -10,9 +11,9 @@ This will create a new xxx.tar.gz file in your backup directory.
 
 ### 3. Run Migration
 
-If your Bitnobi installation does not have a `migrate-bitnobi-be.sh` command, extract it from the `bitnobi-backend` image:
+If your Bitnobi installation does not have a `migrate-bitnobi-be.sh` command, extract it from the `ra-bitnobi-backend` image:
 ```
-docker run --name temp-container-name bitnobi-backend /bin/true
+docker run --name temp-container-name ra-bitnobi-backend /bin/true
 docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/migrate-bitnobi-be.sh .
 docker rm temp-container-name
 ```
@@ -40,6 +41,6 @@ Note that the migrations test if an action is needed before performing it. Runni
 ### 4. Start Bitnobi
 Restart the Bitnobi processes in the usual way:
 ```
-./start-all.sh
+./start-compose.sh
 ```
 Go to the logs directory and examine the server-out.log file. The start of this file should show a successful connection to MongoDB, and a vault status of "sealed":false. There should be no error messages.
