@@ -73,8 +73,8 @@ docker image tag pvytas/bitnobi-mongodb bitnobi-mongodb
 Go to your home directory and extract the Bitnobi scripts from the bitnobi-backend  docker image by temporarily mounting a container:
 ```
 cd ~
-docker run --name temp-container-name bitnobi-backend /bin/true
-docker cp temp-container-name:/home/Bitnobi-V1/hostScripts bitnobi
+docker run --name temp-container-name ra-bitnobi-backend /bin/true
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts ra-bitnobi
 docker rm temp-container-name
 ```
 
