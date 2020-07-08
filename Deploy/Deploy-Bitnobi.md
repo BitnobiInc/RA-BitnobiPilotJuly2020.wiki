@@ -78,20 +78,22 @@ docker cp temp-container-name:/home/Bitnobi-V1/hostScripts bitnobi
 docker rm temp-container-name
 ```
 
-These extracted scripts externalize the storage of MongoDB data, Jupyter notebooks, log files and backup directory. There is one-time initialization phase during deployment after which the `start-compose.sh` and `stop-conpose.sh` scripts can be used to start and stop Bitnobi.
-
-The initialization is done by the following sequence of commands
+These extracted scripts externalize the storage of MongoDB data, Jupyter notebooks, log files and backup directory. 
+Before starting Bitnobi the first time, the following initialization commands must be run:
 ```
 cd bitnobi
 ./setup-host.sh
-./email-init-env.sh
+./init-email.sh
+./init-synthesis-url.sh
 ./init-mongodb.sh
 ./init-bitnobi-be.sh
 ```
-The initialization will create files in the `config` subdirectory. The `bitnobi_env.list` file is used to set the environment variables for the bitnobi backend container during startup.
+The initialization will create files in the `config` subdirectory. The `bitnobi_env.list` file is created to set the environment variables for the bitnobi backend container during startup.
 
 Bitnobi's "forgot password" function needs to email a reset link to a user, and so Bitnobi needs access to an email host.
-Note that if you plan to install Bitnobi into a cloud environments like AWS, it will likely block the anonymous SMTP port 25 and you may be required to use an authenticated email service such as SendGrid. (TBD add instructions for AWS SES)
+Note that if you plan to install Bitnobi into a cloud environments like AWS, it will likely block the anonymous SMTP port 25 and you may be required to use an authenticated email service such as SendGrid. (TBD add instructions for AWS SES).
+
+You are now ready to start Bitnobi.
 
 ### 6. Start Bitnobi Processes
 Once you have started Bitnobi (`./start-compose.sh`), you can use the `docker stats` command to verify that all the
