@@ -7,7 +7,21 @@ sudo ./backup-bitnobi.sh
 This will create a new xxx.tar.gz file in your backup directory.
 
 ### 2. Pull updated docker images
-
+Login to the dockerhub repository using your assigned userid/password and then pull the following images to your server.
+```
+docker login
+docker pull pvytas/ra-bitnobi-backend
+docker pull pvytas/ra-bitnobi-frontend
+docker pull pvytas/bitnobi-jupyter
+docker pull pvytas/bitnobi-mongodb
+```
+The pull requests can take a few minutes to complete. Once they are available use the following docker commands to give them an alternative set of tags:
+```
+docker image tag pvytas/ra-bitnobi-backend ra-bitnobi-backend
+docker image tag pvytas/ra-bitnobi-frontend ra-bitnobi-frontend
+docker image tag pvytas/bitnobi-jupyter bitnobi-jupyter
+docker image tag pvytas/bitnobi-mongodb bitnobi-mongodb
+```
 
 ### 3. Run Migration
 
