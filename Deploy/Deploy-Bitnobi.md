@@ -81,7 +81,7 @@ docker rm temp-container-name
 These extracted scripts externalize the storage of MongoDB data, Jupyter notebooks, log files and backup directory. 
 Before starting Bitnobi the first time, the following initialization commands must be run:
 ```
-cd bitnobi
+cd ra-bitnobi
 ./setup-host.sh
 ./init-email.sh
 ./init-synthesis-url.sh
