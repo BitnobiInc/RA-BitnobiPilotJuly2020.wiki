@@ -1,6 +1,6 @@
 If you have a signed SSL certificate from a Certificate Authority that you wish to use with Bitnobi, you need take some extra steps after deploying Bitnobi. 
 
-The example below uses certificates obtained from letsencrypt. Instructions for obtaining letsencrypt for an Azure VM are [[here|Create letsencrypt cert on Azure VM]]. If you are using a certificate from a different CA, you should update the paths for the location of your certificate and key.
+The example below uses certificates obtained from letsencrypt. Instructions for obtaining letsencrypt for an AWS VM are [[here|Create letsencrypt cert on AWS VM]]. If you are using a certificate from a different CA, you should update the paths for the location of your certificate and key.
 
 Please use `SSH` (`PuTTY` command in Windows) to log into your Bitnobi server.
 
@@ -13,7 +13,7 @@ cd ~/ra-bitnobi
 
 ### 2. Modify Bitnobi docker compose file.
 
-Go to the directory in which you installed bitnobi and use a text editor edit the file `docker-compose-bitnobi.yml`. Go to the `ra-bitnobi-frontend` section and uncomment the two lines to mount the certificates. Substitute your FQDN for `synthesis.replica-analytics.com`. If your certificate and key are not from letsencrypt, then use your certificate and key path:
+Go to the directory in which you installed Bitnobi and use a text editor edit the file `docker-compose-bitnobi.yml`. Go to the `ra-bitnobi-frontend` section and uncomment the two lines to mount the certificates. Substitute your FQDN for `synthesis.replica-analytics.com`. If your certificate and key are not from letsencrypt, then use your certificate and key path:
 
 ```
 ra-bitnobi-frontend:
