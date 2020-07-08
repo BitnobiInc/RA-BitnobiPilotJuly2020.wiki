@@ -55,5 +55,5 @@ Here are instructions launch PuTTY on your Windows laptop and set up an entry fo
 * Go to Category > Session and save settings.
 * click `Open` to connect to your new AWS VM
 
-Now you can continue with the Bitnobi deployment instructions in the [[Deploy Bitnobi (default)]] page and then the [[Deploy Bitnobi (w CA signed cert)]] page.
+Now you can continue with the Bitnobi deployment instructions in the [[Deploy Bitnobi]] page and then the [[Deploy CA signed cert]] page.
 
