@@ -2,7 +2,7 @@ By default, Bitnobi is bundled with a self-signed certificate to support HTTPS a
 
 Log into the server and open a terminal window for the following steps. 
 
-### 0. Verify that Docker is installed
+### 1. Verify that Docker is installed
 
 Bitnobi is distributed as docker images and so docker community edition must be installed on your target server. To test if docker is installed type the command `docker -v` and it should return something like:
 ```
@@ -41,7 +41,7 @@ These were extracted from the following links:
 * https://docs.docker.com/install/linux/docker-ce/ubuntu/ 
 * https://docs.docker.com/install/linux/linux-postinstall/#manage-docker-as-a-non-root-user
 
-### 1. Obtain Bitnobi Docker Images
+### 2. Obtain Bitnobi Docker Images
 Login to the dockerhub repository using your assigned userid/password and then pull the following images to your server.
 ```
 docker login
@@ -58,7 +58,7 @@ docker image tag pvytas/bitnobi-jupyter bitnobi-jupyter
 docker image tag pvytas/bitnobi-mongodb bitnobi-mongodb
 ```
 
-### 2. Deploy and Initialize Bitnobi
+### 3. Deploy and Initialize Bitnobi
 
 Go to your home directory and extract the Bitnobi scripts from the bitnobi-backend  docker image by temporarily mounting a container:
 ```
@@ -85,12 +85,12 @@ Note that if you plan to install Bitnobi into a cloud environments like AWS, it 
 
 You are now ready to start Bitnobi.
 
-### 3. Start Bitnobi Processes
+### 4. Start Bitnobi Processes
 Once you have started Bitnobi (`./start-compose.sh`), you can use the `docker stats` command to verify that all the
 containers are running.
 
-### 4. Open Bitnobi UI
+### 5. Open Bitnobi UI
 Now open a Chrome browser and navigate to `https://<server name>:443`. This should open the Bitnobi main page. Please note that because you are using a self-signed certificate the browser will generate warnings the first time that you access the Bitnobi site.
 
-### 5. Create Admin User
+### 6. Create Admin User
 The first user to sign up to Bitnobi will become the `admin` user. Please sign up now and define a username and password for the admin user.
