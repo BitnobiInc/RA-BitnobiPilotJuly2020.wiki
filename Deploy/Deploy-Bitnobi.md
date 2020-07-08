@@ -41,17 +41,7 @@ These were extracted from the following links:
 * https://docs.docker.com/install/linux/docker-ce/ubuntu/ 
 * https://docs.docker.com/install/linux/linux-postinstall/#manage-docker-as-a-non-root-user
 
-
-### 1. Remove Old Bitnobi Deployment
-If you have a previously installed Bitnobi containers and images you need to remove them prior to installing a new ones.
-The docker command `docker ps -a` will list which containers are present and `docker images` will list the images loaded on the server.
-
-The following commands will remove the existing bitnobi containers and images:
-```
-...tbd
-```
-
-### 2. Obtain Bitnobi Docker Images
+### 1. Obtain Bitnobi Docker Images
 Login to the dockerhub repository using your assigned userid/password and then pull the following images to your server.
 ```
 docker login
@@ -68,7 +58,7 @@ docker image tag pvytas/bitnobi-jupyter bitnobi-jupyter
 docker image tag pvytas/bitnobi-mongodb bitnobi-mongodb
 ```
 
-### 3. Deploy and Initialize Bitnobi
+### 2. Deploy and Initialize Bitnobi
 
 Go to your home directory and extract the Bitnobi scripts from the bitnobi-backend  docker image by temporarily mounting a container:
 ```
@@ -95,12 +85,12 @@ Note that if you plan to install Bitnobi into a cloud environments like AWS, it 
 
 You are now ready to start Bitnobi.
 
-### 6. Start Bitnobi Processes
+### 3. Start Bitnobi Processes
 Once you have started Bitnobi (`./start-compose.sh`), you can use the `docker stats` command to verify that all the
 containers are running.
 
-### 7. Open Bitnobi UI
+### 4. Open Bitnobi UI
 Now open a Chrome browser and navigate to `https://<server name>:443`. This should open the Bitnobi main page. Please note that because you are using a self-signed certificate the browser will generate warnings the first time that you access the Bitnobi site.
 
-### 9. Create Admin User
+### 5. Create Admin User
 The first user to sign up to Bitnobi will become the `admin` user. Please sign up now and define a username and password for the admin user.
