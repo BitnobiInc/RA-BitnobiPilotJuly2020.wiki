@@ -8,6 +8,5 @@
 # Software Prerequisites
 * Ubuntu 18.04 preferred as a base Operating System.
 * Docker CE. Bitnobi is distributed as docker images and so docker community edition must be installed on your target server. Docker installation instructions can be found at https://docs.docker.com/install/linux/docker-ce/ubuntu/ .
-* make sure no other server processes is using port 3000.
-* (optional) access to an SMTP email server. Bitnobi needs to send an email for `forgot password` requests. Instructions for installing a simple SMTP service on ubuntu can be found at https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-postfix-as-a-send-only-smtp-server-on-ubuntu-16-04.
+* make sure no other server processes is using port 443 (HTTPS).
 * (optional) Certificate signed by a CA authority for the domain name being used by the Bitnobi server. Default deployment uses a self-signed certificate.
