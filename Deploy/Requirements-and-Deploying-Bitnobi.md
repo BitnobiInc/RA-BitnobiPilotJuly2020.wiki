@@ -2,8 +2,7 @@
 * assumes light evaluation use by a few users.
 * minimum of 2 CPU cores, 8GB RAM, 80GB disk space. Can be a VM.
 * static IP address or fixed domain name.
-* port 3000 must be opened to the network (e.g. via `iptables`). Bitnobi UI uses these ports. If you are running Bitnobi in a VM, you may need to also set up "Port Forwarding" for this port.
-* instructions for creating an Azure VM for a Bitnobi Pilot can be found [[here|Create Initial Azure VM]]
+* port 443 and 8888 must be opened to the network (e.g. via `iptables`). Bitnobi UI uses these ports. If you are running Bitnobi in a VM, you may need to also set up "Port Forwarding" for this port.
 
 # Software Prerequisites
 * Ubuntu 18.04 preferred as a base Operating System.
