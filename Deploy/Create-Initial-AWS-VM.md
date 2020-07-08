@@ -26,10 +26,9 @@ Press the `Add tags` button to go to the next step. Nothing to add here.
 ### 5. Networking:
 Press the `Configure Security Group` button. By default it enables SSH to access the VM.
 Press the `Add rules` button to create Inbound Port rules for the following ports:
-* port 3000 (Bitnobi Web UI)
 * port 8888 (Jupyter notebooks)
 * port 80 (HTTP port) for getting letencrypt certificate.
-* port 443 (HTTPS port) for getting letencrypt certificate.
+* port 443 (HTTPS port - Bitnobi Web UI) 
 
 ### 6. Launching VM
 * Press the `Create new key pair` button and enter a name (e.g. bitnobi_aws_demo) for the key pair.
