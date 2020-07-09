@@ -69,28 +69,26 @@ docker rm temp-container-name
 ```
 
 These extracted scripts externalize the storage of MongoDB data, Jupyter notebooks, log files and backup directory. 
-Before starting Bitnobi the first time, the following initialization commands must be run:
+Before starting Bitnobi the first time you must initialize it. This script will prompt you for details for:
+* an email delivery service (used for the "forgot password" functionality), 
+* URL for the Replica Synthesis service
+* password to be used for the MongoDB database
+
 ```
 cd ra-bitnobi
-./setup-host.sh
-./init-email.sh
-./init-synthesis-url.sh
-./init-mongodb.sh
-./init-bitnobi-be.sh
+./init.sh
 ```
-The initialization will create files in the `config` subdirectory. The `bitnobi_env.list` file is created to set the environment variables for the bitnobi backend container during startup.
-
-Bitnobi's "forgot password" function needs to email a reset link to a user, and so Bitnobi needs access to an email host.
-Note that if you plan to install Bitnobi into a cloud environments like AWS, it will likely block the anonymous SMTP port 25 and you may be required to use an authenticated email service such as SendGrid. (TBD add instructions for AWS SES).
-
-You are now ready to start Bitnobi.
+The initialization will create files in the `config` subdirectory. The `bitnobi_env.list` file is created to set the environment variables for the Bitnobi backend container during startup.
 
 ### 4. Start Bitnobi Processes
-Once you have started Bitnobi (`./start-compose.sh`), you can use the `docker stats` command to verify that all the
-containers are running.
+Start Bitnobi process with the following command:
+```
+./start.sh
+```
+You can use the `docker stats` command to verify that all the containers are running.
 
 ### 5. Open Bitnobi UI
-Now open a Chrome browser and navigate to `https://<server name>:443`. This should open the Bitnobi main page. Please note that because you are using a self-signed certificate the browser will generate warnings the first time that you access the Bitnobi site.
+Now open a Chrome browser and navigate to `https://<server name>/`. This should open the Bitnobi main page. Please note that because you are using a self-signed certificate the browser will generate warnings the first time that you access the Bitnobi site.
 
 ### 6. Create Admin User
 The first user to sign up to Bitnobi will become the `admin` user. Please sign up now and define a username and password for the admin user.
