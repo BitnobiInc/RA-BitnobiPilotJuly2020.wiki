@@ -68,8 +68,7 @@ docker cp temp-container-name:/home/Bitnobi-V1/hostScripts ra-bitnobi
 docker rm temp-container-name
 ```
 
-These extracted scripts externalize the storage of MongoDB data, Jupyter notebooks, log files and backup directory. 
-Before starting Bitnobi the first time you must initialize it. This script will prompt you for details for:
+Before starting Bitnobi the first time you must run an initialization script to create additional subdirectories and initialize services. This script will prompt you for details for:
 * an email delivery service (used for the "forgot password" functionality), 
 * URL for the Replica Synthesis service
 * password to be used for the MongoDB database
