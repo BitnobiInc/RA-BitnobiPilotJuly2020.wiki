@@ -89,6 +89,7 @@ cd
 rm -rf ra-bitnobi-v0.5.5
 ```
 * rewrote the Workflow Canvas Importer to allow selecting column datatypes.
+* Data Transfer (download) of .CSV creates filename of <export name><export description>.csv in your browser downloads directory.
 * External directory restructured. migration required when moving from previous version by running `./migrate-bitnobi-be.sh`
 
 ***
