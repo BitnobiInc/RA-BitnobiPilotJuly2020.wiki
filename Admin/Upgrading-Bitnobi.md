@@ -33,7 +33,7 @@ docker image tag pvytas/ra-bitnobi-frontend ra-bitnobi-frontend
 ```
 
 ### 4. Run Migration if Needed
-Check the [Release Log](#release-log) at the end of this page to see if the migration command is needed for this update and if any additional scripts need to be replace.
+Check the [Release Log](#release-log) at the end of this page to see if the migration needed for this update and if any additional scripts need to be replaced. It is OK to skip versions (e.g. upgrade from BE v0.5.4 to v0.5.6) but it any of the intermediate versions have migration steps you will need to apply them.
 
 To run the migration command:
 ```
