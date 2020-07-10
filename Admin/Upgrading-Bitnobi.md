@@ -1,7 +1,7 @@
 ### 1. Record your Bitnobi Version Numbers.
 If you already have Bitnobi deployed, upgrading to a new version with minor changes should only require stopping Bitnobi, pullin in new docker images and staring it again.
 
-Every once in a while a new Bitnobi version may have structural changes in the backend image that require some migration steps. These listed in the Release Log at the bottom of this page keyed by version number.
+Every once in a while a new Bitnobi version may have structural changes in the backend image that require some migration steps. These listed in the  [Release Log](#release-log) at the bottom of this page keyed by version number.
 
 Retreive the version numbers your Bitnobi to see if a migration step is required after upgrading your Bitnobi images.
 The steps are:
@@ -21,24 +21,19 @@ sudo ./backup-bitnobi.sh
 This will create a new xxx.tar.gz file in your backup directory.
 
 ### 3. Pull updated docker images
-Login to the dockerhub repository using your assigned userid/password and then pull the following images to your server.
+Login to the dockerhub repository using your assigned userid/password and then pull the desired image version to your server. The bitnobi-jupter and bitnobi-mongodb images do not need to be replaced, check [Release Log](#release-log) to confirm.
 ```
 docker login
 docker pull pvytas/ra-bitnobi-backend
-docker pull pvytas/ra-bitnobi-frontend
-docker pull pvytas/bitnobi-jupyter
-docker pull pvytas/bitnobi-mongodb
-```
-The pull requests can take a few minutes to complete. Once they are available use the following docker commands to give them an alternative set of tags:
-```
+docker rmi ra-bitnobi-backend
 docker image tag pvytas/ra-bitnobi-backend ra-bitnobi-backend
+docker pull pvytas/ra-bitnobi-frontend
+docker rmi ra-bitnobi-frontend
 docker image tag pvytas/ra-bitnobi-frontend ra-bitnobi-frontend
-docker image tag pvytas/bitnobi-jupyter bitnobi-jupyter
-docker image tag pvytas/bitnobi-mongodb bitnobi-mongodb
 ```
 
 ### 4. Run Migration if Needed
-Check the Migration Appendix section at the end of this page to see if the migration command is needed for this update and if any additional scripts need to be replace.
+Check the [Release Log](#release-log) at the end of this page to see if the migration command is needed for this update and if any additional scripts need to be replace.
 
 To run the migration command:
 ```
@@ -72,12 +67,24 @@ Go to the logs directory and examine the server-out.log file. The start of this 
 The release are summarized below based on build date:
 
 **Friday July 10, 2020; FE 0.3.5; BE 0.5.6**
+* bitnobi-jupyter and bitnobi-mongodb images unchanged
 * New query builder for Workflow Canvas Select element. Added logic for AND and OR
 * Hiding enterprise Bitnobi features not needed for Replica Analytics
 * Improved horizontal scrolling in Preview pane
 
 **Wednesday July 8, 2020; FE 0.3.4; BE 0.5.5**
-* fixed and streamlined deployment scripts
+* fixed and streamlined deployment scripts. Prior to migration delete old .sh scripts and replace with new versions:
+```
+cd
+docker run --name temp-container-name ra-bitnobi-backend /bin/true
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts ra-bitnobi-v0.5.5
+docker rm temp-container-name
+cd ~/ra-bitnobi
+rm *.sh
+cp ../ra-bitnobi-v0.5.5/*.sh .
+cd
+rm -rf ra-bitnobi-v0.5.5
+```
 * rewrote the Workflow Canvas Importer to allow selecting column datatypes.
 * External directory restructured. migration required when moving from previous version by running `./migrate-bitnobi-be.sh`
 
