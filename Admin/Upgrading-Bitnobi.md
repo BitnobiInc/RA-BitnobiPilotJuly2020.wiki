@@ -3,7 +3,7 @@ If you already have Bitnobi deployed, upgrading to a new version with minor chan
 
 Every once in a while a new Bitnobi version may have structural changes in the backend image that require some migration steps. These are listed in the  [Release Log](#release-log) at the bottom of this page keyed by build date and version number.
 
-Retreive the version numbers your Bitnobi to see if a migration step is required after upgrading your Bitnobi images.
+Retreive the version numbers your Bitnobi to see if a migration step will be required after upgrading your Bitnobi images.
 The steps are:
 * Log into your Bitnobi UI as any user.
 * Click on the user icon in the upper right hand corner of the UI and select `About App`. This will pop up a dialog box.
