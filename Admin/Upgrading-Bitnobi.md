@@ -64,7 +64,7 @@ Restart the Bitnobi processes in the usual way:
 Go to the logs directory and examine the server-out.log file. The start of this file should show a successful connection to MongoDB, and a vault status of "sealed":false. There should be no error messages.
 
 # Release Log
-The release are summarized below based on build date:
+The releases are summarized below based on build date:
 
 **Friday July 10, 2020; FE 0.3.5; BE 0.5.6**
 * bitnobi-jupyter and bitnobi-mongodb images unchanged
