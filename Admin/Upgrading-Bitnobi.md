@@ -9,7 +9,7 @@ The steps are:
 * Click on the user icon in the upper right hand corner of the UI and select `About App`. This will pop up a dialog box.
 * Record the build date, Frontend version number (e.g. 0.2.3) and Backend version number (e.g. 0.5.6)
 
-Log (e.g. via SSH) into the server hosting Bitnobi,open a terminal window change to the directory where Bitnobi is installed (e.g. `~/ra-bitnobi`) for the following steps.
+For the following steps use SSH to log into the server hosting Bitnobi, open a terminal window and change to the directory where Bitnobi is installed (e.g. `~/ra-bitnobi`) 
 
 ### 2. Backup Bitnobi
 
