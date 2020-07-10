@@ -77,6 +77,9 @@ The release are summarized below based on build date:
 * Improved horizontal scrolling in Preview pane
 
 **Wednesday July 8, 2020; FE 0.3.4; BE 0.5.5**
+* fixed and streamlined deployment scripts
+* rewrote the Workflow Canvas Importer to allow selecting column datatypes.
+* External directory restructured. migration required when moving from previous version by running `./migrate-bitnobi-be.sh`
 
 **Friday June 22, 2020; FE 0.3.2; BE 0.5.4**
 * Initial build customized for Replica Analytics for live demo on June 24, 2020.
