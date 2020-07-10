@@ -1,12 +1,26 @@
-### 1. Backup Bitnobi
-Change to the directory where Bitnobi is installed (e.g. `!/ra-bitnobi`). It is recommended that you backup the current state of Bitnobi just to be safe:
+### 1. Record your Bitnobi Version Numbers.
+If you already have Bitnobi deployed, upgrading to a new version with minor changes should only require stopping Bitnobi, pullin in new docker images and staring it again.
+
+Every once in a while a new Bitnobi version may have structural changes that require some migration steps. These listed in the Release Appendix at the bottom of this page keyed by version number.
+
+Retreive the version numbers your Bitnobi to see if a migration step is required after upgrading your Bitnobi images.
+The steps are:
+* Log into your Bitnobi UI as any user.
+* Click on the user icon in the upper right hand corner of the UI and select `About App`. This will pop up a dialog box.
+* Record the Frontend version number (e.g. 0.2.3) and Backend version number (e.g. 0.5.6)
+
+Log (e.g. via SSH) into the server hosting Bitnobi,open a terminal window change to the directory where Bitnobi is installed (e.g. `~/ra-bitnobi`) for the following steps.
+
+### 2. Backup Bitnobi
+
+It is recommended that you backup the current state of Bitnobi just to be safe:
 ```
-./stop-compose.sh
+./stop.sh
 sudo ./backup-bitnobi.sh
 ```
 This will create a new xxx.tar.gz file in your backup directory.
 
-### 2. Pull updated docker images
+### 3. Pull updated docker images
 Login to the dockerhub repository using your assigned userid/password and then pull the following images to your server.
 ```
 docker login
@@ -23,19 +37,14 @@ docker image tag pvytas/bitnobi-jupyter bitnobi-jupyter
 docker image tag pvytas/bitnobi-mongodb bitnobi-mongodb
 ```
 
-### 3. Run Migration
+### 4. Run Migration if Needed
+Check the Migration Appendix section at the end of this page to see if the migration command is needed for this update and if any additional scripts need to be replace.
 
-If your Bitnobi installation does not have a `migrate-bitnobi-be.sh` command, extract it from the `ra-bitnobi-backend` image:
-```
-docker run --name temp-container-name ra-bitnobi-backend /bin/true
-docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/migrate-bitnobi-be.sh .
-docker rm temp-container-name
-```
-Now run the migration command:
+To run the migration command:
 ```
 ./migrate-bitnobi-be.sh
 ```
-Verify that migration was successful by printing out the log files:
+Verify that migration was successful by looking at the log files:
 ```
 more logs/migration-error.log
 more logs/migration-out.log
@@ -52,9 +61,9 @@ info: ====================================================================
 ```
 Note that the migrations test if an action is needed before performing it. Running the migration a second time will have no effect.
 
-### 4. Start Bitnobi
+### 5. Start Bitnobi
 Restart the Bitnobi processes in the usual way:
 ```
-./start-compose.sh
+./start.sh
 ```
 Go to the logs directory and examine the server-out.log file. The start of this file should show a successful connection to MongoDB, and a vault status of "sealed":false. There should be no error messages.
