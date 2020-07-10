@@ -72,6 +72,8 @@ The release are summarized below based on build date:
 * Hiding enterprise Bitnobi features not needed for Replica Analytics
 * Improved horizontal scrolling in Preview pane
 
+***
+
 **Wednesday July 8, 2020; FE 0.3.4; BE 0.5.5**
 * bitnobi-jupyter and bitnobi-mongodb images unchanged
 * fixed and streamlined deployment scripts. Prior to migration delete old `.sh` scripts and replace with new versions:
@@ -88,6 +90,8 @@ rm -rf ra-bitnobi-v0.5.5
 ```
 * rewrote the Workflow Canvas Importer to allow selecting column datatypes.
 * External directory restructured. migration required when moving from previous version by running `./migrate-bitnobi-be.sh`
+
+***
 
 **Friday June 22, 2020; FE 0.3.2; BE 0.5.4**
 * Initial build customized for Replica Analytics for live demo on June 24, 2020.
