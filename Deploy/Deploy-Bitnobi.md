@@ -1,3 +1,5 @@
+These instructions are for first time installation of Bitnobi. If you already have Bitnobi installed and want to upgrade to a new version refer to the page [[Upgrading Bitnobi]] in the Administration section.
+
 By default, Bitnobi is bundled with a self-signed certificate to support HTTPS and this page describes the deployment steps with the bundled certificate. Self-signed certificates will generate browser warnings the first time that a user connects to your Bitnobi site. If you have a CA signed certificate and wish to use it instead, please see [[this section|Deploy CA signed cert]] after completing the deployment steps below.
 
 Log into the server and open a terminal window for the following steps. 
