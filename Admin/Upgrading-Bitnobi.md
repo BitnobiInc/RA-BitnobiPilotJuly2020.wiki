@@ -1,7 +1,7 @@
 ### 1. Record your Bitnobi Version Numbers.
 If you already have Bitnobi deployed, upgrading to a new version with minor changes should only require stopping Bitnobi, pullin in new docker images and staring it again.
 
-Every once in a while a new Bitnobi version may have structural changes that require some migration steps. These listed in the Release Appendix at the bottom of this page keyed by version number.
+Every once in a while a new Bitnobi version may have structural changes that require some migration steps. These listed in the Release Log at the bottom of this page keyed by version number.
 
 Retreive the version numbers your Bitnobi to see if a migration step is required after upgrading your Bitnobi images.
 The steps are:
@@ -67,3 +67,18 @@ Restart the Bitnobi processes in the usual way:
 ./start.sh
 ```
 Go to the logs directory and examine the server-out.log file. The start of this file should show a successful connection to MongoDB, and a vault status of "sealed":false. There should be no error messages.
+
+### Release Log
+The release are summarized below based on build date:
+
+**Friday July 10, 2020; FE 0.3.5; BE 0.5.6**
+* New query builder for Workflow Canvas Select element. Added logic for AND and OR
+* Hiding enterprise Bitnobi features not needed for Replica Analytics
+* Improved horizontal scrolling in Preview pane
+
+**Wednesday July 8, 2020; FE 0.3.4; BE 0.5.5**
+
+**Friday June 22, 2020; FE 0.3.2; BE 0.5.4**
+* Initial build customized for Replica Analytics for live demo on June 24, 2020.
+
+
