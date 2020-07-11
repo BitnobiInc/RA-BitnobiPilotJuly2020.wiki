@@ -10,13 +10,13 @@ Some limitation of the current implementation:
 
 ### Backup
 1. Open a terminal session on your Bitnobi server (e.g. through SSH) and navigate to the main bitnobi directory (e.g. ~/ra-bitnobi).
-2. Halt the bitnobi process using the command `./stop-compose.sh` and wait for all of them to stop
+2. Halt the bitnobi process using the command `./stop.sh` and wait for all of them to stop
 3. run `./backup-bitnobi.sh`. This will create a .tar.gz file in the `backup` directory under your main bitnobi directory. The current date and time will be part of the backup name. For example running `./backup-bitnobi.sh` on Febrary 13 at 15:39 would generate a file named `backup-20200213_1539.tar.gz`.
-4. restart the Bitnobi containers by running the `./start-compose.sh` command in the main Bitnobi directory.
+4. restart the Bitnobi containers by running the `./start.sh` command in the main Bitnobi directory.
 
 ### Restore a backup from the same server
 1. Open a terminal session on your Bitnobi server (e.g. through SSH) and navigate to the main bitnobi directory (e.g. ~/ra-bitnobi).
-2. Halt the bitnobi process using the command `./stop-compose.sh` and wait for all of them to stop
+2. Halt the bitnobi process using the command `./stop.sh` and wait for all of them to stop
 3. run `sudo ./restore-bitnobi.sh  <backup-file-path>` substituting the path to the Bitnobi backup file you wish to restore. This will over-write the following files and folders:
 ```
   common.sh
@@ -29,7 +29,7 @@ Some limitation of the current implementation:
   uploads
   vault
 ```
-4. restart the Bitnobi containers by running the `./start-compose.sh` command in the main Bitnobi directory.
+4. restart the Bitnobi containers by running the `./start.sh` command in the main Bitnobi directory.
 4. go to the logs directory and examine the `server-out.log` file. The start of this file should show a successful connection to MongoDB, and a vault status of "sealed":false. There should be no error messages.
 
 ### Restore a backup from a different server
@@ -50,7 +50,7 @@ Some limitation of the current implementation:
   vault
 ```
 5. If necessary, use a text editor to fix up the `common.sh` file and `docker-compose-bitnobi.yml` for the desired Bitnobi image names, . Also edit the `config/bitnobi_env.list` file to correct the email server or service key, as well as the MAILER_FROM address.
-6. restart the Bitnobi containers by running the `./start-compose.sh` command in the main Bitnobi directory.
+6. restart the Bitnobi containers by running the `./start.sh` command in the main Bitnobi directory.
 7. go to the logs directory and examine the `server-out.log` file. The start of this file should show a successful connection to MongoDB, and a vault status of "sealed":false. There should be no error messages.
 
 
