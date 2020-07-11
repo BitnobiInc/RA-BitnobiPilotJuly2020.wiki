@@ -1,5 +1,9 @@
 The releases are summarized below based on build date. Unless otherwise noted, docker images for `bitnobi-jupyter` and `bitnobi-mongodb` remain unchanged.
 
+To check the build version of Bitnobi that you are currently using:
+* Log into your Bitnobi UI as any user.
+* Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details.
+
 ***
 
 **Friday July 10, 2020; FE 0.3.5; BE 0.5.6**
