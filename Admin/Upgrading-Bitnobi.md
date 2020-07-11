@@ -1,5 +1,5 @@
 ### 1. Record your Bitnobi Version Numbers.
-If you already have Bitnobi deployed, upgrading to a new version with minor changes should only require stopping Bitnobi, pulling in new docker images and staring it again.
+If you already have Bitnobi deployed, upgrading to a new version with minor changes should only require stopping Bitnobi, pulling in new docker images and starting Bitnobi again.
 
 Every once in a while a new Bitnobi version may have structural changes in the backend image that require some migration steps. These are listed in the  [Change Log](#change-log) wiki page keyed by build date and version number.
 
