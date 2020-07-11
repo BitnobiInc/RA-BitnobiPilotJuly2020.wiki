@@ -8,7 +8,7 @@ Use `SSH` (`PuTTY` command in Windows) to log into your Bitnobi server for the f
 Use the `docker ps -a` command to see if the Bitnobi processes are running. If so, you will need to halt them with the command:
 ```
 cd ~/ra-bitnobi
-./stop-compose.sh
+./stop.sh
 ```
 
 ### 2. Modify Bitnobi docker compose file.
@@ -35,6 +35,6 @@ ra-bitnobi-frontend:
 ```
 
 ### 3. Start Bitnobi
-Use the `./start-compose.sh` command to start Bitnobi.
+Use the `./start.sh` command to start Bitnobi.
 
 Next use the `docker ps -a` command to verify that the `bitnobi-frontend` container was started successfully, then use Chrome to open the Bitnobi URL (e.g. https://synthesis.replica-analytics.com/). The Chrome browser should display the "lock" icon to the left of the address bar.
