@@ -1,5 +1,7 @@
 The releases are summarized below based on build date:
 
+***
+
 **Friday July 10, 2020; FE 0.3.5; BE 0.5.6**
 * bitnobi-jupyter and bitnobi-mongodb images unchanged
 * New query builder for Workflow Canvas Select element. Added logic for AND and OR
