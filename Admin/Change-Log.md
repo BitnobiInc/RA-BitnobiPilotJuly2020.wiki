@@ -12,6 +12,7 @@ The releases are summarized below based on build date. Unless otherwise noted, d
 **Wednesday July 8, 2020; FE 0.3.4; BE 0.5.5**
 * the Workflow Canvas Importer element was rewritten to allow selecting column datatypes.
 * Data Transfer (download) of .CSV modified to create file with the name `<export name><export description>.csv` in your browser downloads directory.
+* customized "forgot password" email template to replace reference of "Bitnobi" with "Replica".
 * fixed and streamlined deployment scripts. Prior to migration delete old `.sh` scripts and replace with new versions:
 ```
 cd
