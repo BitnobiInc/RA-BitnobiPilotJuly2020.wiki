@@ -19,18 +19,13 @@ Below is a summary of the element types. Clicking on the element name will jump 
 |**Datasources**| | provides ways of getting data|
 | |[Audit Log](#audit-log)| records timestamped Bitnobi events |
 | |[Datasource](#datasource) |uses result set from the last run of the specified workflow. |
-| |[ExternalDS](#externalds) |access result set from a remote Bitnobi server. |
 | |[Importer](#importer) | allows user to upload a .csv or .json file to use as a datasource |
 | |[Jupyter](#jupyter) | uses output of a Jupyter Notebooks session as a datasource. |
 | |[SQL](#sql)| allows specifying an external SQL database and query to use as a datasource|
 | |[Workflow](#workflow) |runs the specified workflow and uses its result set |
 | **Operations**|  | elements in a workflow that modify data|
 | |[Alter](#alter)| allows renaming fields and changing field datatype|
-| |[Custom Query](#custom-query)| allows user to create a Javascript function to modify the row contents or create new columns. |
-| |[Data Mover](#data-mover) |moves temporary data from a remote Bitnobi server to the current server. |
-| |[Group](#group)| group rows that have the same values into summary rows and perform an aggregation on one of the columns.|
 | |[Join](#join)| combines two data flows based on the common columns in the two flows (like a SQL inner join)|
-| |[MapReduce](#mapreduce)| a data processing paradigm for condensing large volumes of data into useful aggregated results. |
 | |[Script](#script)| allows the user to create a Python or R function to modify the row contents or create new rows. |
 | |[Select](#select)| allows filtering out columns and/or filtering rows based on matching conditions (where clause)|
 | |[Union](#union) |concatenates two data sets with the same schema (like SQL Union). |
@@ -54,19 +49,10 @@ Below are more details for each of the element types.
 * the properties pane displays a drop-down list of workflow names with result sets available to you. 
 Only those results where the a policy matches your user attributes will appear in this list.
 
-## ExternalDS
-* access a result set from a remote Bitnobi server
-* in the properties of this element, there is an 'Open Input Setting' button that pops up a dialog box to allow selecting a remote bitnobi server. You can then press the "Search" button to get a list of available result sets on that server in the "Available Data" pane, or enter a query string to match specific names. Pressing the "->" button beside a result set will select it as an input, then press "Save".
-* note that your user attributes are sent to the remote bitnobi server these are applied against its the policies on that server to determine which result sets are accessible to you. Only the result sets accessible to you will appear in the "Available Data" pane.
-* when you press the "Apply" button for this element, it will fetch a preview of the data from the remote bitnobi server.
-* when another operations element is linked to an ExternalDS, that element will be executed on the remote bitnobi server hosting the result set and any intermediate data will remain on the remote server.
-* entries in the "Select Remote Source" list must be defined by a Bitnobi administrator using the "Network Management > Bitnobi Servers" page.
-
 ## Importer
 * allows uploading an external data file to Bitnobi to use a a datasource.
 * supports comma separated values (.csv) files and JSON (.json) format files.
-* all columns are set to a "string" datatype, so it may be necessary to use the `Alter` element to 
-change the datatype for numeric columns, especially if you plan to use this column in the "Where Condition" clause of a `Select` element.
+* automatically detects column data type but allows the user to over ride the data type.
 
 
 ## SQL
@@ -84,30 +70,6 @@ change the datatype for numeric columns, especially if you plan to use this colu
 * allows changing the names of columns in the data flow
 * allows changing column datatypes. Some of the datasources may import numeric columns as a "string" datatype which can cause unexpected behaviour in a Select Where clause. 
 
-## Custom Query
-* allows writing Javascript code to modify the row contents or create new columns. 
-* in the properties of this element, there is an 'edit' button that pops up a Javascript editor
-* the `Main Code` tab of the editor allows entering Javascript that is executed once for each row of input data. The pre-defined object `row` contains the input data. The object returned by this code becomes a row of output data.
-* here is an example of code that creates a new column "Full Name" from existing column values "first" and "last":
-```
-    row['Full Name'] = row['first'] + ' '+ row['last'];
-    return row;
-```
-* the `Initialize` tab of the editor allows entering Javascript that is executed once prior to the code in `Main Code`. The pre-defined object `Map` can be used to initialize data to be made available to code running `Main Code`. The `Map` variable persists between each row execution by `Main Code` and so can be used to aggregate results or generate counters.
-* Javascript has fairly powerful [string manipulation functions](https://www.digitalocean.com/community/tutorials/how-to-index-split-and-manipulate-strings-in-javascript) as well as [math operators](https://www.digitalocean.com/community/tutorials/how-to-do-math-in-javascript-with-operators).
-* if a column contains free-form text, string matching can be used to count the occurrence of keywords and generate sentiment-analysis type data.
-
-## Data Mover
-* moves temporary data from a remote Bitnobi server to your local Bitnobi server.
-* a chain of workflow elements attached to an ExternalDS are all executed on the remote Bitnobi server. Once a Data Mover is added to the chain, the data flow after this point will execute on the local Bitnobi server.
-* typically a Data Mover element is placed before a Join or Union element to allow merging data across servers. 
-
-## Group
-* groups rows that have the same values into summary rows, and do some statistic on each group. For example "find the number of customers in each country". An aggregate function (max, min, sum, avg) is applied against a specific numeric column to generate statistics. 
-* in the properties pane, select the columns that you wish to group by, then an aggregation function and the numeric column to aggregate. The "count" function does not aggregate a column, it just counts the number of entries in each group.
-* for example if you have a dataset listing customers along with a country column, then you can find the number of customers in each country if you GroupBy "Country" and select the aggregation function "count", the result will be a dataset with the columns "Country" and "count". 
-* If you have a dataset listing customer transactions with columns for "timestamp", "product", "Customer name", "amount", you can find the average sale per customer by doing a GroupBy "Customer name", select aggregation function "avg" and field "amount".
-
 ## Join
 * takes two data flow inputs and generates an output that is an "inner join" of the two data sets.
 * in the properties pane, select the column from each data input that will be used as common columns for the join.
@@ -119,24 +81,6 @@ status-id,status-text
 ```
 Then the join operation choosing "status-id" as the common column will produce an output like input 1 but with an extra column "status-text" containing "inactive" wherever "status-id" is 0 and "active" wherever "status-id" is 1.
 * note that both inputs to a Join element must be on the same Bitnobi server. A Data Mover is required to move the data flow from an ExternalDS to the local server prior to a Join.
-
-## MapReduce
-* in the properties of this element, there is an 'edit' button that pops up the MapReduce editor. There are two main editing panes - for the Map function and for the Reduce function. Both execute Javascript code.
-* the Map function is invoked once per row and typically ends by emitting a (key, value) pair using the syntax:
-```
-emit(this.data['columnName'], value);
-```
-where `columnName` is the name of a column in the dataset and `value` is some calculated value.
-* The Reduce operations are executed after all the Map operations are complete. The Reduce function is invoked once per emitted key and is passed the variables `key` and `values`. The `values` contains an array of values that were emitted for one particular key. An aggregation function is typically done on the values and then returned.
-* The MapReduce operation returns a data set containing 2 columns - an "id" column that contains the key values and a "value" column that is the result of the Reduce operation on the value. For example if we have an input dataset that has a "first name" column and use the Map function:
-```
-    emit(this.data['first name'], 1);
-```
-followed by a Reduce function like:
-```
-    return values.length;
-```
-This will result in a data set with the "id" column listing a first name and the "value" column containing the number of times that first name was in the input dataset.
 
 ## Script
 * allows writing a Python or R function to modify the data flow. 
