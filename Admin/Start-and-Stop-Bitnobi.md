@@ -12,7 +12,7 @@ fa6c5f736c45        bitnobi-jupyter       "/bin/bash -c 'nohup…"   16 hours ag
 ```
 
 2. In the terminal session on your Bitnobi server navigate to the main bitnobi directory (e.g. ~/ra-bitnobi).
-3. run the `./stop-compose.sh` command
+3. run the `./stop.sh` command
 4. After a few seconds type `docker ps -a` to list the docker containers. This should no longer show any bitnobi containers.
 
 # Starting Bitnobi
