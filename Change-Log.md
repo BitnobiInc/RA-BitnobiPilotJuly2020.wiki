@@ -1,0 +1,34 @@
+The releases are summarized below based on build date:
+
+**Friday July 10, 2020; FE 0.3.5; BE 0.5.6**
+* bitnobi-jupyter and bitnobi-mongodb images unchanged
+* New query builder for Workflow Canvas Select element. Added logic for AND and OR
+* Hiding enterprise Bitnobi features not needed for Replica Analytics
+* Improved horizontal scrolling in Preview pane
+
+***
+
+**Wednesday July 8, 2020; FE 0.3.4; BE 0.5.5**
+* bitnobi-jupyter and bitnobi-mongodb images unchanged
+* fixed and streamlined deployment scripts. Prior to migration delete old `.sh` scripts and replace with new versions:
+```
+cd
+docker run --name temp-container-name ra-bitnobi-backend /bin/true
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts ra-bitnobi-v0.5.5
+docker rm temp-container-name
+cd ~/ra-bitnobi
+rm *.sh
+cp ../ra-bitnobi-v0.5.5/*.sh .
+cd
+rm -rf ra-bitnobi-v0.5.5
+```
+* rewrote the Workflow Canvas Importer to allow selecting column datatypes.
+* Data Transfer (download) of .CSV creates filename of <export name><export description>.csv in your browser downloads directory.
+* External directory restructured. migration required when moving from previous version by running `./migrate-bitnobi-be.sh`
+
+***
+
+**Friday June 22, 2020; FE 0.3.2; BE 0.5.4**
+* Initial build customized for Replica Analytics for live demo on June 24, 2020.
+
+
