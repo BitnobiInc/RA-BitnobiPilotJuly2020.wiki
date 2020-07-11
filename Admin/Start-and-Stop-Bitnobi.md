@@ -18,7 +18,7 @@ fa6c5f736c45        bitnobi-jupyter       "/bin/bash -c 'nohup…"   16 hours ag
 # Starting Bitnobi
 1. Open a terminal session on the server and run the `docker ps -a` command to verify that none of the Bitnobi containers are running.
 2. In the terminal session on your Bitnobi server navigate to the main bitnobi directory (e.g. ~/ra-bitnobi).
-3. run the `./start-compose.sh` command
+3. run the `./start.sh` command
 4. After a few seconds type `docker ps -a` to list the docker containers. This should display something like:
 ```
 $ docker ps -a
