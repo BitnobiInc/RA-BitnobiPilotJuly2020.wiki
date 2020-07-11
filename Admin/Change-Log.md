@@ -5,7 +5,7 @@ The releases are summarized below based on build date. Unless otherwise noted, d
 **Friday July 10, 2020; FE 0.3.5; BE 0.5.6**
 * Workflow Canvas Select element extended with a new query builder. Added logic for AND and OR grouping as well an IN and NOT IN operations.
 * Hid enterprise Bitnobi features not needed for Replica Analytics to simplify the user experience.
-* Improved horizontal scrolling in Preview pane
+* Improved horizontal scrolling in Preview pane and set minimum column width to 15 characters.
 
 ***
 
