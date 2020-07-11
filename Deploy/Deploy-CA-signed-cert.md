@@ -2,7 +2,7 @@ If you have a signed SSL certificate from a Certificate Authority that you wish 
 
 The example below uses certificates obtained from letsencrypt. Instructions for obtaining letsencrypt for an AWS VM are [[here|Create letsencrypt cert on AWS VM]]. If you are using a certificate from a different CA, you should update the paths for the location of your certificate and key.
 
-Please use `SSH` (`PuTTY` command in Windows) to log into your Bitnobi server.
+Use `SSH` (`PuTTY` command in Windows) to log into your Bitnobi server for the following steps.
 
 ### 1. Stop Bitnobi
 Use the `docker ps -a` command to see if the Bitnobi processes are running. If so, you will need to halt them with the command:
