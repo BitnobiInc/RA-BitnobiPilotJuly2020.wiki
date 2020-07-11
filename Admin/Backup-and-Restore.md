@@ -36,7 +36,7 @@ Some limitation of the current implementation:
 1. If Bitnobi has not been installed on the target server, then proceed with the normal deployment instructions.
 2. Tranfer a copy the desired backup.xxx.tar.gz file to the target Bitnobi server (e.g. into /tmp).
 3. Open a terminal session on your Bitnobi server (e.g. through SSH) and navigate to the main bitnobi directory (e.g. ~/ra-bitnobi).
-4. Make copies of the `docker-compose-bitnobi.yml` and `config/bitnobi_env.list` files (e.g. naming the copies `docker-compose-bitnobi.yml.bak` and `bitnobi_env.list.bak`). The restore operation will exactly replicate the original Bitnobi configuration, but your target server likely is using a different Bitnobi image names, different email server, different MAILER_FROM address. The .bak files can act as your reference to adjust the Bitnobi configuration.
+4. Make copies of the `docker-compose-bitnobi.yml` and `config/bitnobi_env.list` files (e.g. naming the copies `docker-compose-bitnobi.yml.bak` and `bitnobi_env.list.bak`). The restore operation will exactly replicate the original Bitnobi configuration, but your target server might be using a different Bitnobi image names, different email server, different MAILER_FROM address, different CA certificate, different port numbers, etc. The .bak files can act as your reference to adjust the Bitnobi configuration.
 4. run `sudo ./restore-bitnobi.sh  <backup-file-path>` substituting the path to the Bitnobi backup file you wish to restore. This will halt all Bitnobi containers and over-write the following files and folders:
 ```
  common.sh
@@ -49,7 +49,7 @@ Some limitation of the current implementation:
   uploads
   vault
 ```
-5. If necessary, use a text editor to fix up the `common.sh` file and `docker-compose-bitnobi.yml` for the desired Bitnobi image names, . Also edit the `config/bitnobi_env.list` file to correct the email server or service key, as well as the MAILER_FROM address.
+5. If necessary, use a text editor to fix up the `common.sh` file and `docker-compose-bitnobi.yml` to adjust Bitnobi image names, CA certificate, port numbers, etc. Also edit the `config/bitnobi_env.list` file to correct the email server or service key, as well as the MAILER_FROM address, replica-synthesis URL, etc.
 6. restart the Bitnobi containers by running the `./start.sh` command in the main Bitnobi directory.
 7. go to the logs directory and examine the `server-out.log` file. The start of this file should show a successful connection to MongoDB, and a vault status of "sealed":false. There should be no error messages.
 
