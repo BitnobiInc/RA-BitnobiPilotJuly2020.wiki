@@ -1,7 +1,7 @@
 ### 1. Record your Bitnobi Version Numbers.
 If you already have Bitnobi deployed, upgrading to a new version with minor changes should only require stopping Bitnobi, pulling in new docker images and starting Bitnobi again.
 
-Every once in a while a new Bitnobi version may have structural changes in the backend image that require some migration steps. These are listed in the  [Change Log](#change-log) wiki page keyed by build date and version number.
+Every once in a while a new Bitnobi version may have structural changes in the backend image that require some migration steps. These are listed in the  [[Change Log]] wiki page keyed by build date and version number.
 
 Retrieve the version numbers of your current Bitnobi deployment to see if a migration step will be required after upgrading your Bitnobi images.
 The steps are:
@@ -21,7 +21,7 @@ sudo ./backup-bitnobi.sh
 This will create a new xxx.tar.gz file in your backup directory.
 
 ### 3. Pull updated docker images
-Login to the dockerhub repository using your assigned userid/password and then pull the desired image version to your server. The bitnobi-jupter and bitnobi-mongodb images rarely need to be replaced, but check [Change Log](#change-log) to confirm.
+Login to the dockerhub repository using your assigned userid/password and then pull the desired image version to your server. The bitnobi-jupter and bitnobi-mongodb images rarely need to be replaced, but check the [[Change Log]] to confirm.
 ```
 docker login
 docker pull pvytas/ra-bitnobi-backend
@@ -33,7 +33,7 @@ docker image tag pvytas/ra-bitnobi-frontend ra-bitnobi-frontend
 ```
 
 ### 4. Run Migration if Needed
-Check the [Change Log](#change-log) at the end of this page to see if the migration needed for this update and if any additional scripts need to be replaced. It is OK to skip versions (e.g. upgrade from BE v0.5.4 to v0.5.6) but it any of the intermediate versions have migration steps you will need to apply them.
+Check the [[Change Log]] wiki page to see if the migration needed for this update and if any additional scripts need to be replaced. It is OK to skip versions (e.g. upgrade from BE v0.5.4 to v0.5.6) but it any of the intermediate versions have migration steps you will need to apply them.
 
 To run the migration command:
 ```
