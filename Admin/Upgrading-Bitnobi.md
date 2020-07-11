@@ -1,9 +1,9 @@
 ### 1. Record your Bitnobi Version Numbers.
 If you already have Bitnobi deployed, upgrading to a new version with minor changes should only require stopping Bitnobi, pulling in new docker images and staring it again.
 
-Every once in a while a new Bitnobi version may have structural changes in the backend image that require some migration steps. These are listed in the  [Release Log](#release-log) at the bottom of this page keyed by build date and version number.
+Every once in a while a new Bitnobi version may have structural changes in the backend image that require some migration steps. These are listed in the  [Change Log](#change-log) wiki page keyed by build date and version number.
 
-Retreive the version numbers your Bitnobi to see if a migration step will be required after upgrading your Bitnobi images.
+Retrieve the version numbers of your current Bitnobi deployment to see if a migration step will be required after upgrading your Bitnobi images.
 The steps are:
 * Log into your Bitnobi UI as any user.
 * Click on the user icon in the upper right hand corner of the UI and select `About App`. This will pop up a dialog box.
@@ -21,7 +21,7 @@ sudo ./backup-bitnobi.sh
 This will create a new xxx.tar.gz file in your backup directory.
 
 ### 3. Pull updated docker images
-Login to the dockerhub repository using your assigned userid/password and then pull the desired image version to your server. The bitnobi-jupter and bitnobi-mongodb images rarely need to be replaced, but check [Release Log](#release-log) to confirm.
+Login to the dockerhub repository using your assigned userid/password and then pull the desired image version to your server. The bitnobi-jupter and bitnobi-mongodb images rarely need to be replaced, but check [Change Log](#change-log) to confirm.
 ```
 docker login
 docker pull pvytas/ra-bitnobi-backend
@@ -33,7 +33,7 @@ docker image tag pvytas/ra-bitnobi-frontend ra-bitnobi-frontend
 ```
 
 ### 4. Run Migration if Needed
-Check the [Release Log](#release-log) at the end of this page to see if the migration needed for this update and if any additional scripts need to be replaced. It is OK to skip versions (e.g. upgrade from BE v0.5.4 to v0.5.6) but it any of the intermediate versions have migration steps you will need to apply them.
+Check the [Change Log](#change-log) at the end of this page to see if the migration needed for this update and if any additional scripts need to be replaced. It is OK to skip versions (e.g. upgrade from BE v0.5.4 to v0.5.6) but it any of the intermediate versions have migration steps you will need to apply them.
 
 To run the migration command:
 ```
@@ -62,39 +62,3 @@ Restart the Bitnobi processes in the usual way:
 ./start.sh
 ```
 Go to the logs directory and examine the server-out.log file. The start of this file should show a successful connection to MongoDB, and a vault status of "sealed":false. There should be no error messages.
-
-# Release Log
-The releases are summarized below based on build date:
-
-**Friday July 10, 2020; FE 0.3.5; BE 0.5.6**
-* bitnobi-jupyter and bitnobi-mongodb images unchanged
-* New query builder for Workflow Canvas Select element. Added logic for AND and OR
-* Hiding enterprise Bitnobi features not needed for Replica Analytics
-* Improved horizontal scrolling in Preview pane
-
-***
-
-**Wednesday July 8, 2020; FE 0.3.4; BE 0.5.5**
-* bitnobi-jupyter and bitnobi-mongodb images unchanged
-* fixed and streamlined deployment scripts. Prior to migration delete old `.sh` scripts and replace with new versions:
-```
-cd
-docker run --name temp-container-name ra-bitnobi-backend /bin/true
-docker cp temp-container-name:/home/Bitnobi-V1/hostScripts ra-bitnobi-v0.5.5
-docker rm temp-container-name
-cd ~/ra-bitnobi
-rm *.sh
-cp ../ra-bitnobi-v0.5.5/*.sh .
-cd
-rm -rf ra-bitnobi-v0.5.5
-```
-* rewrote the Workflow Canvas Importer to allow selecting column datatypes.
-* Data Transfer (download) of .CSV creates filename of <export name><export description>.csv in your browser downloads directory.
-* External directory restructured. migration required when moving from previous version by running `./migrate-bitnobi-be.sh`
-
-***
-
-**Friday June 22, 2020; FE 0.3.2; BE 0.5.4**
-* Initial build customized for Replica Analytics for live demo on June 24, 2020.
-
-
