@@ -40,22 +40,17 @@ _What does Editor do in datasource::sql? A SQL script? To perform complex query?
 
 ***
 
-_Custom Workflow Element: Is this block solely for editing data? What language does it use? Can it perform other tasks?_
-* the Custom workflow element executes Javascript and is called once per row of data. This is convenient for composing a new column based on a manipulation of existing columns.
-
-***
-
 _Select Workflow Element: Is it possible to perform such filtering at once: filter to ARM column having values of 'A' or 'B' or 'C'?_
 * the Select where condition is restricted to a simple comparison (e.g. <, =, like). If there is a feature that you really need, please let us know and we will consider it for our product.
 
 ***
 
 _Join: Is this inner join (intersection) only?_
-* Yes, inner join only
+* Left outer join only. Internally this uses the MongoDB "$lookup()" function in a aggregation pipeline.
 
 ***
 _What is Jupyter notebook output of a workflow? I tried and couldn't export anything._
-* There is a Jupyter Notebooks docker container deployed along with Bitnobi. Exporting to Jupyter will create a .csv file in the notebook filespace. Need to open the Jupyter notebook UI to see it and can then import the .CSV into a notebook. Jupyter is running on http port 8888 on the Bitnobi VM. 
+* There is a Jupyter Notebooks docker container deployed along with Bitnobi. Exporting to Jupyter will create a .csv file in the notebook filespace. Need to open the Jupyter notebook UI to see it and can then import the .CSV into a notebook. Jupyter notebooks use the http port 8888 on the Bitnobi VM. 
 
 ***
 _Can reports (graphs) be exported? I was able to create some graphs but didn't find out how to export them._
@@ -63,8 +58,5 @@ _Can reports (graphs) be exported? I was able to create some graphs but didn't f
 
 ***
 _Is it possible for a Bitnobi workflow to bifurcate at some point? E.g. Run two different scripts out of the same dataset._
-* A Bitnobi workflow can have exactly one result set. If you want to run two different scripts on the same datasource you must create two workflows.
+* A Bitnobi workflow can have exactly one result set. If you want to run two different scripts on the same data source you must create two workflows.
 
-***
-_In the Workflow Editor data preview, why does every column show as string?_
-* The Importer element treats all columns as string. You need to use the Alter element to change column datatype. Other datasource types (e.g. SQL) assign the proper data type automatically.
