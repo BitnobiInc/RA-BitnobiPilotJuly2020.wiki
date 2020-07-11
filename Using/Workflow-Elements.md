@@ -57,7 +57,10 @@ Only those results where the a policy matches your user attributes will appear i
 
 
 ## SQL
-* allows connecting to and querying an external MySQL database to use as a datasource
+* allows connecting to and querying an external SQL database to use as a datasource. Currently MySQL, MS SqlServer and Azure SQL Database are supported.
+* For the SQL workflow element there are two dialogs:
+  * SQL connection - defining a connection to a remote SQL server. attach a name, host, port, credentials and SQL type. Has a button for testing the connection. Once defined, this connection definition is kept for this user and can be re-used on other workflows.
+  * SQL query editor - Enter the SQL query to be executed using the specified connection. Data that is retrieved is displayed in Preview and becomes a datasource for the workflow.
 
 ## Workflow
 * executes the named workflow and uses its result set as a datasource.
