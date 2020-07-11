@@ -3,14 +3,14 @@ The releases are summarized below based on build date. Unless otherwise noted, d
 ***
 
 **Friday July 10, 2020; FE 0.3.5; BE 0.5.6**
-* Workflow Canvas Select element extended with a new query builder. Added logic for AND and OR grouping as well an IN and NOT IN operations.
+* workflow canvas Select element extended with a new query builder. Added logic for AND and OR grouping as well an IN and NOT IN operations.
 * Hid enterprise Bitnobi features not needed for Replica Analytics to simplify the user experience.
 * Improved horizontal scrolling in Preview pane and set minimum column width to 15 characters.
 
 ***
 
 **Wednesday July 8, 2020; FE 0.3.4; BE 0.5.5**
-* the Workflow Canvas Importer element was rewritten to allow selecting column datatypes.
+* the workflow canvas Importer element was rewritten to allow selecting column datatypes.
 * Data Transfer (download) of .CSV modified to create file with the name `<export name><export description>.csv` in your browser downloads directory.
 * customized "forgot password" email templates to replace all references of "Bitnobi" with "Replica".
 * fixed and streamlined deployment scripts. Prior to migration delete old `.sh` scripts and replace with new versions:
