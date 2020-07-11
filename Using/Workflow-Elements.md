@@ -53,7 +53,7 @@ Only those results where the a policy matches your user attributes will appear i
 * allows uploading an external data file to Bitnobi to use a a datasource.
 * supports comma separated values (.csv) files and JSON (.json) format files.
 * automatically detects column data type but allows the user to over ride the data type.
-* **Known Issue** Importer cannot handle .csv files with a period ('.') in the header name. Workaround is to replace periods with some other character (e.g. '-' or '_' or ' ').
+* **Known Issue:** Importer cannot handle .csv files with a period ('.') in the header name. Workaround is to replace periods with some other character (e.g. '-' or '_' or ' ').
 
 
 ## SQL
