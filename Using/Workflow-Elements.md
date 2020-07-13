@@ -20,7 +20,6 @@ Below is a summary of the element types. Clicking on the element name will jump 
 | |[Audit Log](#audit-log)| records timestamped Bitnobi events |
 | |[Datasource](#datasource) |uses result set from the last run of the specified workflow. |
 | |[Importer](#importer) | allows user to upload a .csv or .json file to use as a datasource |
-| |[Jupyter](#jupyter) | uses output of a Jupyter Notebooks session as a datasource. |
 | |[SQL](#sql)| allows specifying an external SQL database and query to use as a datasource|
 | |[Workflow](#workflow) |runs the specified workflow and uses its result set |
 | **Operations**|  | elements in a workflow that modify data|
