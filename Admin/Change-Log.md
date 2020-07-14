@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Tuesday July 14, 2020; FE 0.3.6; BE 0.5.7**
+* improved the Select workflow element query build and fixed some bugs in the previous implementation
+
+***
+
 **Friday July 10, 2020; FE 0.3.5; BE 0.5.6**
 * workflow canvas Select element extended with a new query builder. Added logic for AND and OR grouping as well an IN and NOT IN operations.
 * Hid enterprise Bitnobi features not needed for Replica Analytics to simplify the user experience.
