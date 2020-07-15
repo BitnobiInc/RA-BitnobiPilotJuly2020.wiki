@@ -6,6 +6,13 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Wednesday July 15, 2020; FE 0.3.7; BE 0.5.8**
+* Data Transfer (download) of .CSV was modified to create a file with the name `<export name>.csv` in your browser downloads directory.
+* email is sent to admin user when a new user is created.
+* fixed a defects in Workflow canvas editor that were causing preview data to not be generated (elements Alter, Datasource, Synthesis)
+
+***
+
 **Tuesday July 14, 2020; FE 0.3.6; BE 0.5.7**
 * improved the Select workflow element query build and fixed some bugs in the previous implementation
 
