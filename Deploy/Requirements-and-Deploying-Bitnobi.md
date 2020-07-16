@@ -11,4 +11,4 @@
 * (optional) Certificate signed by a CA authority for the domain name being used by the Bitnobi server. Default deployment uses a self-signed certificate.
 
 # Browser Support
-* currently on the Chrome browser is supported by Bitnobi.
+* currently only the Chrome browser is supported by Bitnobi.
