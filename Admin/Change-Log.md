@@ -32,8 +32,8 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Wednesday July 8, 2020; FE 0.3.4; BE 0.5.5**
-* the workflow canvas Importer element was rewritten to allow selecting column datatypes. If user has existing workflows using previous Importer implementation, at edit time the user will be prompted to re-import the .CSV file. This is due to restructuring of `External` directory layout.
-* Data Transfer (download) of .CSV was modified to create a file with the name `<export name><export description>.csv` in your browser downloads directory.
+* the workflow canvas Importer element was rewritten to allow selecting column datatypes. If user has existing workflows using previous Importer implementation, at edit time the user will be prompted to re-import the .CSV file. This is due to restructuring of `External` directory layout. Bitnobi-Front#704
+* Data Transfer (download) of .CSV was modified to create a file with the name `<export name><export description>.csv` in your browser downloads directory. Bitnobi-V1#583
 * customized "forgot password" email templates to replace all references of "Bitnobi" with "Replica".
 * fixed and streamlined deployment scripts. Prior to migration you must delete old `.sh` scripts and replace with new versions:
 ```
@@ -47,7 +47,7 @@ cp ../ra-bitnobi-v0.5.5/*.sh .
 cd
 rm -rf ra-bitnobi-v0.5.5
 ```
-* `External` directory restructured. migration required when moving from previous version by running `./migrate-bitnobi-be.sh`
+* `External` directory restructured. migration required when moving from previous version by running `./migrate-bitnobi-be.sh`. Bitnobi-V1#585
 
 ***
 
