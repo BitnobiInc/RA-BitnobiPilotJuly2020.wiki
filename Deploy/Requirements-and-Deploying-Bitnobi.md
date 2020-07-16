@@ -9,3 +9,6 @@
 * Docker CE. Bitnobi is distributed as docker images and so docker community edition must be installed on your target server. Docker installation instructions can be found at https://docs.docker.com/install/linux/docker-ce/ubuntu/ .
 * make sure no other server processes is using port 443 (HTTPS).
 * (optional) Certificate signed by a CA authority for the domain name being used by the Bitnobi server. Default deployment uses a self-signed certificate.
+
+# Browser Support
+* currently on the Chrome browser is supported by Bitnobi.
