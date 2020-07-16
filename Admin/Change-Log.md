@@ -9,7 +9,7 @@ To check the build version of Bitnobi that you are currently using:
 **Thursday July 16, 2020; FE 0.3.8; BE 0.5.8**
 * hide datatype in preview window, display datatype in Select dialog instead. Bitnobi-Front#878
 * Added horizontal scrolling to Preview pane. Bitnobi-Front#874
-* For Preview pane in Workflow Editor, fixed up scrolling issues in and adjusted full screen/minimize actions. Bitnobi-Front#879
+* For Preview pane in Workflow Editor, fixed up scrolling issues and adjusted full screen/minimize actions. Bitnobi-Front#879
 
 ***
 
