@@ -6,6 +6,13 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Thursday July 16, 2020; FE 0.3.8; BE 0.5.8**
+* hide datatype in preview window, display datatype in Select dialog instead. Bitnobi-Front#878
+* Added horizontal scrolling to Preview pane. Bitnobi-Front#874
+* Fixed up scrolling issues in Preview pane. Bitnobi-Front#879
+
+***
+
 **Wednesday July 15, 2020; FE 0.3.7; BE 0.5.8**
 * Data Transfer (download) of .CSV was modified to create a file with the name `<data transfer name>.csv` in your browser downloads directory. Bitnobi-V1#613
 * email is sent to admin user when a new user is created. Bitnobi-V1#612
