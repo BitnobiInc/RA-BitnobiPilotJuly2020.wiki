@@ -1,3 +1,7 @@
+
+### Browser Support
+* currently only the Chrome browser is supported by Bitnobi.
+
 ### Signup
 A new user can signup to the Bitnobi system simply by navigating to the Bitnobi home page (e.g. https://my-server-name.com/) clicking on the "Create one here" link on the login page and selecting "Sign Up" from the menu. 
 A freshly "signed up" user initially has no access to Bitnobi functions and can only update their profile and change their password and not much more. A new user needs to contact the Bitnobi "admin" user for their organization to do the following steps:
