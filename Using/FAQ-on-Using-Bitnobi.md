@@ -1,3 +1,7 @@
+_I tried using the Mozilla Firefox browser to access Bitnobi and the behaviour is different than with Chrome._
+* Bitnobi currently supports the Chrome browser only and has not been tested with Firefox. 
+
+***
 
 _I dragged some elements onto the Workflow Canvas Editor, but I cannot connect them with arrows. Why?_
 * you need to get data into the current element and press "Apply" before you can connect to the next element.
