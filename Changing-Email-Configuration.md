@@ -12,7 +12,7 @@ The environment variable settings for each email service type are described belo
 
 ## SendGrid Service
 
-Adding a line such as:
+Adding the lines:
 ```
 MAILER_FROM=bitnobi@demo.bitnobi.com
 SENDGRID_API_KEY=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
