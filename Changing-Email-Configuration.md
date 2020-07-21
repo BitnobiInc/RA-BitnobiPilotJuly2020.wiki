@@ -56,7 +56,7 @@ MAILER_PORT=25
 ```
 The MAILER_FROM value will be used to set in the From line of the email.
 
-When configuring for Unsecured SMTP, you should delete the lines containing other email env variables:
+When configuring for basic SMTP, you should delete the lines containing other email env variables:
 ```
 SMTP_USER=
 SMTP_PASSWORD=
