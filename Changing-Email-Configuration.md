@@ -6,7 +6,7 @@ Should you need to change the email settings at some later date, this can by don
 There are currently 3 main types of email services supported:
 * SendGrid service
 * secure SMTP such as that used by AWS Simple Email Service (SES)
-* unsecured SMTP such as the linux postfix service.
+* basic SMTP such as the linux postfix service.
 
 The environment variable settings for each email service type are described below.
 
@@ -47,7 +47,7 @@ When configuring for Secured SMTP, you should delete the lines for other email e
 SENDGRID_API_KEY=
 ```
 
-## Unsecured SMTP
+## Basic SMTP
 Enabling a secure SMTP configuration requires adding the following lines to the `config/bitnobi_env.list` file:
 ```
 MAILER_FROM=bitnobi@demo.bitnobi.com
