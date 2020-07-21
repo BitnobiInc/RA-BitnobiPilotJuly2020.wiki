@@ -8,9 +8,9 @@ There are currently 3 main types of email services supported:
 * secure SMTP such as that used by AWS Simple Email Service (SES)
 * unsecured SMTP such as the linux postfix service.
 
-Below we describe the environment variable settings for each email service type.
+The environment variable settings for each email service type are described below.
 
-### SendGrid Service
+## SendGrid Service
 
 Adding a line such as:
 ```
@@ -26,7 +26,7 @@ SMTP_USER=
 SMTP_PASSWORD=
 ```
 
-### Secure SMTP
+## Secure SMTP
 
 Enabling a secure SMTP configuration requires adding the following lines to the `config/bitnobi_env.list` file:
 ```
@@ -35,8 +35,24 @@ MAILER_PORT=465
 SMTP_USER=AKIAYT4TYTCIS4CHXXXX
 SMTP_PASSWORD=BGYGNs8gZJKDBJt8Hv9QDFVZJl/x7rjLcv5uPDHXXXXX
 ```
-The above example is for AWS SES. The MAILER_HOST must be obtained from your AWS SES Management Console 
+The above example is for AWS SES. The MAILER_HOST must be obtained from your AWS SES Management Console.
 
+When configuring for Secured SMTP, you should delete the lines for other email env variables:
+```
+SENDGRID_API_KEY=
+```
 
+## Unsecured SMTP
+Enabling a secure SMTP configuration requires adding the following lines to the `config/bitnobi_env.list` file:
+```
+MAILER_HOST=130.63.83.33
+MAILER_PORT=25
+```
+When configuring for Unsecured SMTP, you should delete the lines containing other email env variables:
+```
+SMTP_USER=
+SMTP_PASSWORD=
+SENDGRID_API_KEY=
+```
 
 
