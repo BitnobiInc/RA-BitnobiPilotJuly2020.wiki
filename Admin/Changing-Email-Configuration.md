@@ -53,7 +53,7 @@ SENDGRID_API_KEY=
 ```
 
 ## Basic SMTP
-Enabling a secure SMTP configuration requires adding the following lines to the `config/bitnobi_env.list` file:
+Enabling a basic SMTP configuration requires adding the following lines to the `config/bitnobi_env.list` file:
 ```
 MAILER_FROM=bitnobi@demo.bitnobi.com
 MAILER_HOST=130.63.83.33
