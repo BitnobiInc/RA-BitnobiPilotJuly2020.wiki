@@ -13,7 +13,7 @@ There are currently 3 main types of email services supported:
 
 
 The environment variables for each email service type as well as example values are described below. 
-Please substitute the values specific to your configuration to the right of the equals sign.
+Please substitute the specific values for your configuration to the right of the equals sign.
 
 ## SendGrid Service
 
