@@ -1,14 +1,19 @@
 The configuration of how Bitnobi sends email notifications is controlled through environment variables.
 During Bitnobi deployment, the init script will prompt the operator for email configuration and set the environment variables in the `config/bitnobi_env.list` file.
 
-Should you need to change the email settings at some later date, this can by done by manually editing the `config/bitnobi_env.list` file and then restarting Bitnobi.
+Should you need to change the email settings at some later date, this can by done by manually editing the `config/bitnobi_env.list` file and then restarting Bitnobi. Each line of the `config/bitnobi_env.list` file defines one environment variable and a value using the format:
+```
+ENVIRONMENT_VARIABLE=value
+```
 
 There are currently 3 main types of email services supported:
 * SendGrid service
 * secure SMTP such as that used by AWS Simple Email Service (SES)
 * basic SMTP such as the linux postfix service.
 
-The environment variable settings for each email service type are described below.
+
+The environment variables for each email service type as well as example values are described below. 
+Please substitute the values specific to your configuration to the right of the equals sign.
 
 ## SendGrid Service
 
