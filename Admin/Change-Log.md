@@ -6,6 +6,14 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Tuesday July 21, 2020; FE 0.3.9; BE 0.5.9**
+* fixed password reset link in email to use hyperlink. Bitnobi-V1#626
+* fixed typo in Select workflow element dialog 2nd step. Bitnobi-Front#894
+* error messages from Synthesis API calls relayed to Bitnobi UI. Bitnobi-Front#888
+* support AWS SES for sending email. Bitnobi-V1#590
+
+***
+
 **Thursday July 16, 2020; FE 0.3.8; BE 0.5.8**
 * hide datatype in preview window, display datatype in Select dialog instead. Bitnobi-Front#878
 * For Preview pane in Workflow Editor, fixed up scrolling issues and adjusted full screen/minimize actions. Bitnobi-Front#874, 879
