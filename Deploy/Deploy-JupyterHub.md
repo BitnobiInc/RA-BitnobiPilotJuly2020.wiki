@@ -1,5 +1,5 @@
-Bitnobi provides an interface with JupyterHub and the following instructions 
-describe how to deploy a JupyterHub and configure it to interface with Bitnobi.
+Bitnobi provides an interface with JupyterHub. 
+This page describes how to deploy a JupyterHub and configure it to interface with Bitnobi.
 
 This deployment is based on 'The Littlest JupyterHub' (TLJH) which is designed
 to support up to 100 users. 
