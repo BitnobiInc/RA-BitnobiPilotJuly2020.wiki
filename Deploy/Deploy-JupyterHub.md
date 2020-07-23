@@ -90,12 +90,12 @@ curl -L https://tljh.jupyter.org/bootstrap.py | sudo -E python3 - --admin admin
 
 Fetch configuration scripts from a GitHub repository:
 ```
-git clone https://github.com/BitnobiInc/BitnobiApr2020Pilot.git
+git clone https://github.com/BitnobiInc/RA-BitnobiPilotJuly2020.git
 ```
 
 Run the configuration script:
 ```
-cd BitnobiApr2020Pilot/JupyterHub-config
+cd RA-BitnobiPilotJuly2020/JupyterHub-config
 sudo ./bitnobi-config.sh
 ```
 This will configure JupyterHub and generate a message similar to:
