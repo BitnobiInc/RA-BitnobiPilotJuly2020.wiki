@@ -26,7 +26,7 @@ To check the build version of Bitnobi that you are currently using:
 * fixed password reset link in email to use hyperlink. Bitnobi-V1#626
 * fixed typo in Select workflow element dialog 2nd step. Bitnobi-Front#894
 * error messages from Synthesis API calls relayed to Bitnobi UI. Bitnobi-Front#888
-* support AWS SES for sending email. Bitnobi-V1#590
+* support AWS SES for sending email. Bitnobi-V1#590. Refer to the new [[Changing Email Configuration] page if changing email config for an existing deployment.
 
 ***
 
