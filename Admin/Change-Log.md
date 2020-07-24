@@ -16,6 +16,8 @@ To check the build version of Bitnobi that you are currently using:
     * BITNOBI_JUPYTER_HUB_TOKEN=as generated during JupyterHub config
   * restart Bitnobi and then create JupyterHub accounts for existing Bitnobi users by running `./migrate-bitnobi-be.sh`
 
+***
+
 **Tuesday July 21, 2020; FE 0.3.9; BE 0.5.9**
 * fixed password reset link in email to use hyperlink. Bitnobi-V1#626
 * fixed typo in Select workflow element dialog 2nd step. Bitnobi-Front#894
