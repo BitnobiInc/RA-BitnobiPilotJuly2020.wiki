@@ -70,7 +70,7 @@ curl -L https://tljh.jupyter.org/bootstrap.py | sudo -E python3 - --admin admin
 
 ### 4. Configuring TLJH for Bitnobi
 
-Fetch the configuration scripts from a docker repository:
+Fetch the configuration scripts from dockerhub:
 ```
 docker pull pvytas/bitnobi-jupyterhub-scripts
 docker run --name temp-container-name pvytas/bitnobi-jupyterhub-scripts /bin/true
