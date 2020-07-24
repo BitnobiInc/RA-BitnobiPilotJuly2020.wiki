@@ -6,9 +6,13 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
-**Thursday July 23, 2020; FE 0.3.10; BE 0.5.10**
+**Friday July 24, 2020; FE 0.3.10; BE 0.5.10**
 * error messages from Synthesis API calls relayed to Bitnobi UI. Bitnobi-Front#888
 * added parameter to specify number of rows for Synthesis workflow element
+* added new distinguishability_score parameter for Synthesis element
+* updated label "Number of Records ..." as per Replica request
+* added the Static snack bar component for error and success message within dialogs and components.
+* updated Forgot password component error handling and added debounce. Bitnobi-Front#901
 * replaced use of single-user Jupyter notebooks with JupyterHub. Bitnobi-V1#629. If upgrading from previous Bitnobi build:
   * Follow instructions in [[Deploy JupyterHub]], 
   * edit the `~ra-bitnobi/config/bitnobi_env.list` file to add environment variables:
