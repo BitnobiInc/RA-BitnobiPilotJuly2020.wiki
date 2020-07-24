@@ -6,6 +6,16 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Thursday July 23, 2020; FE 0.3.10; BE 0.5.10**
+* error messages from Synthesis API calls relayed to Bitnobi UI. Bitnobi-Front#888
+* added parameter to specify number of rows for Synthesis workflow element
+* replaced use of single-user Jupyter notebooks with JupyterHub. If upgrading from previous Bitnobi build:
+  * Follow instructions in [[Deploy JupyterHub]], 
+  * edit the `~ra-bitnobi/config/bitnobi_env.list` file to add environment variables:
+    * BITNOBI_JUPYTER_HUB_HOST=url to your JupyterHub server (e.g. https://10.29.78.17)
+    * BITNOBI_JUPYTER_HUB_TOKEN=as generated during JupyterHub config
+  * restart Bitnobi and then create JupyterHub accounts for existing Bitnobi users by running `./migrate-bitnobi-be.sh`
+
 **Tuesday July 21, 2020; FE 0.3.9; BE 0.5.9**
 * fixed password reset link in email to use hyperlink. Bitnobi-V1#626
 * fixed typo in Select workflow element dialog 2nd step. Bitnobi-Front#894
