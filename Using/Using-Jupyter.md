@@ -14,6 +14,7 @@ Each time that a new user is created in Bitnobi, a corresponding user with the s
 The new user created in Jupyter does not yet have a password. Jupyter will accept any password the first time that a new user logs in and this becomes the new password. It is recommended that as soone as you create new account in Bitnobi, to go to the Jupyter page and set the same password there.
 
 ### Changing Password
+If you change your password in Bitnobi (or use the "forgot password" feature) this will only affect the Bitnobi password. To change your Jupyter password you will need to contact the administrator to reset the password. The next time that you sign in to Jupyter it will accept any password and this then becomes the new password.
 
 ### Using JupyterLabs
 
@@ -25,5 +26,19 @@ If desired, the user can switch to a JupyterLabs IDE by replacing the 'tree' suf
 ```
 http://jupyterhost/user/pvytas/lab
 ```
+
+### Data Transfer from Bitnobi to Jupyter
+
+While logged into Bitnobi, you can transfer a workflow result set to your Jupyter workspace in the form of a CSV file. The steps are:
+* Navigate to the `Data Transfer` section,
+* Press the `Create New` button. This pops up a `Create Data Transfer` dialog,
+* in the dialog select a Data Source, enter a name and description and select the Data Transfer type as `Jupyter`, 
+* enter the destination directory name (or enter period '.' for the top directory) and file name for your data in the Jupyter workspace, then press the `Create` button.
+* this will create a new entry. To execute the data transfer press the options '...' and click on `Upload`.
+
+Now go to your Jupyter UI and you should find the files in the specified directory. 
+Should you re-run the workflow and get an new result set, you can use the existing Data Transfer entry to push a fresh copy to Jupyter.
+
+
 
 
