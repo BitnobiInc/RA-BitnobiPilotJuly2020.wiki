@@ -3,5 +3,6 @@
 - [[Backup and Restore]]
 - [[Changing Email Configuration]]
 - [[Upgrading Bitnobi]]
+- [[Changing Jupyter Password]]
 - [[Change Log]]
 
