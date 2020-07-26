@@ -51,7 +51,7 @@ These were extracted from the following links:
 
 ### 2. Obtain Jupyter Notebook Docker Images
 
-Pull the docker image for our desired jupyter notebook:
+Pull the docker image for jupyter notebooks. The Bitnobi JupyterHub configuration uses the jupyter/datascience-notebook:
 ```
 docker pull jupyter/datascience-notebook:latest
 ```
