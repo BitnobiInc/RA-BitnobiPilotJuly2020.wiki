@@ -4,6 +4,7 @@
 - [[Managing Policies, Workflows, Reports]]
 - [[Workflow Elements]]
 - [[Report Charts]]
+- [[Using Jupyter]]
 - [[Sample data files]]
 - [[FAQ on Using Bitnobi]]
 
