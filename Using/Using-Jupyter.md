@@ -1,6 +1,6 @@
 A copy JupyterHub is deployed with Bitnobi to allow multi-user access
 to Jupyter Notebooks and Jupyter Labs. 
-Each Biltnobi user has a private workspace for their Jupyter notebooks.
+Each Bitnobi user has a private workspace for their Jupyter notebooks.
  
 ### Accessing the Jupyter UI
 JupyterHub is currently deployed on a separate VM from Bitnobi and so 
