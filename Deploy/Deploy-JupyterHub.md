@@ -106,15 +106,5 @@ When we installed TLJH we specified the admin user to have the userid 'admin'. T
 Now login as "admin" and set the password.
 
 
-### 7. Using JupyterLabs
-When a user logs into the JupyterHub, by default they are directed to a Jupyter notebooks UI. The URL is something like:
-```
-http://localhost/user/pvytas/tree
-```
-If desired, the user can switch to a JupyterLabs IDE by replacing the 'tree' suffix with 'lab' in the browser address bar:
-```
-http://localhost/user/pvytas/lab
-```
-
 
 
