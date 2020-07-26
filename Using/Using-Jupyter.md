@@ -20,11 +20,11 @@ If you change your password in Bitnobi (or use the "forgot password" feature) th
 
 When a user logs into the JupyterHub, by default they are directed to a Jupyter notebooks UI. The URL is something like:
 ```
-http://jupyterhost/user/pvytas/tree
+https://jupyterhost/user/pvytas/tree
 ```
 If desired, the user can switch to a JupyterLabs IDE by replacing the 'tree' suffix with 'lab' in the browser address bar:
 ```
-http://jupyterhost/user/pvytas/lab
+https://jupyterhost/user/pvytas/lab
 ```
 
 ### Data Transfer from Bitnobi to Jupyter
