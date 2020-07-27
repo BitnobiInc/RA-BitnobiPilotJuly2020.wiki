@@ -5,7 +5,6 @@ Each Bitnobi user has a private workspace for their Jupyter notebooks.
 ### Accessing the Jupyter UI
 JupyterHub is currently deployed on a separate VM from Bitnobi and so 
 will have a different hostname from Bitnobi.
-
 Please contact your administrator to get the Jupyter URL for your organization.
 
 ### Sign In
