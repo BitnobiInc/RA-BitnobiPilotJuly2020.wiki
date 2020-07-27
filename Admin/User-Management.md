@@ -13,3 +13,4 @@ A freshly "signed up" user initially has no access to Bitnobi functions and can 
 ### Enabling, Disabling Users
 * in the "Admin" section, go to the "User Attributes Management" page,
 * click "Options" beside the target user, then select or unselect the "Enabled" checkbox
+* when a user is "disabled", Bitnobi will continue to retain all the user's workflows, policies, result sets. As soon as the user is "enabled" again all of this work is then available to the user. 
