@@ -18,7 +18,7 @@ If you change your password in Bitnobi (or use the "forgot password" feature) th
 
 ### Using JupyterLabs
 
-When a user logs into the JupyterHub, by default they are directed to a Jupyter notebooks UI. The URL is something like:
+When a user logs into the JupyterHub, by default they are directed to a Jupyter notebooks UI. For username 'pvytas' the URL is something like:
 ```
 https://jupyterhost/user/pvytas/tree
 ```
