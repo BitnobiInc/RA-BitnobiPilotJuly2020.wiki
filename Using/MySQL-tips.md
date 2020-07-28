@@ -1,3 +1,5 @@
+Here are some handy SQL snippets. Most are MySQL specific but are generic SQL.
+
 
 ### How to rename a database
 
