@@ -1,7 +1,7 @@
 Here are some handy SQL snippets. Most are MySQL specific but are generic SQL.
 
 
-### How to rename a database
+### Rename a database
 
 create the new empty database, then rename each table in turn into the new database. Deleted the old database when done.
 ```
@@ -12,6 +12,9 @@ DROP DATABASE old_db;
 
 ### List databases, tables, columns
 ```
+# show a list of databases .. generic SQL:
+show databases;
+
 # list all tables from database 'sakila':
 SELECT table_name FROM information_schema.tables WHERE table_type = 'base table' AND table_schema = 'sakila' ;
 
@@ -28,7 +31,7 @@ WHERE table_schema = 'SchemaNameHere'
   AND table_name = 'TableNameHere';
 ```
 
-### How to count number of columns in a table:
+### Count number of columns in a table:
 ```
 SELECT COUNT(*)
 FROM INFORMATION_SCHEMA.COLUMNS
