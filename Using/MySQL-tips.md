@@ -8,7 +8,7 @@ RENAME TABLE old_db.table TO new_db.table;
 DROP DATABASE old_db;
 ```
 
-### List databases and tables
+### List databases, tables, columns
 ```
 # list all tables from database 'sakila':
 SELECT table_name FROM information_schema.tables WHERE table_type = 'base table' AND table_schema = 'sakila' ;
@@ -18,6 +18,52 @@ SELECT table_schema, table_name FROM information_schema.tables WHERE table_type 
 
 # list all database names:
 SELECT schema_name FROM information_schema.schemata;
+
+# list all columns in a table:
+SELECT column_name
+FROM INFORMATION_SCHEMA.COLUMNS
+WHERE table_schema = 'SchemaNameHere'
+  AND table_name = 'TableNameHere';
 ```
 
+### How to count number of columns in a table:
+```
+SELECT COUNT(*)
+FROM INFORMATION_SCHEMA.COLUMNS
+WHERE table_schema = 'SchemaNameHere'
+  AND table_name = 'TableNameHere'
+```
 
+### Show a table definition
+```
+use <database name.;
+show create table <table name>;
+```
+
+### List the columns in a table that are not nullable
+```
+select column_name
+from information_schema.columns
+where table_schema = 'db_mediportal'
+and   table_name = 'clients_booking'
+and is_nullable = 'NO';
+```
+
+### List the columns in a table and group by is_nullable value
+```
+select is_nullable,GROUP_CONCAT(column_name) column_list
+from information_schema.columns
+where table_schema = 'SchemaNameHere'
+and   table_name = 'TableNameHere'
+group by is_nullable;
+```
+
+### How to tell if a table has changed:
+
+run the following:
+```
+SELECT rows_changed
+FROM information_schema.table_statistics
+WHERE table_schema = 'mydb' AND table_name='mytable';
+```
+This returns a number that increases with each table update, keeping track of it will allow to to detect change.
