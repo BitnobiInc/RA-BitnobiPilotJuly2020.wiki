@@ -1,4 +1,4 @@
-Here are some handy SQL snippets. Most are MySQL specific but are generic SQL.
+Here are some handy SQL snippets. Most are MySQL specific but a few are generic SQL.
 
 
 ### Rename a database
