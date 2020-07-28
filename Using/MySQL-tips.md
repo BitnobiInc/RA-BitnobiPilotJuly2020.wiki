@@ -51,8 +51,8 @@ show create table <table name>;
 ```
 select column_name
 from information_schema.columns
-where table_schema = 'db_mediportal'
-and   table_name = 'clients_booking'
+where table_schema = 'DatabaseNameHere'
+and   table_name = 'TableNameHere'
 and is_nullable = 'NO';
 ```
 
