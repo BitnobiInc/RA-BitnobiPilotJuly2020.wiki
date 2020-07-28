@@ -8,6 +8,6 @@
 - [[Sample data files]]
 - [[FAQ on Using Bitnobi]]
 - [[MySQL tips]]
-- [[SQLServer tips]]
+
 
 
