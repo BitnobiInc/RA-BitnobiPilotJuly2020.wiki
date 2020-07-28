@@ -1,4 +1,6 @@
 Here are some handy SQL snippets. Most are MySQL specific but a few are generic SQL.
+The ones starting with "Select" can be executed in a Bitnobi SQL element. 
+For the others you need to use the `mysql` command line.
 
 
 ### Rename a database
