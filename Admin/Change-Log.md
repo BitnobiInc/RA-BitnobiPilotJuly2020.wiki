@@ -11,7 +11,16 @@ To check the build version of Bitnobi that you are currently using:
 * For Synthesis element dialog changed the label Univariate Distributions to Side-By-Side, and changed the order of assessment options as requested. * Bitnobi-Front#912
 * During CSV import, if a header contains a period ('.') this get replaced with an underscore ('_') to support import into MongoDB. (Bitnobi-V1#606
 * Fixed for script element not reporting backend error. Now it correctly logs all error from stderr. Bitnobi-V1#553
-
+* Fixed nginx security configuration: Set header X-Content-Type-Options to 'nosniff' Bitnobi-V1#647; Set X-Frame-Options Header Bitnobi-V1#645. To update nginx configuration these steps are needed after upgrading:
+```
+cd ~/ra-bitnobi
+./start.sh # start Bitnobi if not running
+cd nginx/conf.d
+docker cp ra-bitnobi-backend:/home/Bitnobi-V1/hostScripts/nginx/conf.d/default.conf .
+cd ~/ra-bitnobi   # restart Bitnobi
+./stop.sh
+./start.sh
+```
 
 ***
 
