@@ -6,6 +6,15 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Tuesday July 29, 2020; FE 0.3.11; BE 0.5.11**
+* Enable scroll bar for lists inside a dialog. Bitnobi-Front#913
+* For Synthesis element dialog changed the label Univariate Distributions to Side-By-Side, and changed the order of assessment options as requested. * Bitnobi-Front#912
+* During CSV import, if a header contains a period ('.') this get replaced with an underscore ('_') to support import into MongoDB. (Bitnobi-V1#606
+* Fixed for script element not reporting backend error. Now it correctly logs all error from stderr. Bitnobi-V1#553
+
+
+***
+
 **Friday July 24, 2020; FE 0.3.10; BE 0.5.10**
 * error messages from Synthesis API calls relayed to Bitnobi UI. Bitnobi-Front#888
 * added parameter to specify number of rows for Synthesis workflow element
