@@ -10,7 +10,7 @@ A freshly "signed up" user initially has no access to Bitnobi functions and can 
 2. create a new policy that matches those user attributes if such a policy does not already exist, and
 3. if a new policy was created, use the "Admin > Policy Resources Management" function to edit and assign which resources that policy will activate. The new user will then need to sign in again to get access to assigned Bitnobi resources.
 
-### Enabling, Disabling Users
+### Enable/Disable an existing User
 * in the "Admin" section, go to the "User Attributes Management" page,
 * click "Options" beside the target user, then select or unselect the "Enabled" checkbox
 * when a user is "disabled", Bitnobi will reject that user's login requests, but continue to retain all the user's workflows, policies, result sets, etc. As soon as the user is "enabled" again all of this work is then available to the user. 
