@@ -6,7 +6,14 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
-**Tuesday July 29, 2020; FE 0.3.11; BE 0.5.11**
+**Thursday July 30, 2020; FE 0.3.12; BE 0.5.12**
+* fixed migration module that creates JupyterHub accounts for Bitnobi users to properly support connecting to JupyterHub with Self-signed certificate. Bitnobi-V1#652
+* fixed axis Y label overlapping row labels when generating a bar chart in Report-Canvas. Bitnobi-Front#914
+* Fixed alignment of icons in Admin Edit Attribute Component Bitnobi-Front#916
+
+***
+
+**Tuesday July 28, 2020; FE 0.3.11; BE 0.5.11**
 * Enable scroll bar for lists inside a dialog (e.g. source list in Data Transfer > Create New). Bitnobi-Front#913
 * For Synthesis element dialog changed the label Univariate Distributions to Side-By-Side, and changed the order of assessment options as requested. * Bitnobi-Front#912
 * During CSV import, if a header contains a period ('.') this get replaced with an underscore ('_') to support import into MongoDB. (Bitnobi-V1#606
