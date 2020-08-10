@@ -6,6 +6,13 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Tuesday August 04, 2020; FE 0.3.13; BE 0.5.13**
+* Fixed issue with Importer not indicating end-user to reapply all subsequent cells after importer file or properties are updated. Bitnobi-Front#918
+* Fixed Issue related to inconsistent regular expression for a password which was rejecting valid password. Bitnobi-V1#660
+* Added static error and success messages for the Reset password page. 
+
+***
+
 **Thursday July 30, 2020; FE 0.3.12; BE 0.5.12**
 * fixed migration module that creates JupyterHub accounts for Bitnobi users to properly support connecting to JupyterHub with Self-signed certificate. Bitnobi-V1#652
 * fixed axis Y label overlapping row labels when generating a bar chart in Report-Canvas. Bitnobi-Front#914
