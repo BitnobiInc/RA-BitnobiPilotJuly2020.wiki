@@ -11,6 +11,8 @@ To check the build version of Bitnobi that you are currently using:
 * Fixed issue of reporting of errors during Synthesis preview. Error detail is now displayed in the Preview pane instead of data.
 * Fixed issue of large dialogs in workflow editor. The middle of dialogs are now scrollable.
 
+***
+
 **Tuesday August 04, 2020; FE 0.3.13; BE 0.5.13**
 * Fixed issue with Importer not indicating end-user to reapply all subsequent cells after importer file or properties are updated. Bitnobi-Front#918
 * Fixed Issue related to inconsistent regular expression for a password which was rejecting valid password. Bitnobi-V1#660
