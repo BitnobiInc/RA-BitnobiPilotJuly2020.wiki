@@ -8,8 +8,9 @@ To check the build version of Bitnobi that you are currently using:
 
 **Friday September 25, 2020; FE 0.4.1; BE 0.6.1**
 * RA features have been merged into the latest Bitnobi code. There was major structural rework of the Bibnobi backend code and API to improve security and maintainability. The new MongoDB database structure is not compatible with previous versions of Bitnobi-RA (i.e. clean deployment only -- cannot upgrade an existing installation). We expect the database structure to remain stable for the subsequent releases this year.
-* Fixed issue of reporting of errors during Synthesis preview. Error detail is now displayed in the Preview pane instead of data.
-* Fixed issue of large dialogs in workflow editor. The middle of dialogs are now scrollable.
+* Fixed issue of reporting of errors during Synthesis preview. Error detail is now displayed in the Preview pane instead of data. [BIT-20]
+* Fixed issue of large dialogs in workflow editor. The middle of dialogs are now scrollable. [BIT-29]
+* Fixed issue of workflow palette items truncated for smaller screen sizes. [BIT-17]
 
 ***
 
