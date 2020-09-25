@@ -2,9 +2,14 @@ The releases are summarized below based on build date. Unless otherwise noted, d
 
 To check the build version of Bitnobi that you are currently using:
 * Log into your Bitnobi UI as any user.
-* Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details.
+* Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 
 ***
+
+**Friday September 25, 2020; FE 0.4.1; BE 0.6.1**
+* RA features have been merged into the latest Bitnobi code. There was major structural rework of the Bibnobi backend code and API to improve security and maintainability. The new MongoDB database structure is not compatible with previous versions of Bitnobi-RA (i.e. clean deployment only -- cannot upgrade an existing installation). We expect the database structure to remain stable for the subsequent releases this year.
+* Fixed issue of reporting of errors during Synthesis preview. Error detail is now displayed in the Preview pane instead of data.
+* Fixed issue of large dialogs in workflow editor. The middle of dialogs are now scrollable.
 
 **Tuesday August 04, 2020; FE 0.3.13; BE 0.5.13**
 * Fixed issue with Importer not indicating end-user to reapply all subsequent cells after importer file or properties are updated. Bitnobi-Front#918
