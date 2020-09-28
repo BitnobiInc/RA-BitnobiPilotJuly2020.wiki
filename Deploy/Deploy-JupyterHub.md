@@ -72,11 +72,11 @@ curl -L https://tljh.jupyter.org/bootstrap.py | sudo -E python3 - --admin admin
 
 Fetch the configuration scripts from dockerhub:
 ```
-docker pull pvytas/bitnobi-jupyterhub-scripts
-docker run --name temp-container-name pvytas/bitnobi-jupyterhub-scripts /bin/true
+docker pull bitnobico/bitnobi-jupyterhub-scripts
+docker run --name temp-container-name bitnobico/bitnobi-jupyterhub-scripts /bin/true
 docker cp temp-container-name:/home/Bitnobi-V1 bitnobi-jupyterhub-scripts
 docker rm temp-container-name
-docker rmi pvytas/bitnobi-jupyterhub-scripts
+docker rmi bitnobico/bitnobi-jupyterhub-scripts
 ```
 
 Run the configuration script:
