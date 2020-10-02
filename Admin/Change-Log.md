@@ -10,7 +10,7 @@ To check the build version of Bitnobi that you are currently using:
 * fixed issue for creating Data Transfer when a "Transfer Type" is not selected. "Create" button is now greyed out if no transfer type selected [BIT-36]
 * fixed issue with data Preview hanging when data set has 720 columns. Now partitions columns into 50 column pages and the user can step through these. The user can also supply a filter pattern to display only those columns whose name matches the pattern. [BIT-30]
 * fixed issue with Synthesis preview timing out. [BIT-31]
-* previously the Importer used the first 1000 rows in the data set for Preview data. This caused problems if the rows of interest did not happen to be in the first 1000 rows. For the fix we modified Importer workflow element to randomly sample 1000 rows of the data set. If the user is still missing some values, he/she can press the "Randomize Sample" button to generate another random sample. [BIT-35]
+* previously the Importer used the first 1000 rows in the data set for Preview data. This caused problems if the rows of interest did not happen to be in the first 1000 rows. For the fix we modified Importer workflow element to randomly sample 1000 rows of the data set. If the user is still missing some values, he/she can press the "Randomize Sample" button to generate different random sample. [BIT-35]
 
 ***
 
