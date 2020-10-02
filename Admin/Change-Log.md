@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Friday October 2, 2020; FE 0.4.2; BE 0.6.2**
+* fixed issue for creating Data Transfer when a "Transfer Type" is not selected. "Create" button is now greyed out if no transfer type selected [BIT-36]
+
+***
+
 **Friday September 25, 2020; FE 0.4.1; BE 0.6.1**
 * RA features have been merged into the latest Bitnobi code. There was major structural rework of the Bibnobi backend code and API to improve security and maintainability. The new MongoDB database structure is not compatible with previous versions of Bitnobi-RA (i.e. clean deployment only -- cannot upgrade an existing installation). We expect the database structure to remain stable for the subsequent releases this year.
 * Fixed issue of reporting of errors during Synthesis preview. Error detail is now displayed in the Preview pane instead of data. [BIT-20]
