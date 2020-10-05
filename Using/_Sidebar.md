@@ -3,6 +3,7 @@
 - [[Data sharing and Policy matching]]
 - [[Managing Policies, Workflows, Reports]]
 - [[Workflow Elements]]
+- [[Preview Data]]
 - [[Report Charts]]
 - [[Using Jupyter]]
 - [[Sample data files]]
