@@ -3,6 +3,8 @@ The purpose of preview data is to show the user some of the data set to have con
 
 Running a workflow operation on a large dataset can take a long time, but running a small subset can be done quickly, and in just a few seconds in many cases. This is why the Preview contains a small subset of the data.
 
+The Workflow Data Source elements (Importer, SQL, Data Source, Workflow) create the initial Preview data set and the subsequent Operator elements in the workflow operate on this set.
+
 ### Data coverage and Select operations
 Since the Preview operates on a small dataset, it is possible that when creating a `Select` condition that the resulting preview set does not contain any rows that match the condition.
 
