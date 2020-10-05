@@ -1,7 +1,7 @@
 
 The purpose of preview data is to show the user some of the data set to have confidence that each workflow step is doing the correct operation. The other goal is to provide the results of the workflow step quickly as possible to allow for real-time editing of the workflow.
 
-Running a workflow operation on a large dataset can take a long time, but running a small subset can be done quickly, and in just a few seconds in many cases. 
+Running a workflow operation on a large dataset can take a long time, but running a small subset can be done quickly, and in just a few seconds in many cases. This is why the Preview contains a small subset of the data.
 
 ### Data coverage and Select operations
 Since the Preview operates on a small dataset, it is possible that when creating a `Select` condition that the resulting preview set does not contain any rows that match the condition.
