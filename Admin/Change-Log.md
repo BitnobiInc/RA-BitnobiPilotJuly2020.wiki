@@ -6,6 +6,14 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Friday October 9, 2020; FE 0.4.3; BE 0.6.3**
+* reworked the Join workflow element to add more options for controlling behaviour - choosing which columns to output, choosing type of join (left outer, right outer or inner join operation). Added wiki page [[Join Element]] with Join examples
+[BIT-34]
+* elements placed on the workflow canvas automatically get a unique name (Importer, Importer - 01, Importer - 02) to reduce confusion. User can customize the name if desired.
+* fixed signup not going to signin screen if Bitnobi unable to access email
+
+***
+
 **Friday October 2, 2020; FE 0.4.2; BE 0.6.2**
 * fixed issue for creating Data Transfer when a "Transfer Type" is not selected. "Create" button is now greyed out if no transfer type selected [BIT-36]
 * fixed issue with data Preview hanging when data set has 720 columns. Now partition columns into pages of 50 columns each and the user can step through these. The user can also supply a filter pattern to display only those columns whose name matches the pattern. [BIT-30]
