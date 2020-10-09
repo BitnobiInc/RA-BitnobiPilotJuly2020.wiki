@@ -74,7 +74,7 @@ Only those results where the a policy matches your user attributes will appear i
 * allows changing column datatypes. Some of the datasources may import numeric columns as a "string" datatype which can cause unexpected behaviour in a Select Where clause. 
 
 ## Join
-* takes two data flow inputs and generates an output that is an "SQL join" of the two data sets.
+* takes two data flow inputs and generates an output that is a "SQL join" of the two data sets.
 * refer to [[Join Element]] for detailed examples.
 
 ## Script
