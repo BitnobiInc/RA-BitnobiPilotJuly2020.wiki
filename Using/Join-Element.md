@@ -5,13 +5,14 @@ Here are two data sets that we will be using to describe the Join operation: Cus
 
 Customers table:
 
-| customer_id | first_name | last_name  | email               | address                   | city            | state | zipcode |
-|-------------|------------|------------|---------------------|---------------------------|-----------------|-------|---------|
-| 1           | Fred       | Flintstone | fflintstone@usa.gov | 3200 Mt Vernon Hwy        | Mount Vernon    | VA    | 22121   |
-| 2           | Barney     | Rubble     | brubble@usa.gov     | 1250 Hancock St           | Quincy          | MA    | 2169    |
-| 3           | Wilma      | Flintstone | wflintstone@usa.gov | 931 Thomas Jefferson Pkwy | Mount Vernon    | VA    | 22121   |
-| 4           | Pebbles    | Flintstone | pflintstone@usa.gov | 11350 Constitution Hwy    | Orange          | VA    | 22960   |
-| 5           | Bam Bam    | Rubble     | bbrubble@usa.gov    | 2050 James Monroe Parkway | Charlottesville | VA    | 22902   |
+| customer_id | first_name | last_name  | email                   | address             | city    | country |
+|-------------|------------|------------|-------------------------|---------------------|---------|---------|
+| 1           | Fred       | Flintstone | fflintstone@bedrock.com | 3200 Granite Drive  | Bedrock | Pangea  |
+| 2           | Barney     | Rubble     | brubble@bedrock.com     | 1250 Hancock St     | Bedrock | Pangea  |
+| 3           | Wilma      | Flintstone | wflintstone@bedrock.com | 931 Slate St.       | Bedrock | Pangea  |
+| 4           | Pebbles    | Flintstone | pflintstone@bedrock.com | 11350 Mel Blanc Hwy | Bedrock | Pangea  |
+| 5           | Bamm-Bamm  | Rubble     | bbrubble@bedrock.com    | 2050 Rocky Road     | Bedrock | Pangea  |
+| 2           | Barney     | Astaire    | bastaire@mgm.com        | 1250 Hancock St     | Omaha   | USA     |
 
 Orders table:
 
