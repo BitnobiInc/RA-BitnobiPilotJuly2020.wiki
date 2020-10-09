@@ -4,6 +4,7 @@
 - [[Managing Policies, Workflows, Reports]]
 - [[Workflow Elements]]
 - [[Preview Data]]
+- [[Join Element]]
 - [[Report Charts]]
 - [[Using Jupyter]]
 - [[Sample data files]]
