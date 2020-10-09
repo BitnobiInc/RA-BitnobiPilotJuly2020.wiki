@@ -1,8 +1,9 @@
 The Bitnobi Join element implements the behaviour of a SQL Join operation. Below are examples of the supported Join types: Inner Join, Left Join and Right Join. 
 
 ### Input Data for Examples
-Here are two data sets that we will be using to describe the Join operation: Customers and Orders. The `customer_id` column is the “primary key” in the Customers table and “foreign key” in the Orders table:
+Here are two data sets that we will be using to describe the Join operation: Customers and Orders. The `customer_id` column is the “primary key” in the `Customers` table and “foreign key” in the `Orders` table:
 
+Customers table:
 
 | customer_id | first_name | last_name  | email               | address                   | city            | state | zipcode |
 |-------------|------------|------------|---------------------|---------------------------|-----------------|-------|---------|
@@ -12,6 +13,7 @@ Here are two data sets that we will be using to describe the Join operation: Cus
 | 4           | Pebbles    | Flintstone | pflintstone@usa.gov | 11350 Constitution Hwy    | Orange          | VA    | 22960   |
 | 5           | Bam Bam    | Rubble     | bbrubble@usa.gov    | 2050 James Monroe Parkway | Charlottesville | VA    | 22902   |
 
+Orders table:
 
 | order_id | order_date | amount  | customer_id |
 |----------|------------|---------|-------------|
