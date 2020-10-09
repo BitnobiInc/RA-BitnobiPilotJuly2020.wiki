@@ -24,7 +24,7 @@ Below is a summary of the element types. Clicking on the element name will jump 
 | |[Workflow](#workflow) |runs the specified workflow and uses its result set |
 | **Operations**|  | elements in a workflow that modify data|
 | |[Alter](#alter)| allows renaming fields and changing field datatype|
-| |[Join](#join)| combines two data flows based on the common columns in the two flows (like a SQL inner join)|
+| |[Join](#join)| combines two data flows based on the common columns in the two flows (simulates a SQL join)|
 | |[Script](#script)| allows the user to create a Python or R function to modify the row contents or create new rows. |
 | |[Select](#select)| allows filtering out columns and/or filtering rows based on matching conditions (where clause)|
 | |[Union](#union) |concatenates two data sets with the same schema (like SQL Union). |
@@ -74,16 +74,8 @@ Only those results where the a policy matches your user attributes will appear i
 * allows changing column datatypes. Some of the datasources may import numeric columns as a "string" datatype which can cause unexpected behaviour in a Select Where clause. 
 
 ## Join
-* takes two data flow inputs and generates an output that is an "inner join" of the two data sets.
-* in the properties pane, select the column from each data input that will be used as common columns for the join.
-* can also be used to perform a "lookup" function. For example lets say that input 1 has a list of names as well as a "status-id" column containing either 0 or 1. And lets say that input 2 has two columns:
-```
-status-id,status-text
-0, inactive
-1, active
-```
-Then the join operation choosing "status-id" as the common column will produce an output like input 1 but with an extra column "status-text" containing "inactive" wherever "status-id" is 0 and "active" wherever "status-id" is 1.
-* note that both inputs to a Join element must be on the same Bitnobi server. A Data Mover is required to move the data flow from an ExternalDS to the local server prior to a Join.
+* takes two data flow inputs and generates an output that is an "SQL join" of the two data sets.
+* refer to [[Join Element]] for detailed examples.
 
 ## Script
 * allows writing a Python or R function to modify the data flow. 
