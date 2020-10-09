@@ -10,7 +10,7 @@ To check the build version of Bitnobi that you are currently using:
 * reworked the Join workflow element to add more options for controlling behaviour - choosing which columns to output, choosing type of join (left outer, right outer or inner join operation). Added wiki page [[Join Element]] with Join examples
 [BIT-34]
 * elements placed on the workflow canvas automatically get a unique name (Importer, Importer - 01, Importer - 02) to reduce confusion. User can customize the name if desired.
-* fixed signup to go to signin screen if Bitnobi unable to access email
+* fixed signup to display error message then go to signin screen if Bitnobi unable to access email
 
 ***
 
