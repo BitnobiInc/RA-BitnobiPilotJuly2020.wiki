@@ -7,12 +7,12 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Friday October 16, 2020; FE 0.4.4; BE 0.6.4**
-* this build has been tested with and requires `replicasynthesis/synthesis-dev:1.7.0.dev41` and `replicasynthesis/synthesis-api-dev:1.7.0.dev26` or later version that uses an API token.
+* this build has been tested with and requires `replicasynthesis/synthesis-dev:1.7.0.dev41` and `replicasynthesis/synthesis-api-dev:1.7.0.dev26` or a later version that uses an API token.
 * fixed missing vertical scroll bars on Report Chart, DataTransfer and Workflow Data Source dialogs [BIT-11]
 * added file size limit of 25 MB for Importer upload 
 * extended about box to display Synthesis Version [BIT-40] 
 * added authentication token for replica-synthesis API calls [BIT-38]. 
-For a new deployment it will now prompt for replica-synthesis API token. If upgrading existing deployment you will need to edit the `~/ra-bitnobi/config/bitnobi_env.list` file to add a new line: `REPLICA_ANALYTICS_API_TOKEN=` followed by the token text.
+For a new deployment, the `init.sh` script now prompts for a replica-synthesis API token. If upgrading an existing deployment you will need to edit the `~/ra-bitnobi/config/bitnobi_env.list` file to add a new line: `REPLICA_ANALYTICS_API_TOKEN=` followed by the token text and then restart Bitnobi processes.
 
 ***
 
