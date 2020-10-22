@@ -3,6 +3,10 @@ The releases are summarized below based on build date. Unless otherwise noted, d
 To check the build version of Bitnobi that you are currently using:
 * Log into your Bitnobi UI as any user.
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
+***
+
+**Wednesday October 21, 2020; FE 0.4.5; BE 0.6.5**
+* The “Power BI” option is now disabled and greyed out for “Data Transfer > Edit Data Transfer > Select Data Transfer Type” dialog as well as for "Workflows > Data Transfer Type". [BIT-42]
 
 ***
 
