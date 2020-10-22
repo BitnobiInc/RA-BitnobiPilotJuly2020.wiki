@@ -7,6 +7,7 @@ To check the build version of Bitnobi that you are currently using:
 
 **Wednesday October 21, 2020; FE 0.4.5; BE 0.6.5**
 * The “Power BI” option is now disabled and greyed out for “Data Transfer > Edit Data Transfer > Select Data Transfer Type” dialog as well as for "Workflows > Data Transfer Type". [BIT-42]
+* fixed Vulnerability - Disclosed Information Leads to Account Take Over [BIT-45]
 
 ***
 
