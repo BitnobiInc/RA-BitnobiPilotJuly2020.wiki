@@ -6,7 +6,7 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Monday October 26, 2020; FE 0.4.6; BE 0.6.6**
-* Bitnobi now uses JSON Web Tokens (JWT) instead of session cookies for authentication. This fixes the vulnerability for "Session Fixation" [BIT-46]
+* Bitnobi now uses JSON Web Tokens (JWT) instead of session cookies for authentication. A new JWT is issued for each user signin. This fixes the vulnerability for "Session Fixation" [BIT-46]
 * fixed the vulnerability in reset password function [BIT-44]. Bitnobi now uses a new environment variable (APP_BASE_URL) to obtain the public Bitnobi base address (e.g. https://dell.bitnobi.com:3000). It is no longer sent in the UI during the 'forgot password' API call to prevent a nefarious user from tampering with it. A new Bitnobi deployment will now prompt for APP_BASE_URL, but if upgrading an existing deployment you will need to edit `~/ra-bitnobi/config/bitnobi_env.list` to add in a line for APP_BASE_URL. 
 * fixed the vulnerability for enumerating users via reset password [BIT-48]
 * some UI accessibility fixes
