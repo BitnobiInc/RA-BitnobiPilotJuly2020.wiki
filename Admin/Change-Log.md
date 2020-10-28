@@ -5,6 +5,11 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
+**Wednesday October 28, 2020; FE 0.4.7; BE 0.6.8**
+* fixed a defect in the Data Transfer .csv upload function accidentally introduced while merging JWT code. [BIT-54]
+
+***
+
 **Tuesday October 27, 2020; FE 0.4.6; BE 0.6.7**
 * fixed a defect in the Importer workflow element accidentally introduced while merging JWT code.
 
