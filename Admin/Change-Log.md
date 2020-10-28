@@ -8,7 +8,13 @@ To check the build version of Bitnobi that you are currently using:
 **Wednesday October 28, 2020; FE 0.4.7; BE 0.6.8**
 * fixed a defect in the Data Transfer .csv upload function accidentally introduced while merging JWT code. [BIT-54]
 * fixed Brute Force attack vulnerability [BIT-49]. Now when user attempts to log in 4 times in a row with an incorrect password, the account becomes locked out. An email is sent to the user. The admin must then enable this user again to allow login.
-
+* nginx configuration in the bitnobi-frontend container has strengthened security. If updating an existing deployment you will need to update the default.conf file with the following steps then restart ra-bitnobi:
+```
+cd ~/ra-bitnobi
+docker run --name temp-container-name ra-bitnobi-backend /bin/true
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/nginx/conf.d/default.conf  ./nginx/conf.d
+docker rm temp-container-name
+```
 ***
 
 **Tuesday October 27, 2020; FE 0.4.6; BE 0.6.7**
