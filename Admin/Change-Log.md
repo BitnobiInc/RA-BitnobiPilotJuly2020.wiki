@@ -7,6 +7,7 @@ To check the build version of Bitnobi that you are currently using:
 
 **Wednesday October 28, 2020; FE 0.4.7; BE 0.6.8**
 * fixed a defect in the Data Transfer .csv upload function accidentally introduced while merging JWT code. [BIT-54]
+* fixed Brute Force attack vulnerability [BIT-49]. Now when user attempts to log in 4 times in a row with an incorrect password, the account becomes locked out. An email is sent to the user. The admin must then enable this user again to allow login.
 
 ***
 
