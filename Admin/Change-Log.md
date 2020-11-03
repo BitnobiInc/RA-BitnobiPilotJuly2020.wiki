@@ -5,6 +5,22 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
+**Monday November 2, 2020; FE 0.4.8; BE 0.6.9**
+* fixed tab icon and text [BIT-56]
+* fixed security vulnerabilties for Remote code execution [BIT-43], Secure flag not set [BIT-51], Strict transport security not enforces [BIT-52]
+* partial fix for vulnerability Technical information disclosed [BIT-53]. Still displays server type (nginx) but blocks version number and other info.
+* fix for Users match policy test is hard to read [BIT-57]
+* security fixes require updating the nginx configuration and docker-compose file. If you are updating an existing Bitnobi deployment you need to replace these files as described below then restart Bitnobi. If you had customized these, please save a backup copy so that you can add your customizations after replacing these files.
+```
+cd ~/ra-bitnobi
+docker run --name temp-container-name ra-bitnobi-backend /bin/true
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/nginx/conf.d/default.conf  ./nginx/conf.d
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/docker-compose-bitnobi.yml  ./docker-compose-bitnobi.yml
+docker rm temp-container-name
+```
+
+***
+
 **Wednesday October 28, 2020; FE 0.4.7; BE 0.6.8**
 * fixed a defect in the Data Transfer .csv upload function accidentally introduced while merging JWT code. [BIT-54]
 * fixed Brute Force attack vulnerability [BIT-49]. Now when user attempts to log in 4 times in a row with an incorrect password, the account becomes locked out. An email is sent to the user. The admin must then enable this user again to allow login.
