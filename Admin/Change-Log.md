@@ -10,7 +10,7 @@ To check the build version of Bitnobi that you are currently using:
 * fixed security vulnerabilties for Remote code execution [BIT-43], Secure flag not set [BIT-51], Strict transport security not enforces [BIT-52]
 * partial fix for vulnerability Technical information disclosed [BIT-53]. Still displays server type (nginx) but blocks version number and other info.
 * fix for Users match policy test is hard to read [BIT-57]
-* security fixes require updating the nginx configuration and docker-compose file. If you are updating an existing Bitnobi deployment you need to replace these files as described below then restart Bitnobi. If you had customized these, please save a backup copy so that you can add your customizations after replacing these files.
+* security fixes require updates to the nginx configuration and docker-compose file. If you are updating an existing Bitnobi deployment you need to replace these files as described below then restart Bitnobi. If you had customized these, please save a backup copy so that you can add your customizations after replacing these files.
 ```
 cd ~/ra-bitnobi
 docker run --name temp-container-name ra-bitnobi-backend /bin/true
