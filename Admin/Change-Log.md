@@ -5,6 +5,14 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
+**Thursday November 5, 2020; FE 0.4.9; BE 0.6.10**
+* fixed websocket notification defects for Data Transfer and workflow creation, execution, deletion.
+* fixed data transfer authorization. [BIT-58]
+* fixed RA logo for reset-password function [BIT-61]
+* fixed session timeout vulnerability [BIT-47] - JWT timeout is set to 5 minutes but renews automatically.
+
+***
+
 **Tuesday November 3, 2020; FE 0.4.8; BE 0.6.9**
 * fixed tab icon and text [BIT-56]
 * fixed security vulnerabilties for Remote code execution [BIT-43], Secure flag not set [BIT-51], Strict transport security not enforces [BIT-52]
