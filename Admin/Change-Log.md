@@ -6,7 +6,7 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Friday November 6, 2020; FE 0.4.10; BE 0.6.11**
-* fixed ordering of columns for Preview data to be consistent. Columns are now displayed in lexigraphic order of column names. [BIT-59]
+* fixed ordering of columns for Preview data to be consistent. Columns are now displayed in lexicographic order of column names. [BIT-59]
 * now generates one row of fake data if Synthesis preview is timing out. This allow workflow editing to continue. Once the real data is available, clicking on the Synthesis element with display it in the Preview. Will need to press "Apply" for subsequent elements. [BIT-55]
 
 ***
