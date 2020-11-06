@@ -5,6 +5,12 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
+**Friday November 6, 2020; FE 0.4.10; BE 0.6.11**
+* fixed ordering of columns for Preview data to be consistent. Columns are now displayed in lexigraphic order of column names. [BIT-59]
+* now generates one row of fake data if Synthesis preview is timing out. This allow workflow editing to continue. Once the real data is available, clicking on the Synthesis element with display it in the Preview. Will need to press "Apply" for subsequent elements. [BIT-55]
+
+***
+
 **Thursday November 5, 2020; FE 0.4.9; BE 0.6.10**
 * fixed websocket notification defects for Data Transfer and workflow creation, execution, deletion.
 * fixed data transfer authorization. [BIT-58]
