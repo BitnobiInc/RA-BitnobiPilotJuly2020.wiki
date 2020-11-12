@@ -7,7 +7,7 @@ To check the build version of Bitnobi that you are currently using:
 
 **Monday November 9, 2020; FE 0.4.11; BE 0.6.12**
 * fixed issue with dashboard workflow statistics are intermittent. [BIT-62]
-* fixed issue with clicking outside a dialog box (e.g. Script dialog) closes it.
+* fixed issue with clicking outside a dialog box (e.g. Script dialog) closes it. [BIT-64]
 
 ***
 
