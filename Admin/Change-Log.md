@@ -5,8 +5,8 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
-**Thursday November 13, 2020**
-* added 'Backend Configuration' wiki page under 'Bitnobi Administration' section. This describes the purpose of various configuration variables.
+**Friday November 13, 2020**
+* added a 'Backend Configuration' wiki page under 'Bitnobi Administration' section. This describes the purpose of configuration variables.
 
 ***
 
