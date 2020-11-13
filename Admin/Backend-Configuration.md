@@ -12,7 +12,7 @@ Below is a description of these environment variables, grouped by category.
 
 
 ### Email settings
-See the page xxxx for more detail on configuring Bitnobi Email settings.
+See the page [[Changing Email Configuration]] for more detail on configuring Bitnobi Email settings.
 
 | variable name | description | default value |
 |---|---|---|
