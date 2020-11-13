@@ -46,6 +46,19 @@ Identifies where and how Bitnobi can access a JupyterHub.
 |---|---|---|
 | BITNOBI_JUPYTER_HUB_HOST | URL used by backend to connect to a JupyterHub | can leave blank if not using a JupyterHub |
 | BITNOBI_JUPYTER_HUB_TOKEN | token used by backend to authenticate with JupyterHub |  |
+| BITNOBI_JUPYTER_HOST | Obsolete. Will be deleted in a future release. | |
+
+
+### MongoDB settings
+These let the Bitnobi backend know how to connect to MongoDB.
+
+| Variable name | Description | Default value |
+|---|---|---|
+| BITNOBI_MONGODB_HOSTNAME | hostname used by backend to access MongoDB. Normally the name of the MongoDB container.  |  |
+| BITNOBI_MONGODB_PORT | port number used by backend to access MongoDB. Normally 27017. |  |
+| BITNOBI_MONGODB_USERNAME | Credential used by backend to access MongoDB |  |
+| BITNOBI_MONGODB_PASSWORD | Credential used by backend to access MongoDB |  |
+| BITNOBI_MONGODB_TLS | Backend will use TLS to access MongoDB if this is set |  |
 
 
 ***
