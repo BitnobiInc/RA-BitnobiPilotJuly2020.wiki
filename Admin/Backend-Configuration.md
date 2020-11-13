@@ -50,6 +50,8 @@ Identifies where and how Bitnobi can access a JupyterHub.
 | BITNOBI_JUPYTER_HOST | Obsolete. Will be deleted in a future release. | |
 
 
+***
+
 ### MongoDB settings
 These let the Bitnobi backend know how to connect to MongoDB.
 
