@@ -35,6 +35,7 @@ See the page [[Changing Email Configuration]] for more detail on configuring Bit
 | REPLICA | Enables replica-synthesis features in UI | if not present, the UI will disable Replica Synthesis features and labelling |
 | REPLICA_ANALYTICS_API_TOKEN | token string needed to authenticate with replica-synthesis API calls | |
 | REPLICA_ANALYTICS_BASE_URL | base URL for making API calls to replica-synthesis processes. If the replica-synthesis process is moved to a different VM this value may need to be updated. | |
+| TIME_BETWEEN_STATUS_CHECKS | how often backend polls replica-synthesis for job status | 3000 seconds |
 
 ***
 
@@ -59,6 +60,23 @@ These let the Bitnobi backend know how to connect to MongoDB.
 | BITNOBI_MONGODB_USERNAME | Credential used by backend to access MongoDB |  |
 | BITNOBI_MONGODB_PASSWORD | Credential used by backend to access MongoDB |  |
 | BITNOBI_MONGODB_TLS | Backend will use TLS to access MongoDB if this is set |  |
+
+
+***
+
+### Miscellaneous Backend settings
+
+| Variable name | Description | Default value |
+|---|---|---|
+| APP_BASE_URL | The URL used in a browser to access the Bitnobi UI. Used by Bitnobi when composing password reset link. |  |
+| BITNOBI_CONSOLE_LEVEL | Controls the logging level for backend processes. Normally set to 'info' but other values are 'debug', 'error', 'warning' |  |
+| NODE_ENV | Sets the operating mode of the backend. Must be set to 'production' in a normal deployment. Other modes are used during development and testing. |  |
+| SCRIPT_CONTAINER | container name used by backend to execute python and R code for Script workflow element. |  |
+| FAILED_LOGON_LOCKDOWN_THRESHOLD | User account will be disabled after a number of failed signin attempts | 4 |
+| APP_ACCESS_TOKEN_EXPIRY | JSON web token expiry time in seconds.  | (60 * 5)  i.e. 5 minutes |
+| APP_REFRESH_TOKEN_EXPIRY | JSON web token is auto-refreshed until refresh token expires. Value is in seconds. | (60 * 60 * 24) i.e. 24 Hours |
+| BITNOBI_UPLOAD_PATH | path in backend container for holding uploaded files for Importer element. | /External/uploads |
+| SOCKET_PATH | path to docker socket in backend container. | /var/run/docker.sock |
 
 
 ***
