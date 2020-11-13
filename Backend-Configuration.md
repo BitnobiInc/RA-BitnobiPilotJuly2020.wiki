@@ -1,5 +1,5 @@
-During Bitnobi deployment, the `init.sh` script prompts the operator for information that get written to the file 
-`~/ra-bitnobi/config/bitnobi_env.list`.
+During Bitnobi deployment, the `init.sh` script prompts the operator for information and then creates the file
+`config/bitnobi_env.list`.
  
 These configuration settings are passed to the Bitnobi backend process at start time as environment variables. 
 
