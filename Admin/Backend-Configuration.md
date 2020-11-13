@@ -14,7 +14,7 @@ Below is a description of these environment variables, grouped by category.
 ### Email settings
 See the page [[Changing Email Configuration]] for more detail on configuring Bitnobi Email settings.
 
-| variable name | description | default value |
+| Variable name | Description | Default value |
 |---|---|---|
 | MAILER_FROM | "from" value used when Bitnobi sends an email | |
 | MAILER_HOST | host name for email server | |
