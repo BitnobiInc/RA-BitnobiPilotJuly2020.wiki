@@ -5,6 +5,11 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
+**Thursday November 13, 2020**
+* added 'Backend Configuration' wiki page under 'Bitnobi Administration' section. This describes the purpose of various configuration variables.
+
+***
+
 **Thursday November 12, 2020; FE 0.4.12; BE 0.6.13**
 * fixed defect allowing Importer to link back to itself [BIT-65]
 * fixed intermittent error messages in the workflow canvas when creating or editing a workflow
