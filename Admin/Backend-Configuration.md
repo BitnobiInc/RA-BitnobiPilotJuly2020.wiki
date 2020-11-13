@@ -28,7 +28,7 @@ See the page [[Changing Email Configuration]] for more detail on configuring Bit
 
 | Variable name | Description | Default value |
 |---|---|---|
-| REPLICA | Enables replica-synthesis features in UI | if present, the UI will disable Replica Synthesis features and labelling |
+| REPLICA | Enables replica-synthesis features in UI | if not present, the UI will disable Replica Synthesis features and labelling |
 | REPLICA_ANALYTICS_API_TOKEN | token string needed to authenticate with replica-synthesis API calls | |
 | REPLICA_ANALYTICS_BASE_URL | base URL for making API calls to replica-synthesis processes. If the replica-synthesis process is moved to a different VM this value may need to be updated. | |
 
