@@ -11,6 +11,8 @@ ENVIRONMENT_VARIABLE=value
 Below is a description of these environment variables, grouped by category.
 
 
+***
+
 ### Email settings
 See the page [[Changing Email Configuration]] for more detail on configuring Bitnobi Email settings.
 
@@ -24,6 +26,8 @@ See the page [[Changing Email Configuration]] for more detail on configuring Bit
 | SMTP_USER | userid when using secure SMTP |
 
 
+***
+
 ### Replica Synthesis settings
 
 | Variable name | Description | Default value |
@@ -31,6 +35,8 @@ See the page [[Changing Email Configuration]] for more detail on configuring Bit
 | REPLICA | Enables replica-synthesis features in UI | if not present, the UI will disable Replica Synthesis features and labelling |
 | REPLICA_ANALYTICS_API_TOKEN | token string needed to authenticate with replica-synthesis API calls | |
 | REPLICA_ANALYTICS_BASE_URL | base URL for making API calls to replica-synthesis processes. If the replica-synthesis process is moved to a different VM this value may need to be updated. | |
+
+***
 
 ### JupyterHub settings
 
@@ -41,6 +47,8 @@ Identifies where and how Bitnobi can access a JupyterHub.
 | BITNOBI_JUPYTER_HUB_HOST | URL used by backend to connect to a JupyterHub | can leave blank if not using a JupyterHub |
 | BITNOBI_JUPYTER_HUB_TOKEN | token used by backend to authenticate with JupyterHub |  |
 
+
+***
 
 ### Hashicorp Vault settings
 These should never be changed.
