@@ -9,7 +9,7 @@
 
 ### Data Transfer
 *  By default, other users cannot download or transfer data that you have shared with them out of Bitnobi. Data Transfer access control allows you to  selectively enable specific Data Transfer methods if necessary.
-* A Bitnobi user must have Data Transfer permission to use Data Transfer. The admin user controls this through policies and policy resources. If the Policy Resource for Data Transfer is disabled then the users that match the policy will not see the Data Transfer page in the Bitnobi UI.
+* A Bitnobi user must have Data Transfer permission to use Data Transfer to download as .csv or upload to JupyterHub. The admin user controls this through policies and policy resources. If the Policy Resource for Data Transfer is disabled then the users that match the policy will not see the Data Transfer page in the Bitnobi UI.
 * If you create a workflow that uses only datasources created by you, then all Data Transfer types are allowed for you. The Data Transfer Type settings for a workflow do not apply to the owner.
 * If you share a workflow with another user, the Data Transfer Type settings on that workflow will control which Data Transfer operations are allowed for other users. For example if I restrict Data Transfer to `Jupyter` only, then other users will not be able to download my workflow results as a `.csv` file.
 * If you create a workflow using multiple shared datasources, then the most restrictive Data Transfer settings of any datasource will apply to your workflow.
