@@ -8,5 +8,8 @@
 * policies created by one user are visible only to the owner. For example every user that wishes to share workflow results with all users of the Bitnobi organization must create their own policy with `organization = Bitnobi`.
 
 ### Data Transfer
-* the `Data Transfer` properties of a workflow sets the data transfer permissions for other users with which you have shared the workflow result set. The workflow owner will always have permission for data transfer of the result set. For example if you use a datasource created by another user that has restricted Data Transfer to `Jupyter` only, then you will not be able to download your workflow results as a `.csv` file.
-* the admin user can control which users are enabled for Data Transfer by through the "Export" Policy Resource associated with a Policy.
+* Data Transfer access control prevents other users from downloading or transferring data that you have shared with them out of Bitnobi. You can selectively enable specific Data Transfer methods if necessary. 
+* A Bitnobi user must have Data Transfer permission to use Data Transfer. This is controlled through policies created by the admin user. If this permission (Policy Resource) is disabled then the Data Transfer UI page will not be visible to the users matching the policy.
+* If I share a workflow with another user, the Data Transfer Type settings on that workflow will control which Data Transfer operations are allowed for other users. For example if I restricted Data Transfer to `Jupyter` only, then other users will not be able to download my workflow results as a `.csv` file.
+* If I create a workflow that uses only datasources created by me, then all Data Transfer types are allowed. The Data Transfer Type settings for a workflow do not apply to the owner. 
+* If I create a workflow using multiple shared datasources, then the most restrictive Data Transfer settings will apply.
