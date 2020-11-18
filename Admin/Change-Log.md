@@ -5,6 +5,15 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
+**Tuesday November 17, 2020; FE 0.4.13; BE 0.6.14**
+* fixed issue to retain original capitalization of Preview column names [BIT-66] 
+* fixed issue where selecting Workflow datasource causes signout. [BIT-69] 
+* Clicking Apply for SQL element without selecting connection gives misleading error message 
+* fixed issue Owner of a datasource should be able to export derived workflow.[BIT-63] 
+* updated Data Transfer description in wiki page [[Data sharing and Policy matching]]
+
+***
+
 **Friday November 13, 2020**
 * added a 'Backend Configuration' wiki page under 'Bitnobi Administration' section. This describes the purpose of configuration variables.
 
