@@ -5,6 +5,22 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
+**Wednesday November 25, 2020; FE 0.4.15; BE 0.6.15**
+* fixed vulnerability allowing old password to be reused [BITP-223]. By default keep a history of the last 12 passwords. Number of passwords kept can be configured with a new environment variable.
+* hide Federated Bitnobi UI pages for RA build. [BITP-269]
+* updated format of text line input to use an outline style [BITP- ]
+* fixed Vulnerability - Multiple Simultaneous User Sessions [BITP-211]
+* fixed vulnerability that allows autocomplete in sensitive fields. [BITP-265]
+* automatically signin when user opens new Bitnobi tab in browser.  [BITP-267]
+* fixed reset password request corrupting user password [BITP-218]
+
+* accessibility improvements for navigation with keyboard, css improvements.
+* made unlocking an account a self-service action [BITP-222]
+* fixed issue where Users match policy gives incorrect count [BITP-272]
+* fixed issue where two sessions should not be allowed to edit the same workflow [BITP-268]
+
+***
+
 **Tuesday November 17, 2020; FE 0.4.13; BE 0.6.14**
 * fixed issue to retain original capitalization of Preview column names [BIT-66] 
 * fixed issue where selecting Workflow datasource causes signout. [BIT-69] 
