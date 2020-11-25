@@ -17,5 +17,5 @@ You can open another tab on your browser and direct that to Bitnobi as well so t
 The "Email"  entry in your profile is used exclusively by the "forgot password" function. If you go to the Signin page an press "forgot password" it will send a reset link to the email specified in the user's profile. Note that Bitnobi needs to be configured to access an SMTP (Simple Mail Transfer Protocol) server like "Postfix" to perform this function. Bitnobi also supports the SendGrid email service.
 
 ### Password Lockout
-* if a user attempts to sign in with a wrong password for 4 times then that account will be locked out. The user will receive an email notice of this situation and all subsequent signin attempts will fail.
-* the "forgot password" function can be used to unlock the account.
+If a user attempts to sign in with a wrong password for 4 times then that account will be locked out. The user will receive an email notice of this situation and all subsequent signin attempts will fail.
+The "forgot password" function can be used to unlock the account.
