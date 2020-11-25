@@ -6,7 +6,7 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Wednesday November 25, 2020; FE 0.4.15; BE 0.6.15**
-* fixed vulnerability allowing old password to be reused [BITP-223]. By default keep a history of the last 12 passwords. Number of passwords kept can be configured with a new environment variable.
+* fixed vulnerability allowing old password to be reused [BITP-223]. By default keep a history of the last 12 passwords. Number of passwords kept can be configured with a new environment variable APP_PASSWORD_HISTORY_THRESHOLD.
 * hide Federated Bitnobi UI pages for RA build. [BITP-269]
 * updated format of text line input to use an outline style [BITP- ]
 * fixed Vulnerability - Multiple Simultaneous User Sessions [BITP-211]
