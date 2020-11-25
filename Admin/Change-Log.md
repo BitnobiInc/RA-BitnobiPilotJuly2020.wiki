@@ -13,7 +13,6 @@ To check the build version of Bitnobi that you are currently using:
 * fixed vulnerability that allows autocomplete in sensitive fields. [BITP-265]
 * automatically signin when user opens new Bitnobi tab in browser.  [BITP-267]
 * fixed reset password request corrupting user password [BITP-218]
-
 * accessibility improvements for navigation with keyboard, css improvements.
 * made unlocking an account a self-service action [BITP-222]
 * fixed issue where Users match policy gives incorrect count [BITP-272]
