@@ -16,7 +16,7 @@ To check the build version of Bitnobi that you are currently using:
 * accessibility improvements for navigation with keyboard, css improvements.
 * made unlocking an account a self-service action [BITP-222]
 * fixed issue where Users match policy gives incorrect count [BITP-272] [BIT-73]
-* fixed issue where two sessions should not be allowed to edit the same workflow [BITP-268]
+* fixed issue where two sessions are allowed to edit the same workflow [BITP-268]
 
 ***
 
