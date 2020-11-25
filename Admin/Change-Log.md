@@ -9,13 +9,13 @@ To check the build version of Bitnobi that you are currently using:
 * fixed vulnerability allowing old password to be reused [BITP-223]. By default keep a history of the last 12 passwords. Number of passwords kept can be configured with a new environment variable APP_PASSWORD_HISTORY_THRESHOLD.
 * hide Federated Bitnobi UI pages for RA build. [BITP-269]
 * updated format of text line input to use an outline style [BITP- ]
-* fixed Vulnerability - Multiple Simultaneous User Sessions [BITP-211]
+* fixed Vulnerability - Multiple Simultaneous User Sessions [BITP-211] [BIT-50]
 * fixed vulnerability that allows autocomplete in sensitive fields. [BITP-265]
 * automatically signin when user opens new Bitnobi tab in browser.  [BITP-267]
 * fixed reset password request corrupting user password [BITP-218]
 * accessibility improvements for navigation with keyboard, css improvements.
 * made unlocking an account a self-service action [BITP-222]
-* fixed issue where Users match policy gives incorrect count [BITP-272]
+* fixed issue where Users match policy gives incorrect count [BITP-272] [BIT-73]
 * fixed issue where two sessions should not be allowed to edit the same workflow [BITP-268]
 
 ***
