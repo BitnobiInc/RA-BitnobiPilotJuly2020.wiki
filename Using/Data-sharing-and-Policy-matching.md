@@ -13,3 +13,32 @@
 * If you create a workflow that uses only datasources created by you, then all Data Transfer types are allowed for you. The Data Transfer Type settings for a workflow do not apply to the owner.
 * If you share a workflow with another user, the Data Transfer Type settings on that workflow will control which Data Transfer operations are allowed for other users. For example if I restrict Data Transfer to `Jupyter` only, then other users will not be able to download my workflow results as a `.csv` file, nor download the results of any derived workflow.
 * If you create a workflow using multiple shared datasources, then the most restrictive Data Transfer settings of any datasource will apply to your workflow.
+
+### Workflow Resultset Sharing Examples
+First, let us define some users with the following attributes:
+
+| User | Attributes | | | |
+|---|---|---|---|---|
+| bitnobi_user_1 | organization=Bitnobi | projectA=true | | projectC=true |
+| bitnobi_user_2 | organization=Bitnobi | projectA=true | projectB=true | projectC=true |
+| external_user_3 | organization=External |  | projectB=true |  |
+| empty_user_4 |  |  | |  |
+| data_owner | organization=Bitnobi |  | |  |
+
+Next we define some policies with attributes as below:
+
+| Policy | Attributes |Attributes |Attributes |Attributes |Users match count|
+|---|---|---|---|---|---|
+| Bitnobi | organization=Bitnobi | | | | 3|
+| projectA | | projectA=true | | | 2 |
+| projectB | | | projectB=true | | 2 |
+| External | organization=External | | | | 1|
+| BitnobiABC | organization=Bitnobi | projectA=true | projectB=true | projectC=true| 1|
+| empty | | | | | 0 |
+
+Now let us create some workflows, attach policies and see which users can access their result sets. 
+
+Note that by attaching 2 or more policies to a workflow, this creates a logical OR condition for granting access. For example for workflow5 below, any user that belongs to projectA or projectB can access the resultset.
+
+In contrast, when multiple attributes are set in a policy, this creates an AND condition for granting access. For example the policy BitnobiABC requires that a user must be part of the Bitnobi organization, and be a member of projectA, B and C. Thus for workflow7, asside from the data_owner,  only bitnobi_user_2 can access its result set.
+
