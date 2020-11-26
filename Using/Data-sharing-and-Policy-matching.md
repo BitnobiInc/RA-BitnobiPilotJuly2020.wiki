@@ -42,3 +42,25 @@ Note that by attaching 2 or more policies to a workflow, this creates a logical 
 
 In contrast, when multiple attributes are set in a policy, this creates an AND condition for granting access. For example the policy BitnobiABC requires that a user must be part of the Bitnobi organization, and be a member of projectA, B and C. Thus for workflow7, asside from the data_owner,  only bitnobi_user_2 can access its result set.
 
+| Workflow | Access control | Users able to access |
+|---|---|---|
+| workflow1 |  | data_owner |
+| workflow2 | Bitnobi | data_owner, bitnobi_user_1, bitnobi_user_2 |
+| workflow3 | projectA | data_owner, bitnobi_user_1, bitnobi_user_2 |
+| workflow4 | projectB | data_owner, bitnobi_user_2, external_user_3 |
+| workflow5 | projectA, projectB | data_owner, bitnobi_user_1, bitnobi_user_2, external_user_3 |
+| workflow6 | External | data_owner, external_user_3 |
+| workflow7 | BitnobiABC | data_owner, bitnobi_user_2 |
+| workflow8 | empty | data_owner  |
+
+Workflows that each user should have access to as datasources (for workflows, reports and data transfers):
+
+| User | w1 | w2| w3 | w4 | w5| w6| w7 | w8 |
+|---|---|---|---|---|---|---|---|---|
+| bitnobi_user_1 | |:heavy_check_mark: |:heavy_check_mark: | |:heavy_check_mark: | | | |
+| bitnobi_user_2 | |:heavy_check_mark: | :heavy_check_mark:|:heavy_check_mark: | :heavy_check_mark:| |:heavy_check_mark: | |
+| external_user_3 | | | |:heavy_check_mark: | :heavy_check_mark:|:heavy_check_mark: | | |
+| empty_user_4 | | | | | | | | |
+| data_owner | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |
+
+
