@@ -38,9 +38,9 @@ Next we define some policies with attributes as below:
 
 Now let us create some workflows, attach policies and see which users can access their result sets. 
 
-Note that by attaching 2 or more policies to a workflow, this creates a logical OR condition for granting access. For example for workflow5 below, any user that belongs to projectA or projectB can access the resultset.
+Note that by attaching 2 or more policies to a workflow, this creates a logical OR condition for granting access. For example for `workflow5` below, any user that belongs to `projectA` or `projectB` can access the resultset.
 
-In contrast, when multiple attributes are set in a policy, this creates an AND condition for granting access. For example the policy BitnobiABC requires that a user must be part of the Bitnobi organization, and be a member of projectA, B and C. Thus for workflow7, asside from the data_owner,  only bitnobi_user_2 can access its result set.
+In contrast, when multiple attributes are set in a policy, this creates an AND condition for granting access. For example the policy `BitnobiABC` requires that a user must be part of the Bitnobi organization, and be a member of `projectA` and `projectB` and `projectC`. Thus for `workflow7`, asside from the `data_owner`,  only `bitnobi_user_2` can access its result set.
 
 | Workflow | Access control | Users able to access |
 |---|---|---|
