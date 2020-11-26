@@ -5,6 +5,12 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
+**Thursday November 26, 2020**
+* added more examples of how Bitnobi data sharing works to the page:
+https://github.com/BitnobiInc/RA-BitnobiPilotJuly2020/wiki/Data-sharing-and-Policy-matching
+
+***
+
 **Wednesday November 25, 2020; FE 0.4.15; BE 0.6.15**
 * fixed vulnerability allowing old password to be reused [BITP-223]. By default keep a history of the last 12 passwords. Number of passwords kept can be configured with a new environment variable APP_PASSWORD_HISTORY_THRESHOLD.
 * hide Federated Bitnobi UI pages for RA build. [BITP-269]
