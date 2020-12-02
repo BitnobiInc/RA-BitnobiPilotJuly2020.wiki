@@ -12,7 +12,7 @@ To check the build version of Bitnobi that you are currently using:
 * merged the Create/Rename policy with Add Attributes dialog to make it more consistent with Workflows and Reports section [BITP-277]
 * fixed issue: Login button sometimes takes a few presses to trigger signin action [BITP-292]
 * customizable link for documentation [BIT-75][BITP-274]. Added new "Help" item in system menu. 
-This fix require an update to the nginx configuration file. If you are updating an existing Bitnobi deployment you need to replace this file as described below then restart Bitnobi. If you had customized this file, please save a backup copy so that you can add your customizations after replacing these files.
+This fix requires an update to the nginx configuration file. If you are updating an existing Bitnobi deployment you need to replace this file as described below then restart Bitnobi. If you had customized this file, please save a backup copy so that you can add your customizations after replacing these files.
 ```
 cd ~/bitnobi
 docker run --name temp-container-name ra-bitnobi-backend /bin/true
