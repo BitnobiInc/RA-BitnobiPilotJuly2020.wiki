@@ -3,6 +3,25 @@ The releases are summarized below based on build date. Unless otherwise noted, d
 To check the build version of Bitnobi that you are currently using:
 * Log into your Bitnobi UI as any user.
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
+
+***
+
+**Wednesday December 02, 2020; FE 0.4.16; BE 0.6.16**
+* fixed MongoDB connection timed out running alter.js with very large dataset [BITP-135]
+* cleaned up css and button rendering.
+* merged the Create/Rename policy with Add Attributes dialog to make it more consistent with Workflows and Reports section [BITP-277]
+* fixed issue: Login button sometimes takes a few presses to trigger signin action [BITP-292]
+* customizable link for documentation [BIT-75][BITP-274]. Added new "Help" item in system menu. 
+This fix require an update to the nginx configuration file. If you are updating an existing Bitnobi deployment you need to replace this file as described below then restart Bitnobi. If you had customized this file, please save a backup copy so that you can add your customizations after replacing these files.
+```
+cd ~/bitnobi
+docker run --name temp-container-name ra-bitnobi-backend /bin/true
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/nginx/conf.d/default.conf  ./nginx/conf.d
+docker rm temp-container-name
+```
+By default the Help link points to the RA-Bitnobi wiki page, but you can customize the URL used for the documentation by editing the `~/ra-bitnobi/nginx/config.d/default.conf` file and then restarting Bitnobi.
+
+
 ***
 
 **Thursday November 26, 2020**
