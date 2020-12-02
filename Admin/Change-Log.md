@@ -14,7 +14,7 @@ To check the build version of Bitnobi that you are currently using:
 * customizable link for documentation [BIT-75][BITP-274]. Added new "Help" item in system menu. 
 This fix requires an update to the nginx configuration file. If you are updating an existing Bitnobi deployment you need to replace this file as described below then restart Bitnobi. If you had customized this file, please save a backup copy so that you can add your customizations after replacing these files.
 ```
-cd ~/bitnobi
+cd ~/ra-bitnobi
 docker run --name temp-container-name ra-bitnobi-backend /bin/true
 docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/nginx/conf.d/default.conf  ./nginx/conf.d
 docker rm temp-container-name
