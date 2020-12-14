@@ -3,6 +3,11 @@ The releases are summarized below based on build date. Unless otherwise noted, d
 To check the build version of Bitnobi that you are currently using:
 * Log into your Bitnobi UI as any user.
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
+***
+
+**Monday December 14, 2020; FE 0.4.17; BE 0.6.17**
+* added Notify the user when their account has be set up. [BITP-273] [BIT-71] The "User Attributes Management" screen now has an option for each user to "Send Notification"
+* fixed issue where Create Policy fails to update the Policy Agent. [BITP-321] [BIT-80]
 
 ***
 
