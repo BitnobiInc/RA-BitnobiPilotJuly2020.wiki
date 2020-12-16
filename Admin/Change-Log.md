@@ -5,6 +5,11 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
+**Wednesday December 16, 2020; FE 0.4.17**
+* fixed issue in UI where Jupyter directory and filename were limited to 10 characters. Now supports up to 64.
+
+***
+
 **Monday December 14, 2020; FE 0.4.17; BE 0.6.17**
 * added ability for admin to notify the user when their account has be set up. [BITP-273] [BIT-71] The "User Attributes Management" screen now has an option for each user to "Send Notification"
 * fixed issue where Create Policy fails to update the Policy Agent. [BITP-321] [BIT-80]
