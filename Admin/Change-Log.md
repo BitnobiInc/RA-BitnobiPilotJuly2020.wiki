@@ -5,7 +5,7 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
-** Wednesday February 10, 2021; FE 0.4.22; BE 0.6.22**
+**Wednesday February 10, 2021; FE 0.4.22; BE 0.6.22**
 * added Simulator model creation option to Synthesis element [BITP-347, 348]. 
 * updated migrate-bitnobi script to have option to delete Bitnobi contents (e.g. workflows, reports) but preserve user accounts. [BITP-339]
 This fix requires an update to the `migrate-bitnobi-be.sh` command. After you stop Bitnobi and update your images, you need to replace this file as described below. 
