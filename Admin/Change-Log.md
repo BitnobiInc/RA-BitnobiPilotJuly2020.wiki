@@ -5,6 +5,27 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
+** Wednesday February 10, 2021; FE 0.4.22; BE 0.6.22**
+* added Simulator model creation option to Synthesis element [BITP-347, 348]. 
+* updated migrate-bitnobi script to have option to delete Bitnobi contents (e.g. workflows, reports) but preserve user accounts. [BITP-339]
+This fix requires an update to the `migrate-bitnobi-be.sh` command. After you stop Bitnobi and update your images, you need to replace this file as described below. 
+```
+cd ~/ra-bitnobi
+docker run --name temp-container-name ra-bitnobi-backend /bin/true
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/migrate-bitnobi-be.sh  ./migrate-bitnobi-be.sh
+docker rm temp-container-name
+```
+Bitnobi must be stopped before running `migrate-bitnobi-be.sh`.
+ when you run the `migrate-bitnobi-be.sh` command it will present you with two options:
+1. clean-up-collections-and-external-folder
+2. update-policy-resources
+
+Running option 1 will delete all Bitnobi contents except for user accounts and policies. Running option 2 will reset the Policy attributes to their default values, which is required to pick up the new Workflow elements. 
+
+* added new Simulator datasource workflow element [BITP-349, 350, 351, 352]
+
+***
+
 **Wednesday December 16, 2020; FE 0.4.17**
 * fixed issue in UI where Jupyter directory and filename were limited to 10 characters. Now supports up to 64.
 
