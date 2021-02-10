@@ -3,6 +3,7 @@ The releases are summarized below based on build date. Unless otherwise noted, d
 To check the build version of Bitnobi that you are currently using:
 * Log into your Bitnobi UI as any user.
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
+
 ***
 
 **Wednesday February 10, 2021; FE 0.4.22; BE 0.6.22**
@@ -24,6 +25,41 @@ Running option 1 will delete all Bitnobi contents except for user accounts and p
 
 * added new Simulator datasource workflow element [BITP-349, 350, 351, 352]
 
+***
+
+**Wednesday January 27, 2021; FE 0.4.21; BE 0.6.21**
+* block use of TLS 1.0, 1.1 for security [BITP-261]. This fix require an update to the nginx configuration file. If you are updating an existing Bitnobi deployment you need to replace this file as described below then restart Bitnobi. If you had customized this file, please save a backup copy so that you can add your customizations after replacing these files.
+```
+cd ~/bitnobi
+docker run --name temp-container-name bitnobi-backend /bin/true
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/nginx/conf.d/default.conf  ./nginx/conf.d
+docker rm temp-container-name
+```
+* fix for VM restart leaves vault as "sealed" [BITP-355].
+* fix for Select operator >= not working [BITP-337]
+* at Tehama’s request added new API call to get details for a single username  [BITP-367]
+
+*** 
+
+**Thursday January 14, 2021; FE 0.4.20; BE 0.6.20**
+* make User Attributes Management read-only for Tehama build [BITP-334]
+* hide the Bitnobi "Account Setting" menu item for Tehama build [BITP-333]
+* Set Organization name and description from env variable [BITP-328]
+* remove service acccount enable/disable option [BITP-327]
+* Send email to Remote Bitnobi admin when a new service account is created. [BITP-295]
+* service account info now has fields for the organization name and description of the Local Bitnobi. [BITP-324]
+* service account info for the organization name and description of the Local Bitnobi now being displayed in the Incoming Service Account page of a Remote Bitnobi. [BITP-281]
+* display shared Remote Bitnobi dataset names and descriptions. [BITP-299]
+
+***
+
+**Wednesday January 6, 2021; FE 0.4.18; BE 0.6.18**
+* Update names of Workflow Datasources [BITP-308]
+* Updated the terminology from "Signout" to "Logout" all one word.
+* added env variable to disable email notifications [BITP-325]. Adding the following line to file ~/bitnobi/bitnobi_env.list will prevent Bitnobi from sending any email notifications. 
+```
+DISABLE_EMAIL=true
+```
 ***
 
 **Wednesday December 16, 2020; FE 0.4.17**
