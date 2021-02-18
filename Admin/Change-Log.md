@@ -6,6 +6,25 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Wednesday February 18, 2021; FE 0.4.23; BE 0.6.23**
+* Bitnobi now runs a new docker container for each python or R Script element execution. Also protects Script element files from other Script elements [BITP-373][BIT-42]. There have been changes to the Bitnobi docker-compose file and start and stop scripts, so if you are upgrading an existing installation you should stop Bitnobi, replace this file as described below then restart Bitnobi. If you had customized the docker-compose, please save a backup copy so that you can add your customizations after replacing it.
+```
+cd ~/ra-bitnobi
+./stop.sh
+docker run --name temp-container-name ra-bitnobi-backend /bin/true
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/docker-compose-bitnobi.yml  ./docker-compose-bitnobi.yml
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/start.sh ./start.sh
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/stop.sh ./stop.sh
+docker rm temp-container-name
+```
+* Please note that this deployment no longer uses the `bitnobi-jupyter` docker image but rather now requires the `jupyter/datascience-notebook` image. You should remove the old image and pull a copy of the new image:
+```
+docker rmi bitnobi-jupyter
+docker pull jupyter/datascience-notebook
+```
+
+***
+
 **Wednesday February 10, 2021; FE 0.4.22; BE 0.6.22**
 * added Simulator model creation option to Synthesis element [BITP-347, 348]. 
 * updated migrate-bitnobi script to have option to delete Bitnobi contents (e.g. workflows, reports) but preserve user accounts. [BITP-339]
