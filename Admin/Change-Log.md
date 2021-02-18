@@ -17,7 +17,7 @@ docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/start.sh ./start.sh
 docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/stop.sh ./stop.sh
 docker rm temp-container-name
 ```
-* Please note that this deployment no longer uses the `bitnobi-jupyter` docker image but rather now requires the `jupyter/datascience-notebook` image. You should remove the old image and pull a copy of the new image:
+* Please note that this deployment no longer uses the `bitnobi-jupyter` docker image but instead uses the `jupyter/datascience-notebook` image. You should remove the old image and pull a copy of the new image:
 ```
 docker rmi bitnobi-jupyter
 docker pull jupyter/datascience-notebook
