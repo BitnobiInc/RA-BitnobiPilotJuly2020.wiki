@@ -53,6 +53,8 @@ Only those results where the a policy matches your user attributes will appear i
 
 ## Simulator
 * allows using a synthetic data simulation model as a datasource
+* can be generated with a "Synthesis" element. The simulator model then gets associated with the workflow that generated it.
+* workflow sharing via policies also controls who can access a simulator model.
 
 ## SQL
 * allows connecting to and querying an external SQL database to use as a datasource. Currently MySQL, MS SqlServer and Azure SQL Database are supported.
@@ -103,7 +105,9 @@ io.writeOutput(['john','2'])
 * allows restricting which rows are passed along by creating "Where" conditions on specific columns (fields). Note that for numeric columns, it may be necessary to use the `Alter` block to cast the datatype as "Integer" or "Float" to get proper numeric comparisons (e.g. selecting rows where id < 50). For string datatype the comparison is in dictionary (lexicographic) order. String comparisons can also use the "like" operation which matches substrings.
 
 ## Synthesis
-* creates synthetic data with similar the input data
+* generates synthetic data from input real data and an optional synthesis plan
+* Performs the full synthesis process chain including generating synthetic data, performing utility assessments, producing a report and emailing the results to the user once the full workflow has been completed.
+* can optionally create a Simulator model that can be used as a data source to generate further synthetic data. This Simulator model is associated with the workflow and is shared in the same way as the workflow results.
 
 ## Union
 * concatenates two data sets with the same schema (like SQL Union).
