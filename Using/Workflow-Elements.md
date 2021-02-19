@@ -16,12 +16,11 @@ Below is a summary of the element types. Clicking on the element name will jump 
 
 |Category|Element Name|Description|
 |--------|------------|----|
-|**Datasources**| | provides ways of getting data|
+|**Datasources**| | provides ways of getting data |
 | |[Audit Log](#audit-log)| records timestamped Bitnobi events |
-| |[Datasource](#datasource) |uses result set from the last run of the specified workflow. |
-| |[Importer](#importer) | allows user to upload a .csv or .json file to use as a datasource |
+| |[Local](#datasource) |uses result set from the specified workflow. |
 | |[SQL](#sql)| allows specifying an external SQL database and query to use as a datasource|
-| |[Workflow](#workflow) |runs the specified workflow and uses its result set |
+| |[Upload](#upload) | allows user to upload a .csv or .json file to use as a datasource |
 | **Operations**|  | elements in a workflow that modify data|
 | |[Alter](#alter)| allows renaming fields and changing field datatype|
 | |[Join](#join)| combines two data flows based on the common columns in the two flows (simulates a SQL join)|
@@ -43,29 +42,23 @@ Below are more details for each of the element types.
   * workflow start, end,
   * datasource access
 
-## Datasource
+## Local
 * takes the result of a workflow execution as input to the current workflow
-* the properties pane displays a drop-down list of workflow names with result sets available to you. 
+* the properties pane displays a drop-down list of local workflow names with result sets available to you. 
 Only those results where the a policy matches your user attributes will appear in this list.
+* if the "run workflow" checkbox is enabled, executes the named workflow before the current one, then uses its result set as a datasource. While editing workflow, "Apply" for this element will not execute the underlying workflow but rather depends on previous workflow run to provide preview data and schema.
+* with "run workflow" you can define a "chain" of workflows where the output of one is used an an input to another. This chain will be executed sequentially.
 
-## Importer
+## Upload
 * allows uploading an external data file to Bitnobi to use a a datasource.
 * supports comma separated values (.csv) files and JSON (.json) format files.
 * automatically detects column data type but allows the user to over ride the data type.
-* **Known Issue:** Importer cannot handle .csv files with a period ('.') in the header name. Workaround is to replace periods with some other character (e.g. '-' or '_' or ' ').
-
 
 ## SQL
 * allows connecting to and querying an external SQL database to use as a datasource. Currently MySQL, MS SqlServer and Azure SQL Database are supported.
 * For the SQL workflow element there are two dialogs:
   * SQL connection - defining a connection to a remote SQL server. attach a name, host, port, credentials and SQL type. Has a button for testing the connection. Once defined, this connection definition is kept for this user and can be re-used on other workflows.
   * SQL query editor - Enter the SQL query to be executed using the specified connection. Data that is retrieved is displayed in Preview and becomes a datasource for the workflow.
-
-## Workflow
-* executes the named workflow and uses its result set as a datasource.
-* can define a "chain" of workflows where the output of one is used an an input to another. This chain will be executed sequentially.
-* the properties pane displays a drop-down list of workflow names with result sets available to you. Only those results where the a policy matches your user attributes will appear in this list.
-* while editing workflow, "Apply" for this element will not execute the underlying workflow but rather depends on previous workflow run to provide preview data and schema. 
 
 *** 
 # Operations
