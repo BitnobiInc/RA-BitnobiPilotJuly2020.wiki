@@ -20,12 +20,14 @@ Below is a summary of the element types. Clicking on the element name will jump 
 | |[Audit Log](#audit-log)| records timestamped Bitnobi events |
 | |[Local](#datasource) |uses result set from the specified workflow. |
 | |[SQL](#sql)| allows specifying an external SQL database and query to use as a datasource|
+| |[Simulator](#simulator)| allows using a synthetic data simulation model as a datasource|
 | |[Upload](#upload) | allows user to upload a .csv or .json file to use as a datasource |
 | **Operations**|  | elements in a workflow that modify data|
 | |[Alter](#alter)| allows renaming fields and changing field datatype|
 | |[Join](#join)| combines two data flows based on the common columns in the two flows (simulates a SQL join)|
 | |[Script](#script)| allows the user to create a Python or R function to modify the row contents or create new rows. |
 | |[Select](#select)| allows filtering out columns and/or filtering rows based on matching conditions (where clause)|
+| |[Synthesis](#synthesis)| creates synthetic data with similar the input data|
 | |[Union](#union) |concatenates two data sets with the same schema (like SQL Union). |
 |**Result**|| A valid workflow must have one and only one Result. |
 | |[Result](#result)|Identifies the end of the workflow. |
@@ -49,16 +51,19 @@ Only those results where the a policy matches your user attributes will appear i
 * if the "run workflow" checkbox is enabled, executes the named workflow before the current one, then uses its result set as a datasource. While editing workflow, "Apply" for this element will not execute the underlying workflow but rather depends on previous workflow run to provide preview data and schema.
 * with "run workflow" you can define a "chain" of workflows where the output of one is used an an input to another. This chain will be executed sequentially.
 
-## Upload
-* allows uploading an external data file to Bitnobi to use a a datasource.
-* supports comma separated values (.csv) files and JSON (.json) format files.
-* automatically detects column data type but allows the user to over ride the data type.
+## Simulator
+* allows using a synthetic data simulation model as a datasource
 
 ## SQL
 * allows connecting to and querying an external SQL database to use as a datasource. Currently MySQL, MS SqlServer and Azure SQL Database are supported.
 * For the SQL workflow element there are two dialogs:
   * SQL connection - defining a connection to a remote SQL server. attach a name, host, port, credentials and SQL type. Has a button for testing the connection. Once defined, this connection definition is kept for this user and can be re-used on other workflows.
   * SQL query editor - Enter the SQL query to be executed using the specified connection. Data that is retrieved is displayed in Preview and becomes a datasource for the workflow.
+
+## Upload
+* allows uploading an external data file to Bitnobi to use a a datasource.
+* supports comma separated values (.csv) files and JSON (.json) format files.
+* automatically detects column data type but allows the user to over ride the data type.
 
 *** 
 # Operations
@@ -96,6 +101,9 @@ io.writeOutput(['john','2'])
 ## Select
 * allows filtering out columns in the data stream.
 * allows restricting which rows are passed along by creating "Where" conditions on specific columns (fields). Note that for numeric columns, it may be necessary to use the `Alter` block to cast the datatype as "Integer" or "Float" to get proper numeric comparisons (e.g. selecting rows where id < 50). For string datatype the comparison is in dictionary (lexicographic) order. String comparisons can also use the "like" operation which matches substrings.
+
+## Synthesis
+* creates synthetic data with similar the input data
 
 ## Union
 * concatenates two data sets with the same schema (like SQL Union).
