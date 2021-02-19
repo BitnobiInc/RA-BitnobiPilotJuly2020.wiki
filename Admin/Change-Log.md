@@ -7,7 +7,7 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Friday February 19, 2021; FE 0.4.24; BE 0.6.24**
-* the previous build was making un-necessary calls to replica-synthesis prior to workflow execution which have been removed in this build. This prevented Bitnobi from running even simple workflows if the replica-synthesis engine was not running or returned an error. 
+* the previous build was making un-necessary calls to replica-synthesis prior to workflow execution. This prevented Bitnobi from running even simple workflows if the replica-synthesis engine was not running or returned an error. These calls have been removed in this build. 
 * added support for new Utility Assessment report [BITP-384]. The Simulator datasource element now has an action kin the "options" pulldown to retrieve this report.
 * added support for attachments for Simulator [BITP-354]. When editing a Synthesis element in the Workflow editor and the "save simulator action" checkbox is selected, then it presents a button "Upload Attachment". When this button is pressed, the user is presented with a file browser and selects a file to upload. This is sent the replica-synthesis service. When the user selects a "Simulator" datasource, the "options" section has an action to download the associated attachment.
 
