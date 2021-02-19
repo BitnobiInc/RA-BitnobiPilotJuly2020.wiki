@@ -33,7 +33,7 @@ docker pull jupyter/datascience-notebook
 ***
 
 **Wednesday February 10, 2021; FE 0.4.22; BE 0.6.22**
-* added Simulator model creation option to Synthesis element [BITP-347, 348]. 
+* added Simulator model creation option to Synthesis element [BITP-347, 348][BIT-37]. 
 * updated migrate-bitnobi script to have option to delete Bitnobi contents (e.g. workflows, reports) but preserve user accounts. [BITP-339]
 This fix requires an update to the `migrate-bitnobi-be.sh` command. After you stop Bitnobi and update your images, you need to replace this file as described below. 
 ```
