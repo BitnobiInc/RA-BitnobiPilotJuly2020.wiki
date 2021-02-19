@@ -11,6 +11,8 @@ To check the build version of Bitnobi that you are currently using:
 * added support for new Utility Assessment report [BITP-384]. This is now a download button on the Simulator block to retrieve this report.
 * added support for attachments for Simulator [BITP-354]. When editing a Synthesis element in the Workflow editor and the "save simulator action" checkbox is selected, then it presents a button "Upload Attachment". When this button is pressed, the user is presented with a file browser and selects a file to upload. This is sent the replica-synthesis service. When the user selects a "Simulator" datasource, the user can then download the associated attachement.
 
+***
+
 **Thursday February 18, 2021; FE 0.4.23; BE 0.6.23**
 * Bitnobi now runs a new docker container for each python or R Script element execution. Also protects Script element files from other Script elements [BITP-373][BIT-42]. There have been changes to the Bitnobi docker-compose file and start and stop scripts, so if you are upgrading an existing installation you should stop Bitnobi, replace this file as described below then restart Bitnobi. If you had customized the docker-compose, please save a backup copy so that you can add your customizations after replacing it.
 ```
