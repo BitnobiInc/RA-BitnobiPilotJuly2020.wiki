@@ -20,6 +20,7 @@ docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/init.sh ./init.sh
 docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/start.sh ./start.sh
 docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/stop.sh ./stop.sh
 docker rm temp-container-name
+echo "" >> config/bitnobi_env.list
 ./init-redis.sh
 ```
 
