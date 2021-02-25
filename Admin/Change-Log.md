@@ -23,6 +23,7 @@ docker rm temp-container-name
 echo "" >> config/bitnobi_env.list
 ./init-redis.sh
 ```
+after restarting Bitnobi, it is a good idea to check the file `logs/server-out.log` to make sure there are no errors.
 
 ***
 
