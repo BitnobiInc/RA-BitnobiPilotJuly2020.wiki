@@ -6,7 +6,7 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
-**Friday February 19, 2021; FE 0.4.25; BE 0.6.25**
+**Thursday February 25, 2021; FE 0.4.25; BE 0.6.25**
 * made a number of adjustments to UI to improve accessibility.
 * at user login now checking for older existing sessions and invalidating them instead of waiting for JWT expiry [BITP-383] [BIT-50]. Bitnobi now uses redis for caching user session most recent create time. There have been changes to the Bitnobi docker-compose file and other scripts, so if you are upgrading an existing installation you should stop Bitnobi, replace the files as described below then restart Bitnobi. If you had customized the docker-compose, please save a backup copy so that you can add your customizations after replacing it.
 ```
