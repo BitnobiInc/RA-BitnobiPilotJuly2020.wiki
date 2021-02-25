@@ -6,6 +6,23 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Friday February 19, 2021; FE 0.4.25; BE 0.6.25**
+* made a number of adjustments to UI to improve accessibility.
+* at user login now checking for older existing sessions and invalidating them instead of waiting for JWT expiry [BITP-383] [BIT-50]. Bitnobi now uses redis for caching user session most recent create time. There have been changes to the Bitnobi docker-compose file and other scripts, so if you are upgrading an existing installation you should stop Bitnobi, replace the files as described below then restart Bitnobi. If you had customized the docker-compose, please save a backup copy so that you can add your customizations after replacing it.
+```
+cd ~/ra-bitnobi
+./stop.sh
+docker run --name temp-container-name ra-bitnobi-backend /bin/true
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/docker-compose-bitnobi.yml  ./docker-compose-bitnobi.yml
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/init-redis.sh ./init-redis.sh
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/init.sh ./init.sh
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/start.sh ./start.sh
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/stop.sh ./stop.sh
+docker rm temp-container-name
+```
+
+***
+
 **Friday February 19, 2021; FE 0.4.24; BE 0.6.24**
 * the previous build was making un-necessary calls to replica-synthesis prior to workflow execution. This prevented Bitnobi from running even simple workflows if the replica-synthesis engine was not running or returned an error. These calls have been removed in this build. 
 * added support for new Utility Assessment report [BITP-384]. The Simulator datasource element now has an action in the "options" pulldown to retrieve this report.
