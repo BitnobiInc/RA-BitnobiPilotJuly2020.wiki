@@ -6,6 +6,25 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Tuesday March 2, 2021; FE 0.4.26; BE 0.6.26**
+* Synthesis multi-step dialog should have Next button [BITP-397]
+* change order of steps in Synthesis element dialog [BITP-398]
+* Button text alignment problems on Synthesis dialog [BITP-396]
+* fixed issues with autocomplete in text input fields [BITP-394]
+* added a button in “Data Transfer” section labelled “Open JupyterHub”. Pressing this button opens a new browser tab to the JupyterHub configured in the environment variable BITNOBI_JUPYTER_HUB_HOST . [BITP-120]. This required changes to the ~/bitnobi/nginx directory and the  ~/bitnobi/docker-compose-bitnobi.yml so if you are upgrading an existing installation you should stop Bitnobi, replace the directory and file as described below, then restart Bitnobi. If you had customized the nginx/conf.d/default.conf, or the docker-compose-bitnobi.yml file please save a backup copy so that you can add your customizations to the new files.
+```
+cd ~/bitnobi
+./stop.sh
+docker run --name temp-container-name bitnobi-backend /bin/true
+rm -rf nginx
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/nginx .
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/docker-compose-bitnobi.yml  ./docker-compose-bitnobi.yml
+docker rm temp-container-name
+```
+
+
+***
+
 **Thursday February 25, 2021; FE 0.4.25; BE 0.6.25**
 * made numerous adjustments to the UI to improve accessibility. For example removing "draggable" behaviour from Script and SQL text edit panes.
 * at user login now checking for older existing sessions and invalidating them instead of waiting for JWT expiry [BITP-383] [BIT-50]. Bitnobi now uses redis for caching each user's session create time. 
