@@ -8,9 +8,9 @@ To check the build version of Bitnobi that you are currently using:
 
 **Tuesday March 2, 2021; FE 0.4.26; BE 0.6.26**
 * Synthesis multi-step dialog should have Next button [BITP-397]
-* change order of steps in Synthesis element dialog [BITP-398]
-* fixed button text alignment problems on Synthesis dialog [BITP-396]
-* fixed issues with autocomplete in text input fields [BITP-394]
+* change order of steps in Synthesis element dialog [BITP-398][BIT-87]
+* fixed button text alignment problems on Synthesis dialog [BITP-396][BIT-86]
+* fixed issues with autocomplete in text input fields [BITP-394][BIT-85]
 * added a button in “Data Transfer” section labelled “Open JupyterHub”. Pressing this button opens a new browser tab to the JupyterHub configured in the environment variable BITNOBI_JUPYTER_HUB_HOST . [BITP-120]. This required changes to the ~/bitnobi/nginx directory and the  ~/bitnobi/docker-compose-bitnobi.yml so if you are upgrading an existing installation you should stop Bitnobi, replace the directory and file as described below, then restart Bitnobi. If you had customized the nginx/conf.d/default.conf, or the docker-compose-bitnobi.yml file please save a backup copy so that you can add your customizations to the new files.
 ```
 cd ~/bitnobi
