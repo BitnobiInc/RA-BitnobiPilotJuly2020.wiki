@@ -59,8 +59,7 @@ Only those results where the a policy matches your user attributes will appear i
 ## SQL
 * allows connecting to and querying an external SQL database to use as a datasource. Currently MySQL, MS SqlServer and Azure SQL Database are supported.
 * pressing the “Configuration” button opens a dialog allowing you to select an existing SQL connection or create a new one. There is also an option to test the connection to the target SQL server.
-* pressing the “Editor” button opens a text editor where you can enter your SQL query. 
-* pressing “Apply” executes the SQL query and generates a preview of the results.
+* pressing the “Editor” button opens a text editor where you can enter your SQL query. Once a query is entered, pressing “Apply” executes the SQL query and generates a preview of the results.
 
 ## Upload
 * allows uploading an external data file to Bitnobi to use a a datasource.
