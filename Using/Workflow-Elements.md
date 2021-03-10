@@ -58,9 +58,9 @@ Only those results where the a policy matches your user attributes will appear i
 
 ## SQL
 * allows connecting to and querying an external SQL database to use as a datasource. Currently MySQL, MS SqlServer and Azure SQL Database are supported.
-* For the SQL workflow element there are two dialogs:
-  * SQL connection - defining a connection to a remote SQL server. attach a name, host, port, credentials and SQL type. Has a button for testing the connection. Once defined, this connection definition is kept for this user and can be re-used on other workflows.
-  * SQL query editor - Enter the SQL query to be executed using the specified connection. Data that is retrieved is displayed in Preview and becomes a datasource for the workflow.
+* pressing the “Configuration” button opens a dialog allowing you to select an existing SQL connection or create a new one. There is also an option to test the connection to the target SQL server.
+* pressing the “Editor” button opens a text editor where you can enter your SQL query. 
+* pressing “Apply” executes the SQL query and generates a preview of the results.
 
 ## Upload
 * allows uploading an external data file to Bitnobi to use a a datasource.
