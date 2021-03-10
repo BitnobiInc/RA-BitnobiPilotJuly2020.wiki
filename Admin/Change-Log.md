@@ -6,7 +6,7 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 **Wednesday March 10, 2021; FE 0.4.27; BE 0.6.27**
-* added terms of service link for RA signin page [BIT-79], [BITP-320]. If you are upgrading from a previous version and you want to activate this link, you will need to edit the `~/bitnobi/config/bitnobi_env.list` file to add the line, substituting your link to a URL that presents your terms and conditions, then restart Bitnobi:
+* added terms of service link for RA signin page [BIT-79], [BITP-320]. If you are upgrading from a previous version and you want to activate this link, you will need to edit the `~/ra-bitnobi/config/bitnobi_env.list` file to add the line, substituting your link to a URL that presents your terms and conditions, then restart Bitnobi:
 ```
 REPLICA_TERM_CONDITION_LINK=<<term_condition_url>>
 ```
