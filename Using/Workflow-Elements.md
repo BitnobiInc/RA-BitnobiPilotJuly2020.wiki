@@ -101,8 +101,10 @@ io.writeOutput(['john','2'])
 * pressing the "Save" button saves the code and exits the Python editor. Pressing "Apply" in the Python properties will populate the Preview pane. Note that the "Apply" button does not execute the Python code, it is important to press the "Run" button before existing the Python editor otherwise no output preview data will be generated.
 
 ## Select
-* allows filtering out columns in the data stream.
-* allows restricting which rows are passed along by creating "Where" conditions on specific columns (fields). Note that for numeric columns, it may be necessary to use the `Alter` block to cast the datatype as "Integer" or "Float" to get proper numeric comparisons (e.g. selecting rows where id < 50). For string datatype the comparison is in dictionary (lexicographic) order. String comparisons can also use the "like" operation which matches substrings.
+* presents a dialog with 3 tabs: “Filter by Columns”, “Filter by Rows” and “Preview Query”. The “Filter by Columns” tab presents a list of column names with a checkbox beside each one. Only the columns selected with a checkbox will be passed along in the data stream. The “Filter by Rows” tab allows building a query where only the matching rows will be passed along in the data stream. The “Preview Query” tab displays a summary of the query in text form.
+* The “Filter by Rows” tab supports building queries with logical AND and OR conditions. Numeric fields support the usual =, >, >=, <, <=, !=  operators. The “In” operator allows you to define a set of values to be matched (e.g. id in 3,4,5  is the same as id=3 OR id=4 OR id=5). The “Not In” operator will match all the values not in the specified set.
+* Note that the = operator is case sensitive for columns of type string. The "like" operator will match substrings in the input field, and is case insensitive. For example 'Province like alberta' will match strings like 'Albert', 'ALBERTA' and 'alberta'.
+* The “Add Set” button in the “Filter by Rows” tab allows adding a nested AND or OR clause to the query.
 
 ## Synthesis
 * generates synthetic data from input real data and an optional synthesis plan
