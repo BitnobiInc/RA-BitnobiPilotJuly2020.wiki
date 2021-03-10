@@ -10,7 +10,7 @@ To check the build version of Bitnobi that you are currently using:
 ```
 REPLICA_TERM_CONDITION_LINK=<<term_condition_url>>
 ```
-* fixed bug in Union element Preview. [BITP-400]
+* fixed a bug in Union element Preview. [BITP-400]
 * added a “Stop” button to Script element that lets the user recover from running an infinite loop or other script coding error [BITP-391]. This also stops the docker container launched by running a script.
 * fixed stop workflow to also stop any script docker container launched by workflow [BITP-392]
 
