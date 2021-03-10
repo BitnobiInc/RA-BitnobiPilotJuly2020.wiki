@@ -5,6 +5,17 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 
 ***
+**Wednesday March 10, 2021; FE 0.4.27; BE 0.6.27**
+* added terms of service link for RA signin page [BIT-79], [BITP-320]. If you are upgrading from a previous version and you want to activate this link, you will need to edit the `~/bitnobi/config/bitnobi_env.list` file to add the line, substituting your link to a URL that presents your terms and conditions, then restart Bitnobi:
+```
+REPLICA_TERM_CONDITION_LINK=<<term_condition_url>>
+```
+* fixed bug in Union element Preview. [BITP-400]
+* added a “Stop” button to Script element that lets the user recover from running an infinite loop or other script coding error [BITP-391]. This also stops the docker container launched by running a script.
+* fixed stop workflow to also stop any script docker container launched by workflow [BITP-392]
+
+***
+
 
 **Tuesday March 2, 2021; FE 0.4.26; BE 0.6.26**
 * Synthesis multi-step dialog should have Next button [BITP-397]
