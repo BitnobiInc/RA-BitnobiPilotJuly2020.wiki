@@ -4,6 +4,11 @@ To check the build version of Bitnobi that you are currently using:
 * Log into your Bitnobi UI as any user.
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 
+
+***
+**Monday March 15, 2021; FE 0.4.28; BE 0.6.28**
+* fixed bug in terms of service link causing signup failure [BITP-415].
+
 ***
 **Wednesday March 10, 2021; FE 0.4.27; BE 0.6.27**
 * added terms of service link for RA signin page [BIT-79], [BITP-320]. If you are upgrading from a previous version and you want to activate this link, you will need to edit the `~/ra-bitnobi/config/bitnobi_env.list` file to add the line, substituting your link to a URL that presents your terms and conditions, then restart Bitnobi:
