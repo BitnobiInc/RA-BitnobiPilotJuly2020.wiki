@@ -10,7 +10,7 @@ To check the build version of Bitnobi that you are currently using:
 * added option to limit CPU and Memory for Script container [BITP-416]. Also added wiki page describing how to configure this:
 https://github.com/BitnobiInc/RA-BitnobiPilotJuly2020/wiki/Configuring-Script-Element-Resources
 * Restrict policy attributes to the current user's attributes BITP-417.
-* allow Admin user to globally share a policy [BITP-418]. This allows the admin to "pre-populate" a bunch of policies that normal Bitnobi users can the use for Workflow access control.
+* allow Admin user to globally share a policy [BITP-418]. This allows the admin to "pre-populate" a bunch of policies that normal Bitnobi users can then use for Workflow access control.
 * each time that a new user is created, automatically add user attribute "public=true" [BITP-419].
 * fixed Simulator upload attachments list truncated [BITP-427]
 * fixed Simulator attachment should only allow specific file types [BITP-428]
