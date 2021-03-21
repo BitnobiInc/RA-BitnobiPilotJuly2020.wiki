@@ -4,8 +4,22 @@ To check the build version of Bitnobi that you are currently using:
 * Log into your Bitnobi UI as any user.
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 
+***
+
+**Monday March 21, 2021; FE 0.4.29; BE 0.6.29**
+* added option to limit CPU and Memory for Script container [BITP-416]. Also added wiki page describing how to configure this:
+https://github.com/BitnobiInc/RA-BitnobiPilotJuly2020/wiki/Configuring-Script-Element-Resources
+* Restrict policy attributes to the current user's attributes BITP-417.
+* allow Admin user to globally share a policy [BITP-418]
+* each time that a new user is created, automatically add user attribute "public=true" [BITP-419].
+* fixed Simulator upload attachments list truncated [BITP-427]
+* fixed Simulator attachment should only allow specific file types [BITP-428]
+* fixed problem with Script element editor cursor [BITP-430]
+* fixed problem with Edit button greyed out after linking two elements [BITP-432]
+* Disable simulator selection until its in ready state [BITP-433]
 
 ***
+
 **Monday March 15, 2021; FE 0.4.28; BE 0.6.28**
 * fixed bug in terms of service link causing signup failure [BITP-415].
 
