@@ -6,7 +6,7 @@
 * for a policy to match a user, the user must have attribute/value pairs that exactly match every attribute/value in the policy. For example if the policy only has one attribute (e.g. `organization = Bitnobi`) then this will match all users that have an attribute `organization = Bitnobi`. If a policy has two attributes (e.g. `organization = Bitnobi`, `department=IT`) then all users that belong to the Bitnobi organization and are in the IT department will match.
 * each policy must have at least 1 attribute.
 * policies created by one user are visible only to the owner. For example every user that wishes to share workflow results with all users of the Bitnobi organization must create their own policy with `organization = Bitnobi`.
-* the admin user can create a policy that can be "globally shared" with all Bitnobi users. This is controlled by a checkbox on the Policy editor. Normal Bitnobi users can attach one of these policies using the workflow "Access Control" list, but cannot see them in the main "Policies" list.
+* the admin user can create a policy that can be "globally shared" with all Bitnobi users. This is controlled by a checkbox on the Policy editor. This allows the admin to "pre-populate" a bunch of policies that normal Bitnobi users can the use for Workflow access control.
 
 ### Data Transfer
 *  By default, other users cannot download or transfer data that you have shared with them out of Bitnobi. Data Transfer access control allows you to  selectively enable specific Data Transfer methods if necessary.
