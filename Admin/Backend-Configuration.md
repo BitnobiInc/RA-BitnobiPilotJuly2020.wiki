@@ -74,7 +74,7 @@ These let the Bitnobi backend know how to connect to MongoDB.
 | APP_BASE_URL | The URL used in a browser to access the Bitnobi UI. Used by Bitnobi when composing password reset link. |  |
 | BITNOBI_CONSOLE_LEVEL | Controls the logging level for backend processes. Normally set to 'info' but other values are 'debug', 'error', 'warning' |  |
 | NODE_ENV | Sets the operating mode of the backend. Must be set to 'production' in a normal deployment. Other modes are used during development and testing. |  |
-| SCRIPT_CONTAINER | container name used by backend to execute python and R code for Script workflow element. |  |
+| SCRIPT_IMAGE| docker image name used by backend to execute python and R code for Script workflow element. |  |
 | FAILED_LOGON_LOCKDOWN_THRESHOLD | User account will be disabled after a number of failed signin attempts | 4 |
 | APP_ACCESS_TOKEN_EXPIRY | JSON web token expiry time in seconds.  | (60 * 5)  i.e. 5 minutes |
 | APP_REFRESH_TOKEN_EXPIRY | JSON web token is auto-refreshed until refresh token expires. Value is in seconds. | (60 * 60 * 24) i.e. 24 Hours |
