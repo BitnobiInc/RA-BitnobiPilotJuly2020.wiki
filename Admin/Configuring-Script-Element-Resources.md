@@ -24,7 +24,7 @@ There are a number of configuration variables that control the behaviour of the 
 
 | Variable name | Description | Default value |
 |---|---|---|
-| SCRIPT_CONTAINER | docker image used by the backend to execute python and R code for Script workflow element. | jupyter/datascience-notebook |
+| SCRIPT_IMAGE | docker image used by the backend to execute python and R code for Script workflow element. | jupyter/datascience-notebook |
 | SCRIPT_CONTAINER_CPUS | maximum number of CPU’s to allow for each script container. | no limit|
 | SCRIPT_CONTAINER_CPU_SHARES | script container’s relative CPU weight vs other containers when there is contention. Other Bitnobi containers have a weight of 1024. | 512 |
 | SCRIPT_CONTAINER_MEMORY_LIMIT_MBYTES | memory limit for script container in MBytes. | no limit |
