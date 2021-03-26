@@ -6,6 +6,12 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Thursday March 25, 2021; FE 0.4.30; BE 0.6.30**
+* fix for Field selector in Simulator Dialog has bogus entries [BITP-435]
+* fix for Simulator attachment should only allow specific file types [BITP-428]
+
+***
+
 **Monday March 21, 2021; FE 0.4.29; BE 0.6.29**
 * added option to limit CPU and Memory for Script container [BITP-416]. Also added wiki page describing how to configure this:
 https://github.com/BitnobiInc/RA-BitnobiPilotJuly2020/wiki/Configuring-Script-Element-Resources
