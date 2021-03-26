@@ -37,6 +37,7 @@ See the page [[Changing Email Configuration]] for more detail on configuring Bit
 | REPLICA_ANALYTICS_BASE_URL | base URL for making API calls to replica-synthesis processes. If the replica-synthesis process is moved to a different VM this value may need to be updated. | |
 | REPLICA_TERM_CONDITION_LINK | URL for "Terms and Conditions" link displayed on signup screen | if not defined, link will open a browser tab to the Bitnobi login screen |
 | TIME_BETWEEN_STATUS_CHECKS | how often backend polls replica-synthesis for job status | 3000 seconds |
+| REPLICA_MAX_SIMULATOR_ATTACHMENT | Maximum number of files that can be attached to a Simulator model | 5 |
 
 ***
 
@@ -81,6 +82,8 @@ These let the Bitnobi backend know how to connect to MongoDB.
 | BITNOBI_UPLOAD_PATH | path in backend container for holding uploaded files for Importer element. | /External/uploads |
 | SOCKET_PATH | path to docker socket in backend container. | /var/run/docker.sock |
 | APP_PASSWORD_HISTORY_THRESHOLD | Number of old password to be kept in history for NO-PASSWORD-REUSE policy | 12 |
+| APP_MAX_FILE_UPLOAD_SIZE_MBYTES | Maximum file size in Mbytes for uploading | 25 |
+
 
 
 ***
