@@ -9,6 +9,7 @@ To check the build version of Bitnobi that you are currently using:
 **Thursday March 25, 2021; FE 0.4.30; BE 0.6.30**
 * fix for Field selector in Simulator Dialog has bogus entries [BITP-435]
 * additional fixes for Simulator attachment should only allow specific file types [BITP-428]
+* added ability to remove a Simulator attachment [BITP-431] [BIT-89]
 
 ***
 
