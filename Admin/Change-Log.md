@@ -11,6 +11,7 @@ To check the build version of Bitnobi that you are currently using:
 * additional fixes for Simulator attachment should only allow specific file types [BITP-428]
 * added ability to remove a Simulator attachment [BITP-431] [BIT-89]
 * added new environment variable APP_MAX_FILE_UPLOAD_SIZE_MBYTES to allow setting the maximum file upload size [BITP-440]
+* bitnobi-frontend uplifted to use Angular 11, node 14 and the latest npm modules. [BITP-410, 411]
 
 ***
 
