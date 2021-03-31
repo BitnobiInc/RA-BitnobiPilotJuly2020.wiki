@@ -8,7 +8,7 @@ To check the build version of Bitnobi that you are currently using:
 
 **Wednesday March 31, 2021; FE 0.4.31; BE 0.6.31**
 * set user to "disabled" state automatically after signup [BITP-443]. A new user attempting to login will get the message "Account is disabled. Please contact admin." until the admin user enables the new user account.
-* clear session after password reset [BITP-444]. Previously Bitnobi would clear any existing session after the next login, but now will clear this user's sessions immediately after the password is changed using the "Reset Password" link. Session is not terminated when using the "Account Settings > Change Password" function.
+* clear any existing session after password reset [BITP-444]. Previously Bitnobi would clear any existing session after the next login, but now will clear this user's sessions immediately after the password is changed using the "Reset Password" link. Session is not terminated when using the "Account Settings > Change Password" function.
 
 ***
 
