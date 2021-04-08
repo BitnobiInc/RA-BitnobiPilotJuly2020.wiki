@@ -6,9 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
-**Wednesday April 7, 2021; FE 0.4.32; BE 0.6.32**
+**Thursday April 8, 2021; FE 0.4.32; BE 0.6.32**
 * fixed migrate-bitnobi-be.sh generates redis errors [BITP-454][BIT-102]. The latest version of Bitnobi backend requires a redis service to be started and the migration script was missing this step.
 * limited Simulator preview to maximum of 50 rows [BITP-449][BIT-98]
+* fixed wording for Data Transfer options [BITP-445]
+* by default hide the owner and source fields for the Simulator dialog [BITP-450]
 
 ***
 
