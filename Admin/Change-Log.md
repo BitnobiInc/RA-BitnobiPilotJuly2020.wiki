@@ -12,6 +12,7 @@ To check the build version of Bitnobi that you are currently using:
 * fixed wording for Data Transfer options [BITP-445]
 * by default hide the owner and source fields for the Simulator dialog [BITP-450]
 * fixed user signup email not using Replica template [BITP-451]
+* fixed autocomplete is generating bogus values for Simulator dialog and user signin [BITP-453]
 
 ***
 
