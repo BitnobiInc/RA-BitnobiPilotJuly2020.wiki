@@ -13,7 +13,7 @@ cd ~/ra-bitnobi
 ./stop.sh
 docker run --name temp-container-name ra-bitnobi-backend /bin/true
 docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/migrate-bitnobi-be.sh .
-docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/common.sh  
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/common.sh .
 docker rm temp-container-name
 ```
 * limited Simulator preview to maximum of 50 rows [BITP-449][BIT-98]
