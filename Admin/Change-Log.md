@@ -15,6 +15,7 @@ To check the build version of Bitnobi that you are currently using:
 * fixed autocomplete is generating bogus values for Simulator dialog [BITP-453]
 * fixed issue User without Policy resource cannot use global policies [BITP-436]
 * fixed issue where Policy created time was captured incorrectly [BITP-434]
+* fixed Data Transfer Type allows adding restricted type [BITP-447]
 
 ***
 
