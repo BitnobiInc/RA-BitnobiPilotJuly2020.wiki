@@ -16,6 +16,7 @@ To check the build version of Bitnobi that you are currently using:
 * fixed issue User without Policy resource cannot use global policies [BITP-436]
 * fixed issue where Policy created time was captured incorrectly [BITP-434]
 * fixed Data Transfer Type allows adding restricted type [BITP-447][BIT-96]
+* prevent multiple user attributes with same name [BITP-446][BIT-95]
 
 ***
 
