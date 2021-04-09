@@ -7,7 +7,15 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Friday April 9, 2021; FE 0.4.32; BE 0.6.32**
-* fixed migrate-bitnobi-be.sh generates redis errors [BITP-454][BIT-102]. The latest version of Bitnobi backend requires a redis service to be started and the migration script was missing this step.
+* fixed migrate-bitnobi-be.sh generates redis errors [BITP-454][BIT-102]. The latest version of Bitnobi backend requires a redis service to be started and the migration script was missing this step. To upgrade an existing Bitnobi deployment, two script files need to be updated:
+```
+cd ~/ra-bitnobi
+./stop.sh
+docker run --name temp-container-name ra-bitnobi-backend /bin/true
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/migrate-bitnobi-be.sh .
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/common.sh  
+docker rm temp-container-name
+```
 * limited Simulator preview to maximum of 50 rows [BITP-449][BIT-98]
 * fixed wording for Data Transfer options [BITP-445][BIT-94]
 * by default hide the owner and source fields for the Simulator dialog [BITP-450]
@@ -74,7 +82,7 @@ REPLICA_TERM_CONDITION_LINK=<<term_condition_url>>
 ```
 cd ~/bitnobi
 ./stop.sh
-docker run --name temp-container-name bitnobi-backend /bin/true
+docker run --name temp-container-name ra-bitnobi-backend /bin/true
 rm -rf nginx
 docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/nginx .
 docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/docker-compose-bitnobi.yml  ./docker-compose-bitnobi.yml
