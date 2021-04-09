@@ -9,13 +9,13 @@ To check the build version of Bitnobi that you are currently using:
 **Thursday April 8, 2021; FE 0.4.32; BE 0.6.32**
 * fixed migrate-bitnobi-be.sh generates redis errors [BITP-454][BIT-102]. The latest version of Bitnobi backend requires a redis service to be started and the migration script was missing this step.
 * limited Simulator preview to maximum of 50 rows [BITP-449][BIT-98]
-* fixed wording for Data Transfer options [BITP-445]
+* fixed wording for Data Transfer options [BITP-445][BIT-94]
 * by default hide the owner and source fields for the Simulator dialog [BITP-450]
-* fixed user signup email not using Replica template [BITP-451]
-* fixed autocomplete is generating bogus values for Simulator dialog [BITP-453]
+* fixed user signup email not using Replica template [BITP-451][BIT-101]
+* fixed autocomplete is generating bogus values for Simulator dialog [BITP-453][BIT-99]
 * fixed issue User without Policy resource cannot use global policies [BITP-436]
 * fixed issue where Policy created time was captured incorrectly [BITP-434]
-* fixed Data Transfer Type allows adding restricted type [BITP-447]
+* fixed Data Transfer Type allows adding restricted type [BITP-447][BIT-96]
 
 ***
 
