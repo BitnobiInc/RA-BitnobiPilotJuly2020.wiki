@@ -6,6 +6,12 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Tuesday April 20, 2021; FE 0.4.34; BE 0.6.34**
+* fixed the 404 error page to display the Replica Synthesis icon. [BITP-460]
+*
+
+***
+
 **Friday April 9, 2021; FE 0.4.32; BE 0.6.32**
 * fixed migrate-bitnobi-be.sh generates redis errors [BITP-454][BIT-102]. The latest version of Bitnobi backend requires a redis service to be started and the migration script was missing this step. To upgrade an existing Bitnobi deployment, two script files need to be updated:
 ```
