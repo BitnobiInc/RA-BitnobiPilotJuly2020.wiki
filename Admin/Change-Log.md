@@ -8,7 +8,7 @@ To check the build version of Bitnobi that you are currently using:
 
 **Tuesday April 20, 2021; FE 0.4.34; BE 0.6.34**
 * fixed the 404 error page to display the Replica Synthesis icon. [BITP-460]
-*
+* provide a way to update the properties of an existing Simulator. [BITP-452]. When editing a Synthesis element in the Workflow canvas, if a simulator has already been created for the current workflow, editing the Simulator name, description and license text and Applying it will change these Simulator properties. The "Simulator" datasource will then display the new properties. Attachments cannot be edited at this time because the replica synthesis API does not currently support this operation. When Replica Synthesis v1.9 provides this new API then we will update Bitnobi to use it. 
 
 ***
 
