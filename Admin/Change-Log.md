@@ -4,6 +4,14 @@ To check the build version of Bitnobi that you are currently using:
 * Log into your Bitnobi UI as any user.
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 
+
+***
+
+**Tuesday May 11, 2021; FE 0.4.35; BE 0.6.35**
+* Simulator data source access not captured in the Audit Log [BITP-476]
+* exceeding maxBodyLength limit in call to Synthesis engine [BITP-463][BIT-112]
+* missing vertical scrollbar in Local datasource list. [BITP-478][BIT-114]
+
 ***
 
 **Tuesday April 20, 2021; FE 0.4.34; BE 0.6.34**
