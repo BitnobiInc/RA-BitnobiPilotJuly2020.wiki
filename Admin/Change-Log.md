@@ -11,8 +11,8 @@ To check the build version of Bitnobi that you are currently using:
 * fixed Simulator data source access not captured in the Audit Log [BITP-476]
 * fixed exceeding maxBodyLength limit in call to Synthesis engine [BITP-463][BIT-112]
 * fixed missing vertical scrollbar in Local datasource list. [BITP-478][BIT-114]
-* allow data owner to disable rerun workflow. [BITP-475]
-* hide data source in Local list if simulator attached. [BITP-477]
+* allow data owner to disable rerun workflow. [BITP-475]. Newly created workflows will have this property disabled by default.
+* hide data source in Local list if simulator attached. [BITP-477]. Note that if doing an update on an existing installation, any existing workflows will have to be run again to register a new property that indicates they have a simulator attached.
 
 ***
 
