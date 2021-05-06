@@ -8,9 +8,11 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Tuesday May 11, 2021; FE 0.4.35; BE 0.6.35**
-* Simulator data source access not captured in the Audit Log [BITP-476]
-* exceeding maxBodyLength limit in call to Synthesis engine [BITP-463][BIT-112]
-* missing vertical scrollbar in Local datasource list. [BITP-478][BIT-114]
+* fixed Simulator data source access not captured in the Audit Log [BITP-476]
+* fixed exceeding maxBodyLength limit in call to Synthesis engine [BITP-463][BIT-112]
+* fixed missing vertical scrollbar in Local datasource list. [BITP-478][BIT-114]
+* allow data owner to disable rerun workflow. [BITP-475]
+* hide data source in Local list if simulator attached. [BITP-477]
 
 ***
 
