@@ -7,6 +7,12 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Thursday May 6, 2021; FE 0.4.36; BE 0.6.36**
+* fixed "Select should not allow two outputs" [BITP-483]
+* now fetches column names and generates fake preview data from Simulator after timeout [BITP-485]
+
+***
+
 **Thursday May 6, 2021; FE 0.4.35; BE 0.6.35**
 * fixed Simulator data source access not captured in the Audit Log [BITP-476]
 * fixed exceeding maxBodyLength limit in call to Synthesis engine [BITP-463][BIT-112]
