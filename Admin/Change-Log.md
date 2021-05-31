@@ -14,7 +14,7 @@ To check the build version of Bitnobi that you are currently using:
 * RA email templates to show host URL [BITP-493][BIT-115]
 * fixed Dialogs with long lists to use paging but not display vertical scroll bar [BITP-497]
 * Simulator datasource should ignore data transfer permissions [BITP-496][BIT-126]
-* health check for load balancer [BITP-500][BIT-129]. Doing an HTTPS GET on /gateway/health/ will return 200 and message "{"message":"Gateway Server is running"}" 
+* health check for load balancer [BITP-500][BIT-129]. Doing an HTTPS GET on `/gateway/health/` will return 200 and message "{"message":"Gateway Server is running"}" 
 
 ***
 
