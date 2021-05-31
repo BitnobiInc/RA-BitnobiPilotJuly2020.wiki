@@ -6,6 +6,18 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Monday May 31, 2021; FE 0.4.39; BE 0.6.39**
+* fail user signup if email already in use [BITP-442][BIT-93]
+* disable "Allow workflow rerun" checkbox for workflows generating a simulator [BITP-494][BIT-125]
+* when About App is closed, it should restore proper page title [BITP-492][BIT-123]
+* hide Remote and Source columns for Local and Data Transfer[BITP-491][BIT-119][BIT-122]
+* RA email templates to show host URL [BITP-493][BIT-115]
+* fixed Dialogs with long lists to use paging but not display vertical scroll bar [BITP-497]
+* Simulator datasource should ignore data transfer permissions [BITP-496][BIT-126]
+* health check for load balancer [BITP-500][BIT-129]. Doing an HTTPS GET on /gateway/health/ will return 200 and message "{"message":"Gateway Server is running"}" 
+
+***
+
 **Monday May 10, 2021; FE 0.4.37; BE 0.6.37**
 * expand preview not working for Upload datasource [BITP-490][BIT-117]
 * update hover message for Simulator data source [BITP-489][BIT-116]
