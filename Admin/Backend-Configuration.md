@@ -33,7 +33,8 @@ See the page [[Changing Email Configuration]] for more detail on configuring Bit
 | Variable name | Description | Default value |
 |---|---|---|
 | REPLICA | Enables replica-synthesis features in UI | if not present, the UI will disable Replica Synthesis features and labelling |
-| REPLICA_ANALYTICS_API_TOKEN | token string needed to authenticate with replica-synthesis API calls | |
+| REPLICA_ANALYTICS_API_CLIENT_ID| client ID and secret needed to authenticate with replica-synthesis API calls (v1.9.x and later)| |
+| REPLICA_ANALYTICS_API_CLIENT_SECRET | client ID and secret needed to authenticate with replica-synthesis API calls (v1.9.x and later)| |
 | REPLICA_ANALYTICS_BASE_URL | base URL for making API calls to replica-synthesis processes. If the replica-synthesis process is moved to a different VM this value may need to be updated. | |
 | REPLICA_TERM_CONDITION_LINK | URL for "Terms and Conditions" link displayed on signup screen | if not defined, link will open a browser tab to the Bitnobi login screen |
 | TIME_BETWEEN_STATUS_CHECKS | how often backend polls replica-synthesis for job status | 3000 seconds |
