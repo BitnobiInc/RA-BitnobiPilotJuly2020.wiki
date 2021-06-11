@@ -6,7 +6,12 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
-**Monday May 31, 2021; FE 0.4.39; BE 0.6.39**
+**Friday June 11, 2021; FE 0.4.39; BE 0.6.39**
+* WARNING - this build will work with replica-synthesis-api:1.9.x and later. Does not support older versions of replica-synthesis-api
+* support new authentication method for replica-synthesis-api:1.9.x. [BITP-503][BIT-104]
+* deployment scripts updated to prompt for Replica Client ID and Client Secret and removed prompt for Replica Access Token. [BITP-517]
+* new "Admin > Preloaded Simulators" page for discovering pre-loaded Simulators [BITP-506][BIT-91]
+* new feature to create a "placeholder workflow" for a discovered Simulator [BITP-507]. A placeholder workflow appears in the Workflows page and can be used to set Access Control for a discovered Simulator. A placeholder workflow cannot be edited or do Data Transfer.
 * fail user signup if email already in use [BITP-442][BIT-93]
 * disable "Allow workflow rerun" checkbox for workflows generating a simulator [BITP-494][BIT-125]
 * when About App is closed, it should restore proper page title [BITP-492][BIT-123]
