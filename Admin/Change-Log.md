@@ -6,6 +6,14 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Wednesday June 23, 2021; FE 0.4.40; BE 0.6.40**
+***
+* WARNING - this build has been tested with replica-synthesis-api:1.9.dev10 only. Authentication may not be compatible with earlier versions due to scope changes.
+* added read:info scope in Replica login request [BITP-531]
+* externalize Script Sample Templates as files in External/templates directory [BITP-525]
+* Closing "About App" window messes up Workflow name in editor. [BITP-534]
+
+
 **Friday June 11, 2021; FE 0.4.39; BE 0.6.39**
 * WARNING - this build will work with replica-synthesis-api:1.9.x and later. Does not support older versions of replica-synthesis-api
 * support new authentication method for replica-synthesis-api:1.9.x. [BITP-503][BIT-104]
