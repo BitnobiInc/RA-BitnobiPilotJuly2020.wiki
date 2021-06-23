@@ -11,7 +11,7 @@ To check the build version of Bitnobi that you are currently using:
 * added read:info scope in Replica login request [BITP-531]
 * externalize Script Sample Templates as files in External/templates directory [BITP-525]
 * Closing "About App" window messes up Workflow name in editor. [BITP-534]
-* enforce linux rules for Bitnobi usernames [BITP-536]
+* enforce linux rules for Bitnobi usernames [BITP-536]. Our JupyterHub deployment (TLJH) depends on linux user authentication for JupyterHub users, so when new Bitnobi user is created, the username must follow linux rules to create a JupyterHub user.
 
 ***
 
