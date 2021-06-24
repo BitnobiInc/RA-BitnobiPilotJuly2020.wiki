@@ -13,7 +13,7 @@ To check the build version of Bitnobi that you are currently using:
 * fixed closing "About App" window messes up Workflow name in editor. [BITP-534]
 * enforces linux rules for Bitnobi usernames [BITP-536]. Our JupyterHub deployment (TLJH) depends on linux user authentication for JupyterHub users, so when new Bitnobi user is created, the username must follow linux rules to create a JupyterHub user.
 * fixed error message for failing to download Simulator Attachment [BITP-532]
-* now includes originating user's email in replica API requests [BITP-504] [BIT-92]. We did not know how to access the Replica audit log, so this needs testing by Replica team to confirm.
+* now includes originating user's email in the FROM header for replica API requests [BITP-504] [BIT-92]. We did not know how to access the Replica audit log, so this needs testing by Replica team to confirm.
 
 ***
 
