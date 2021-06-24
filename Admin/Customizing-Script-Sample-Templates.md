@@ -1,5 +1,5 @@
 The Script element in the Bitnobi Workflow Editor has a button labelled "Sample Template".
-Pressing this button populates the editor pane with some sample code that is appropriate for language selected (currently Python or R).
+Pressing this button populates the editor pane with some sample code that is appropriate for the language selected (currently Python or R).
 This sample code can be customized for your Bitnobi installation by editing the appropriate file on your Bitnobi server.
 This requires operator access to the Bitnobi server through SSH. 
 
