@@ -5,6 +5,7 @@
 - [[Backup and Restore]]
 - [[Changing Email Configuration]]
 - [[Backend Configuration]]
+- [[Customizing Script Sample Templates]]
 - [[Configuring Script Element Resources]]
 - [[Frontend Configuration]]
 - [[Upgrading Bitnobi]]
