@@ -9,7 +9,7 @@ To check the build version of Bitnobi that you are currently using:
 **Wednesday June 23, 2021; FE 0.4.40; BE 0.6.40**
 * WARNING - this build has been tested with replica-synthesis-api:1.9.dev10 only. Authentication may not be compatible with earlier versions due to scope changes.
 * added read:info scope in Replica login request [BITP-531]
-* externalize Script Sample Templates as files in External/templates directory [BITP-525]
+* externalize Script Sample Templates as files in External/templates directory [BITP-525]. Also added a wiki page describing how to customize the templates: https://github.com/BitnobiInc/RA-BitnobiPilotJuly2020/wiki/Customizing-Script-Sample-Templates
 * Closing "About App" window messes up Workflow name in editor. [BITP-534]
 * enforce linux rules for Bitnobi usernames [BITP-536]. Our JupyterHub deployment (TLJH) depends on linux user authentication for JupyterHub users, so when new Bitnobi user is created, the username must follow linux rules to create a JupyterHub user.
 * fix error message for failing to download Simulator Attachment [BITP-532]
