@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Friday June 25, 2021; FE 0.4.41; BE 0.6.41**
+* enable/disable linux rules for username based on env variable. [follow-up to BITP-536] Now need to add environment variable `BITNOBI_USE_LINUX_USERNAME_RULES=true` to ~/ra-bitnobi/config/bitnobi_env.list to activate linux rules for username verification. Some Bitnobi partners are using email format for user names, but do not need JupyterHub functionality.
+
+***
+
 **Wednesday June 23, 2021; FE 0.4.40; BE 0.6.40**
 * WARNING - this build has been tested with replica-synthesis-api:1.9.dev10 only. Authentication may not be compatible with earlier versions due to scope changes.
 * added read:info scope in Replica login request [BITP-531]
