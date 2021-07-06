@@ -33,6 +33,20 @@ df = pd.read_csv(io.input_file)
 print(df)
 df.to_csv(io.output_file)
 ```
+Here is an alternative for fetching the data from io.get_input(). 
+This example also sets the dataframe column names from names in the first row. 
+This allows you to reference the columns by name (e.g. df['date']).
+```
+import pandas as pd
+# gets preview input from canvas
+bitnobi_input = io.get_input()
+
+#convert the data into dataframe
+df = pd.DataFrame(bitnobi_input, columns = None)
+header = list(df.iloc[0])
+df = df.iloc[1:]
+df.columns = header
+```
 * the output of `print()` statements are only visible in the `Script` editor. They are only for your debugging purposes and will not appear in the Bitnobi output data flow.
 
 ***
