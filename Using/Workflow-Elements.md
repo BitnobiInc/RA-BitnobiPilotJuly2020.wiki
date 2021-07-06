@@ -79,7 +79,7 @@ Only those results where the a policy matches your user attributes will appear i
 ## Script
 * allows writing a Python or R function to modify the data flow. 
 * in the properties of this element, there is an 'Open Editor' button that pops up an editor where you can compose your Python or R code.
-* pressing the "Sample Template" button will insert a sample program. Here is the Python version:
+* pressing the "Sample Template" button will insert a sample program. This can be customized in a Bitnobi installation and the steps are described in the Bitnobi Administration manual. Here is the default Python sample template:
 ```
  # gets and displays preview input from canvas
 bitnobiInput = io.getInput()
@@ -96,7 +96,10 @@ io.writeOutput(['john','2'])
 ```
 * Bitnobi provides the built-in functions `io.getInput()` for accessing the input data stream one row at a time and `io.writeOutput()` to write out one row at a time.
 * pressing the "Run" button in the lower right corner of the Python or R editor will execute the program with preview data and display the print statements in "Console" pane. The console output is for debugging only and will not appear in the Bitnobi output data flow. You must press the "Run" button to generate preview output for the next element.  
-* Now if you press the "Display output options" button it will pop up a pane to display the output from `io.writeOutput()` statements. This is the output data that will be relayed to the next workflow element.
+* while the script is running, the “Cancel” and “Apply” buttons are disabled. If the user presses the “Stop” button, it will stop the script run prematurely. This lets the user recover from running an infinite loop or other script coding error.
+* pressing the “Input Options” button on the top of the dialog will pop open a list of input column names. Clicking on one of these names will copy it to your clipboard and you can, for example, paste this into the script that you are editing.  
+* After running your script, if you press the "Output Option" button it will pop up a pane to display the output from io.writeOutput() statements. This is the output data that will be relayed to the next workflow element.
+* pressing the “Upload” button allows you to upload a python module (*.py file) or a .zip file containing a set of python modules. Any uploaded files will be added to your python execution path for the current workflow only. 
 * pressing the "Save" button saves the code and exits the Python editor. Pressing "Apply" in the Python properties will populate the Preview pane. Note that the "Apply" button does not execute the Python code, it is important to press the "Run" button before existing the Python editor otherwise no output preview data will be generated.
 
 ## Select
