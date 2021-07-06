@@ -99,7 +99,12 @@ io.writeOutput(['john','2'])
 * while the script is running, the “Cancel” and “Apply” buttons are disabled. If the user presses the “Stop” button, it will stop the script run prematurely. This lets the user recover from running an infinite loop or other script coding error.
 * pressing the “Input Options” button on the top of the dialog will pop open a list of input column names. Clicking on one of these names will copy it to your clipboard and you can, for example, paste this into the script that you are editing.  
 * After running your script, if you press the "Output Option" button it will pop up a pane to display the output from io.writeOutput() statements. This is the output data that will be relayed to the next workflow element.
-* pressing the “Upload” button allows you to upload a python module (*.py file) or a .zip file containing a set of python modules. Any uploaded files will be added to your python execution path for the current workflow only. When using the “R” language it accepts *.r files or a .zip file containing a set of R modules.
+* pressing the “Upload” button allows you to upload a python module (*.py file) or a .zip file containing a set of python modules. Any uploaded files will be added to your python execution path for the current workflow only. When using the “R” language it accepts *.r files or a .zip file containing a set of R modules. For example if you create a file named "my_module.py" that defines a function "hello" and then Upload it, you can call it from your Script element code as:
+```
+import my_module
+
+my_module.hello()
+```
 * pressing the "Save" button saves the code and exits the Python editor. Pressing "Apply" in the Python properties will populate the Preview pane. Note that the "Apply" button does not execute the Python code, it is important to press the "Run" button before existing the Python editor otherwise no output preview data will be generated.
 
 ## Select
