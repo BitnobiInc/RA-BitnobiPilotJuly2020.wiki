@@ -81,6 +81,7 @@ These let the Bitnobi backend know how to connect to MongoDB.
 | APP_ACCESS_TOKEN_EXPIRY | JSON web token expiry time in seconds.  | (60 * 5)  i.e. 5 minutes |
 | APP_REFRESH_TOKEN_EXPIRY | JSON web token is auto-refreshed until refresh token expires. Value is in seconds. | (60 * 60 * 24) i.e. 24 Hours |
 | BITNOBI_UPLOAD_PATH | path in backend container for holding uploaded files for Importer element. | /External/uploads |
+| BITNOBI_USE_LINUX_USERNAME_RULES | when defined Bitnobi will enforce linux username rules when a new user is created. This means that usernames must start with a lowercase or underscore, followed by zero to thirty alphanumeric characters | undefined |
 | SOCKET_PATH | path to docker socket in backend container. | /var/run/docker.sock |
 | APP_PASSWORD_HISTORY_THRESHOLD | Number of old password to be kept in history for NO-PASSWORD-REUSE policy | 12 |
 | APP_MAX_FILE_UPLOAD_SIZE_MBYTES | Maximum file size in Mbytes for uploading | 25 |
