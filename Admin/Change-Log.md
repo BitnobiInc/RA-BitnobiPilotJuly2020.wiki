@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Monday July 12, 2021; FE 0.4.41.dev1; BE 0.6.41.dev1**
+* contains first pass implementation of new dialog layout for Simulator Plan Editor features. The Synthesis workflow element now has 2 dialogs - “Select Operation” and “Synthesis Plan”. The existing Synthesis operations continue to work as before. The “Synthesis Plan” dialog features, are display-only at this point and are provided to RA to review the UI layout. [BITP-547]
+
+***
+
 **Friday June 25, 2021; FE 0.4.41; BE 0.6.41**
 * enable/disable linux rules for username based on env variable. [follow-up to BITP-536] Now need to add environment variable `BITNOBI_USE_LINUX_USERNAME_RULES=true` to ~/ra-bitnobi/config/bitnobi_env.list to activate linux rules for username verification. Some Bitnobi partners are using email format for user names, but do not need JupyterHub functionality.
 
