@@ -41,7 +41,7 @@ The order of the columns does not matter. The `bulk-user-create.sh` command iden
 
 Bitnobi will not allow creating duplicate usernames. If one of the rows in the .csv file has a username already in use, it will skip this row.
 
-Here is a sample .csv file:
+Here are the contents of a sample .csv file:
 ```
 firstName,lastName,email,username,password,attr_1,value_1,attr_2,value_2, attr_3, value_3, attr_4, value_4
 Fred,Flintsone,fred.flintstone@bedrock.com,fflintstone,test1234,organization,Slate quarry,department,rocks
