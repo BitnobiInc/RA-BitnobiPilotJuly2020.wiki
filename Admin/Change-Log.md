@@ -7,12 +7,23 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Wednesday July 21, 2021; FE 0.4.42; BE 0.6.42**
-* 
+* implements the third step of the new "Synthesis Plan" dialog as discussed in our meeting on July 13, 2021. If you upload a Synthesis Plan file, the "VariableSet" tab will display contents and allow you to modify them. When "Apply" is pressed, the synthesis plan file associated with the Synthesis element is modified accordingly. When the workflow is executed, the modified synthesis plan is used. [BITP-551]
+* modified the checkbox label in the "Synthesis Plan > Sources" tab, to now read "send synthesis plan". [BITP-559]
+* adjust the size of the "Simulator" workflow element dialog by clicking on the edge and dragging. [BITP-560] Enlarging the dialog makes long simulator names easier to read.
+* implemented a command line tool to create Bitnobi users in bulk. [BITP-561] Created a new wiki page describing how to use it: https://github.com/BitnobiInc/RA-BitnobiPilotJuly2020/wiki/Command-Line-Tools . To upgrade an existing Bitnobi deployment, pull in new docker images then 
+ copy over script files from the new "tools" directory:
+```
+cd ~/ra-bitnobi
+./stop.sh
+docker run --name temp-container-name ra-bitnobi-backend /bin/true
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/tools .
+docker rm temp-container-name
+```  
 
 ***
 
 **Friday July 16, 2021; FE 0.4.41.dev2; BE 0.6.41.dev2**
-* contains second pass implementation of new "Synthesis Plan" dialog as discussed in our meeting on July 13, 2021. This dialog has the simplified "Source" tab and if you upload a Synthesis Plan file, the "VariableSet" tab will display contents. Changes to "VariableSet" tab are not saved yet (next step).
+* implements the second step of the new "Synthesis Plan" dialog as discussed in our meeting on July 13, 2021. This dialog has the simplified "Source" tab and if you upload a Synthesis Plan file, the "VariableSet" tab will display contents. Changes to "VariableSet" tab are not saved yet (next step).
 
 ***
 
