@@ -1,13 +1,13 @@
-There are a few extra command line tools to help with Bitnobi administration.
+There are some command line tools to help with Bitnobi administration.
 To access these tools you need to SSH and log into the server hosting Bitnobi, open a terminal window and change to the directory where Bitnobi is installed (e.g. `~/ra-bitnobi`), then go to the `tools` subdirectory.
 
 ### Summary of Command Line Tools
 
 | Name | Description | usage |
 |----|----|----|
-|bulk-user-create.sh| bulk creation of Bitnobi users from a .csv file. Prompts user for the Bitnobi root password. | ./bulk-user-create.sh input_file.csv |
-|list-users.sh| lists all defined Bitnobi users along with parameters and attributes in a .csv format | ./list-users.sh |
-|list-workflows.sh | generates a summary of all workflows in .csv format | ./list-workflows.sh |
+|**bulk-user-create.sh**| bulk creation of Bitnobi users from a .csv file. Prompts user for the Bitnobi root password. | ./bulk-user-create.sh input_file.csv |
+|**list-users.sh**| lists all defined Bitnobi users along with parameters and attributes in a .csv format | ./list-users.sh |
+|**list-workflows.sh**| generates a summary of all workflows in .csv format | ./list-workflows.sh |
 
 
 ### Bulk User Create command
@@ -51,6 +51,8 @@ Barney,Rubble,barney.rubble@bedrock.com,barney,test1234,organization,Slate quarr
 
 Note that the 3rd line in this case is missing the username. This line will be ignored.
 This example contains only two of the four possible attribute name/value pairs. If you leave an attribute name blank, it will be ignored.
+
+The `list-users.sh` command is useful for checking which users already exit, and then verifying which users were created during a bulk create.
 
 
 
