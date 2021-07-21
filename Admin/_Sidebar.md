@@ -10,5 +10,6 @@
 - [[Frontend Configuration]]
 - [[Upgrading Bitnobi]]
 - [[Changing Jupyter Password]]
+- [[Command Line Tools]]
 - [[Change Log]]
 
