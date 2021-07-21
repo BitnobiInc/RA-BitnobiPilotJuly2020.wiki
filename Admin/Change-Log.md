@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Wednesday July 21, 2021; FE 0.4.42; BE 0.6.42**
+* 
+
+***
+
 **Friday July 16, 2021; FE 0.4.41.dev2; BE 0.6.41.dev2**
 * contains second pass implementation of new "Synthesis Plan" dialog as discussed in our meeting on July 13, 2021. This dialog has the simplified "Source" tab and if you upload a Synthesis Plan file, the "VariableSet" tab will display contents. Changes to "VariableSet" tab are not saved yet (next step).
 
