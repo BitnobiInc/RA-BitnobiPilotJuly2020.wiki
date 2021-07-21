@@ -54,5 +54,5 @@ This example contains only two of the four possible attribute name/value pairs. 
 
 The `list-users.sh` command is useful for checking which users already exist, and then verifying which users were created during a bulk create.
 
-
+It is likely that you will be using Excel to create the .csv file for you bulk user creation. Just create a .csv file with the sample contents above, edit in Excel and then use SCP to transfer the file to your Bitnobi VM.
 
