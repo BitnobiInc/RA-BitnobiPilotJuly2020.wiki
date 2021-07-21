@@ -5,9 +5,9 @@ To access these tools you need to SSH and log into the server hosting Bitnobi, o
 
 | Name | Description | usage |
 |----|----|----|
-|**bulk-user-create.sh**| bulk creation of Bitnobi users from a .csv file. Prompts user for the Bitnobi root password. | ./bulk-user-create.sh input_file.csv |
-|**list-users.sh**| lists all defined Bitnobi users along with parameters and attributes in a .csv format | ./list-users.sh |
-|**list-workflows.sh**| generates a summary of all workflows in .csv format | ./list-workflows.sh |
+|`bulk-user-create.sh`| bulk creation of Bitnobi users from a .csv file. Prompts user for the Bitnobi root password. | ./bulk-user-create.sh input_file.csv |
+|`list-users.sh`| lists all defined Bitnobi users along with parameters and attributes in a .csv format | ./list-users.sh |
+|`list-workflows.sh`| generates a summary of all workflows in .csv format | ./list-workflows.sh |
 
 
 ### Bulk User Create command
