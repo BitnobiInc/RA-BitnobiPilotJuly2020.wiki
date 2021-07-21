@@ -52,7 +52,7 @@ Barney,Rubble,barney.rubble@bedrock.com,barney,test1234,organization,Slate quarr
 Note that the 3rd line in this case is missing the username. This line will be ignored.
 This example contains only two of the four possible attribute name/value pairs. If you leave an attribute name blank, it will be ignored.
 
-The `list-users.sh` command is useful for checking which users already exit, and then verifying which users were created during a bulk create.
+The `list-users.sh` command is useful for checking which users already exist, and then verifying which users were created during a bulk create.
 
 
 
