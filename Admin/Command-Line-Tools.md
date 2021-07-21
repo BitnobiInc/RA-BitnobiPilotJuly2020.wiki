@@ -43,7 +43,7 @@ Bitnobi will not allow creating duplicate usernames. If one of the rows in the .
 
 Here are the contents of a sample .csv file:
 ```
-firstName,lastName,email,username,password,attr_1,value_1,attr_2,value_2, attr_3, value_3, attr_4, value_4
+firstName,lastName,email,username,password,attr_1,value_1,attr_2,value_2,attr_3,value_3,attr_4,value_4
 Fred,Flintsone,fred.flintstone@bedrock.com,fflintstone,test1234,organization,Slate quarry,department,rocks
 First, Last,
 Barney,Rubble,barney.rubble@bedrock.com,barney,test1234,organization,Slate quarry,,
