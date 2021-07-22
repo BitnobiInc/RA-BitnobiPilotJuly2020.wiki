@@ -1,6 +1,8 @@
 There are some command line tools to help with Bitnobi administration.
 To access these tools you need to SSH and log into the server hosting Bitnobi, open a terminal window and change to the directory where Bitnobi is installed (e.g. `~/ra-bitnobi`), then go to the `tools` subdirectory.
 
+These tools require that Bitnobi containers be up and running.
+
 ### Summary of Command Line Tools
 
 | Name | Description | usage |
