@@ -16,8 +16,6 @@ The "VariableSet" tab will display contents and allow you to modify them. When "
 
 ***
 
-***
-
 **Wednesday July 21, 2021; FE 0.4.42; BE 0.6.42**
 * implements the third step of the new "Synthesis Plan" dialog as discussed in our meeting on July 13, 2021. If you upload a Synthesis Plan file, the "VariableSet" tab will display contents and allow you to modify them. When "Apply" is pressed, the synthesis plan file associated with the Synthesis element is modified accordingly. When the workflow is executed, the modified synthesis plan is used. [BITP-551] [BIT-110, 111]
 * modified the checkbox label in the "Synthesis Plan > Sources" tab, to now read "send synthesis plan". [BITP-559]
