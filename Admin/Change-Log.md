@@ -6,7 +6,7 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
-**Thursday August 04 , 2021; FE 0.4.44; BE 0.6.44**
+**Wednesday August 04 , 2021; FE 0.4.44; BE 0.6.44**
 * Should warning about Synthesis Plan not being uploaded or created be automatically removed when Synthesis Plan Status: ready  [BITP576][BIT-139]
 * Spelling mistake in Synthesis Plan panel [BITP-575][BITP-138]
 * Delete cloned workflow when error occur and `stop` workflow is pressed [BITP-574]
