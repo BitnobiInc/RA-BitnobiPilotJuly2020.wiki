@@ -4,6 +4,15 @@ To check the build version of Bitnobi that you are currently using:
 * Log into your Bitnobi UI as any user.
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 
+***
+
+**Thursday August 04 , 2021; FE 0.4.44; BE 0.6.44**
+* Should warning about Synthesis Plan not being uploaded or created be automatically removed when Synthesis Plan Status: ready  [BITP576][BIT-139]
+* Spelling mistake in Synthesis Plan panel [BITP-575][BITP-138]
+* Delete cloned workflow when error occur and `stop` workflow is pressed [BITP-574]
+* Apply button in Variables step should be disabled when file is generating [BITP-577]
+* X ( CLOSE BUTTON ) does not close Create Data Transfer dialog [BITP-566][BITP-135]
+* When uploading customized synthesis plan should override generated synthesis plan , if exist,  and display associated variables set accordingly[BITP-578]
 
 ***
 
