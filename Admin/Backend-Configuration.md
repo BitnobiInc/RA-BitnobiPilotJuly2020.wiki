@@ -18,6 +18,7 @@ See the page [[Changing Email Configuration]] for more detail on configuring Bit
 
 | Variable name | Description | Default value |
 |---|---|---|
+|DISABLE_EMAIL|If this variable is defined then Bitnobi will not attempt to send email notifications.|normally not defined|
 | MAILER_FROM | "from" value used when Bitnobi sends an email | |
 | MAILER_HOST | host name for email server | |
 | MAILER_PORT | port number for email server | |
