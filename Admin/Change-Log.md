@@ -6,6 +6,19 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Friday August 06 , 2021; FE 0.4.45; BE 0.6.45**
+* Simulator dialog too small for default [BITP-583] [BIT-143]
+* add adjustable width to Simulator dialog and columns [BITP-560]
+* change label to "send synthesis plan" [BITP-559]
+* clear Script editor when language is changed [BITP-546] [BIT-]
+* message displayed continuously after Data Transfer with CSV. [BITP-579] [BIT-135]
+* message flashes during Data Transfer download operation [BITP-567][BIT-135]
+* update the link point to https://www.replica-analytics.com/Replica-Synthesis-Software in the login page [BITP-580][BIT-142]
+* add column for "Active" in User Attributes Management UI [BITP-557]
+* removed Elapsed Time from Workflow info block [BITP-582][BIT-141]
+
+***
+
 **Wednesday August 04 , 2021; FE 0.4.44; BE 0.6.44**
 * Should warning about Synthesis Plan not being uploaded or created be automatically removed when Synthesis Plan Status: ready  [BITP576][BIT-139]
 * Spelling mistake in Synthesis Plan panel [BITP-575][BITP-138]
