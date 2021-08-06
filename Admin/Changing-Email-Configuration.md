@@ -68,4 +68,9 @@ SMTP_PASSWORD=
 SENDGRID_API_KEY=
 ```
 
-
+## Disabling Email Notifications
+Normally email notifications should be enabled, but if you do not want Bitnobi to attempt to send any email notifications the you can add this line:
+```
+DISABLE_EMAIL=true
+```
+To re-enable email, simply delete the line and restart Bitnobi.
