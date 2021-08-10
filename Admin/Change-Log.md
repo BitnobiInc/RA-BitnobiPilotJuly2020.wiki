@@ -15,7 +15,7 @@ REPLICA_API_SCOPES="read:job write:job delete:job read:simulator write:simulator
 * fixed Access Control Policy list problems when > 10 policies [BITP-569]
 * fix error message for email already in use when creating a new user [BITP-587] [BIT-93]
 * disable JupyterHub Data Transfer and Open JupyterHub button if JupyterHub disabled [BITP-588] [BIT-148]
-* when DISABLE_EMAIL set, email actions are now greyed out [BITP-589] [BIT-149]. If password reset attempted, will now get a warning that it is disabled.
+* when DISABLE_EMAIL set, email actions are now greyed out [BITP-589] [BIT-149]. If password reset attempted, will now get a warning that this feature is disabled.
 * fixed Clicking "Send Synthesis Plan" checkbox does not activate "Apply" button [BITP-600] [BIT-150]
 
 ***
