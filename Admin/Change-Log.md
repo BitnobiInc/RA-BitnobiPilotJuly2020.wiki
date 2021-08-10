@@ -6,7 +6,21 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
-**Friday August 06 , 2021; FE 0.4.45; BE 0.6.45**
+**Tuesday August 10, 2021; FE 0.4.46; BE 0.6.46**
+* make Replica scopes configurable in Bitnobi [BITP-565]. Now requires setting new environment variable in `~/ra-bitnobi/config/bitnobi_env.list`.
+```
+REPLICA_API_SCOPES="read:job write:job delete:job read:simulator write:simulator delete:simulator read:usage_license read:info"
+```
+* hide "sources" column in Data Transfer page [BITP-584]
+* fixed Access Control Policy list problems when > 10 policies [BITP-569]
+* fix error message for email already in use when creating a new user [BITP-587] [BIT-93]
+* disable JupyterHub Data Transfer and Open JupyterHub button if JupyterHub disabled [BITP-588] [BIT-148]
+* when DISABLE_EMAIL set, email actions are now greyed out [BITP-589] [BIT-149]. If password reset attempted, will now get a warning that it is disabled.
+* fixed Clicking "Send Synthesis Plan" checkbox does not activate "Apply" button [BITP-600] [BIT-150]
+
+***
+
+**Friday August 06, 2021; FE 0.4.45; BE 0.6.45**
 * Simulator dialog too small for default [BITP-583] [BIT-143]
 * add adjustable width to Simulator dialog and columns [BITP-560]
 * change label to "send synthesis plan" [BITP-559]
