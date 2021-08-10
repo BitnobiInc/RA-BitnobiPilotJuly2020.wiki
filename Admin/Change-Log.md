@@ -11,7 +11,7 @@ To check the build version of Bitnobi that you are currently using:
 ```
 REPLICA_API_SCOPES="read:job write:job delete:job read:simulator write:simulator delete:simulator read:usage_license read:info"
 ```
-* hide "sources" column in Data Transfer page [BITP-584]
+* hide "sources" column in Data Transfer page [BITP-584][BIT-122]
 * fixed Access Control Policy list problems when > 10 policies [BITP-569]
 * fix error message for email already in use when creating a new user [BITP-587] [BIT-93]
 * disable JupyterHub Data Transfer and Open JupyterHub button if JupyterHub disabled [BITP-588] [BIT-148]
