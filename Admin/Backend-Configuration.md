@@ -40,6 +40,7 @@ See the page [[Changing Email Configuration]] for more detail on configuring Bit
 | REPLICA_TERM_CONDITION_LINK | URL for "Terms and Conditions" link displayed on signup screen | if not defined, link will open a browser tab to the Bitnobi login screen |
 | TIME_BETWEEN_STATUS_CHECKS | how often backend polls replica-synthesis for job status | 3000 seconds |
 | REPLICA_MAX_SIMULATOR_ATTACHMENT | Maximum number of files that can be attached to a Simulator model | 5 |
+| REPLICA_API_SCOPES | string of scopes to be used when Bitnobi authenticates with replica-synthesis-api. e.g. "read:job write:job delete:job read:simulator write:simulator delete:simulator read:usage_license read:info" | none |
 
 ***
 
@@ -101,7 +102,6 @@ These should never be changed.
 | VAULT_ADDR | URL used by backend to connect to vault process |  |
 | VAULT_SKIP_VERIFY |  |  |
 | VAULT_TOKEN | token used by backend to authenticate with vault |  |
-
 
 
 
