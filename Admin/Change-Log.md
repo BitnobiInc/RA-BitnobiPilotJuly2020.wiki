@@ -6,6 +6,12 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Wednesday August 11, 2021; FE 0.4.47; BE 0.6.47**
+* Save button in Synthesis Plan Dialog must not call synthesis [BITP-603] [BIT-152]
+* Synthesis Plan cancel operation must clear the cached state. [BITP-604] [BIT-152]
+
+***
+
 **Tuesday August 10, 2021; FE 0.4.46; BE 0.6.46**
 * make Replica scopes configurable in Bitnobi [BITP-565]. Now requires setting new environment variable in `~/ra-bitnobi/config/bitnobi_env.list`.
 ```
