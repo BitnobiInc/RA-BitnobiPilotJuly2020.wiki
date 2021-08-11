@@ -9,6 +9,7 @@ To check the build version of Bitnobi that you are currently using:
 **Wednesday August 11, 2021; FE 0.4.47; BE 0.6.47**
 * Save button in Synthesis Plan Dialog must not call synthesis [BITP-603] [BIT-152]
 * Synthesis Plan cancel operation must clear the cached state. [BITP-604] [BIT-152]
+* Apply for Result element must be greyed out until an input is attached. [BITP-606]
 
 ***
 
