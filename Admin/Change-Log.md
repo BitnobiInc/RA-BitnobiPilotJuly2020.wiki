@@ -6,6 +6,12 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Thursday August 12, 2021; FE 0.4.48; BE 0.6.48**
+* fixed verification of Synthesis Plan Variables on Save operation [BITP-607] [BIT-155]
+* fixed unexpected failures in Create Synthesis Plan [BITP-608][BIT-151]
+
+***
+
 **Wednesday August 11, 2021; FE 0.4.47; BE 0.6.47**
 * Save button in Synthesis Plan Dialog must not call synthesis [BITP-603] [BIT-152]
 * Synthesis Plan cancel operation must clear the cached state. [BITP-604] [BIT-152]
