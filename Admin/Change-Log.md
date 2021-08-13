@@ -8,7 +8,8 @@ To check the build version of Bitnobi that you are currently using:
 
 **Thursday August 12, 2021; FE 0.4.48; BE 0.6.48**
 * fixed verification of Synthesis Plan Variables on Save operation [BITP-607] [BIT-155]
-* fixed unexpected failures in Create Synthesis Plan [BITP-608][BIT-151]
+* fixed unexpected failures in Create Synthesis Plan creating zombie clone-workflow-xxx entries [BITP-608][BIT-151, 140]
+* fixed Save button not enabled when synthesis plan file is uploaded. [BIT-157]
 
 ***
 
