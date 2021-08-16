@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Monday August 16, 2021; FE 0.4.50; BE 0.6.50**
+* fixed additional issues in Synthesis Save and Apply actions conflicts [BITP-609]
+
+***
+
 **Friday August 13, 2021; FE 0.4.49; BE 0.6.49**
 * fixed Synthesis Save and Apply actions conflicts [BITP-609]
 * re-enable status display in Workflow info block [BITP-610]
