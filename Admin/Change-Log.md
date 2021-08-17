@@ -8,6 +8,7 @@ To check the build version of Bitnobi that you are currently using:
 
 **Monday August 16, 2021; FE 0.4.50; BE 0.6.50**
 * fixed additional issues in Synthesis Save and Apply actions conflicts [BITP-609]
+* fixed Script element failure when used for "Create Synthesis Plan" (i.e. conflict with cloned workflow execution) [BITP-611]
 
 ***
 
