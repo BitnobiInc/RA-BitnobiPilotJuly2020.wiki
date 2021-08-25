@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Wednesday August 25, 2021; FE 0.4.51; BE 0.6.51**
+* now using "generate_preview=true" parameter when generating Simulator preview data in the Workflow Editor. This provides a much faster response time with complex simulators, typically around 5 seconds. [BITP-628][BIT-165]
+
+***
+
 **Monday August 16, 2021; FE 0.4.50; BE 0.6.50**
 * fixed additional issues in Synthesis Save and Apply actions conflicts [BITP-609]
 * fixed Script element failure when used for "Create Synthesis Plan" (i.e. conflict with cloned workflow execution) [BITP-611]
