@@ -7,7 +7,7 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Wednesday August 25, 2021; FE 0.4.51; BE 0.6.51**
-* now using "generate_preview=true" parameter when generating Simulator preview data in the Workflow Editor. This provides a much faster response time with complex simulators, typically around 5 seconds. [BITP-628][BIT-165]
+* now using "generate_preview=true" parameter in the call to the replica-synthesis-api when generating Simulator preview data in the Workflow Editor. This provides a much faster response time with complex simulators, typically around 5 seconds. [BITP-628][BIT-165]
 
 ***
 
