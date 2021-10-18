@@ -12,13 +12,13 @@ To check the build version of Bitnobi that you are currently using:
 * fixed data preview fails for 640K rows by 352 column Upload. [BITP-640]
 * increased Workflow max description length to 500 chars. [BITP-639]
 * add Longitudinal Simulator support to Preloaded Simulators Management [BITP-632] Not yet tested end-to-end, waiting for replicasynthesis build the supports longitudinal simulators. If upgrading a Bitnobi that already has pre-loaded simulators, it is necessary to migrate these entries.
-Bitnobi must be stopped before running migrate-bitnobi-be.sh. when you run the migrate-bitnobi-be.sh command it will present you with two options:
+Bitnobi must be stopped before running `migrate-bitnobi-be.sh`. when you run the `migrate-bitnobi-be.sh` command it will present you with two options:
 ```
 0 - clean-up-collections-and-external-folder.js
 1 - update-preloaded-simulators.js
 ```
 Running option 1 will migrate the workflow preloaded simulator attributes to their new format.
-Running option 0 will delete all Bitnobi contents except for user accounts and policies. 
+Running option 0 will delete all Bitnobi contents except for user accounts and policies. This is sometimes useful for testing purposes.
 
 ***
 
