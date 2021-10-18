@@ -6,6 +6,16 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Monday October 18, 2021; FE 0.4.53; BE 0.6.53**
+* fixed "Send synthesis plan" cannot be disabled once enabled and saved. [BITP-615]
+* fixed Back button in Synthesis Plan dialog must preserve edits. [BITP-605]
+* fixed data preview fails for 640K rows by 352 column Upload. [BITP-640]
+* increased Workflow max description length to 500 chars. [BITP-639]
+* add Longitudinal Simulator support to Preloaded Simulators Management [BITP-632] Not yet tested end-to-end, waiting for replicasynthesis build the supports longitudinal simulators. If upgrading a Bitnobi that already has pre-loaded simulators, it is necessary to migrate these entries.
+
+
+***
+
 **Wednesday August 25, 2021; FE 0.4.51; BE 0.6.51**
 * now using "generate_preview=true" parameter in the call to the replica-synthesis-api when generating Simulator preview data in the Workflow Editor. This provides a much faster response time with complex simulators, typically around 5 seconds. [BITP-628][BIT-165]
 
