@@ -11,7 +11,7 @@ To check the build version of Bitnobi that you are currently using:
 * fixed Back button in Synthesis Plan dialog must preserve edits. [BITP-605]
 * fixed data preview fails for 640K rows by 352 column Upload. [BITP-640]
 * increased Workflow max description length to 500 chars. [BITP-639]
-* add Longitudinal Simulator support to Preloaded Simulators Management [BITP-632] Not yet tested end-to-end, waiting for replicasynthesis build that supports longitudinal simulators. If upgrading a Bitnobi that already has pre-loaded simulators, it is necessary to migrate these entries.
+* add Longitudinal Simulator support to Preloaded Simulators Management [BITP-632] Not yet tested end-to-end, waiting for replicasynthesis build and sample simulator that supports longitudinal simulators. If upgrading a Bitnobi that already has pre-loaded simulators, it is necessary to migrate these entries.
 Bitnobi must be stopped before running `migrate-bitnobi-be.sh`. when you run the `migrate-bitnobi-be.sh` command it will present you with two options:
 ```
 0 - clean-up-collections-and-external-folder.js
