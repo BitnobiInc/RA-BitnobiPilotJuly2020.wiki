@@ -7,7 +7,7 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Thursday October 21, 2021; FE 0.4.54; BE 0.6.54**
-* fixed inadequate error message when Workflow description max length exceeded [BITP-638]
+* fixed inadequate error message when Workflow name or description max length exceeded [BITP-638]
 * fixed cannot change just Report name or just description [BITP-647]
 * fixed longitudinal simulator should only link to Multi Result [BITP-659]
 * display simulator type in Preloaded Simulators page [BITP-658]
