@@ -6,6 +6,15 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Thursday October 21, 2021; FE 0.4.54; BE 0.6.54**
+* fixed inadequate error message when Workflow description max length exceeded [BITP-638]
+* fixed cannot change just Report name or just description [BITP-647]
+* fixed longitudinal simulator should only link to Multi Result [BITP-659]
+* display simulator type in Preloaded Simulators page [BITP-658]
+* fixed Reports and Data Transfer should not allow "placeholder" workflows as datasource [BITP-660, 661]
+
+***
+
 **Monday October 18, 2021; FE 0.4.53; BE 0.6.53**
 * fixed "Send synthesis plan" cannot be disabled once enabled and saved. [BITP-615]
 * fixed Back button in Synthesis Plan dialog must preserve edits. [BITP-605]
