@@ -29,6 +29,7 @@ Bitnobi must be stopped before running `migrate-bitnobi-be.sh`. when you run the
 ```
 Running option 1 will migrate the workflow preloaded simulator attributes to their new format.
 Running option 0 will delete all Bitnobi contents except for user accounts and policies. This is sometimes useful for testing purposes.
+* Data Transfer download Longitudinal result as zip file [BITP-635]
 
 ***
 
