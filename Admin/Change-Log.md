@@ -12,6 +12,7 @@ To check the build version of Bitnobi that you are currently using:
 * fixed longitudinal simulator should only link to Multi Result [BITP-659]
 * display simulator type in Preloaded Simulators page [BITP-658]
 * fixed Reports and Data Transfer should not allow "placeholder" workflows as datasource [BITP-660, 661]
+* Data Transfer transfer Longitudinal result to JupyterHub [BITP-636]
 
 ***
 
