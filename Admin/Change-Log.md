@@ -6,6 +6,13 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Thursday October 28, 2021; FE 0.4.54-hf1; BE 0.6.54 built from replica-synthesis-2.0 branches**
+* implemented disable upload to Jupyter Data Transfer type in Workflows page if no JupyterHub available [BITP-671]
+* reverted Option names for Workflows and Reports to use Edit/Rename instead of Open/Edit. [BITP-673]
+* update pop-up help for Multi Result element. [BITP-670]
+
+***
+
 **Thursday October 21, 2021; FE 0.4.54; BE 0.6.54**
 * fixed inadequate error message when Workflow name or description max length exceeded [BITP-638]
 * fixed cannot change just Report name or just description [BITP-647]
