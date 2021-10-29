@@ -26,6 +26,7 @@ To check the build version of Bitnobi that you are currently using:
 * fixed Reports and Data Transfer should not allow "placeholder" workflows as datasource [BITP-660, 661]
 * Data Transfer transfer Longitudinal result to JupyterHub [BITP-636]
 * require Simulator name and description before allowing attachments or Apply operation [BITP-662]
+* fixed workflow progress not being updated in UI [BITP-656]
 
 ***
 
