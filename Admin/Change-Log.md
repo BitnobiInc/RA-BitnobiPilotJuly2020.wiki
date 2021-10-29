@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Friday October 29, 2021; FE 0.4.54-hf2; BE 0.6.54 built from replica-synthesis-2.0 branches**
+* fix for UI idle spinner intermittently getting stuck during Preview data data generation.
+
+***
+
 **Thursday October 28, 2021; FE 0.4.54-hf1; BE 0.6.54 built from replica-synthesis-2.0 branches**
 * implemented disable upload to Jupyter Data Transfer type in Workflows page if no JupyterHub available [BITP-671]
 * reverted Option names for Workflows and Reports to use Edit/Rename instead of Open/Edit. [BITP-673]
