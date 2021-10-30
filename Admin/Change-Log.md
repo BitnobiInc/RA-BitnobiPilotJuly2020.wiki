@@ -11,7 +11,7 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
-**Friday October 29, 2021; FE 0.4.54-hf2; BE 0.6.54-hf1 built from replica-synthesis-2.0 branches**
+**Friday October 29, 2021; FE 0.4.54-hf2 built from replica-synthesis-2.0 branches**
 * fix for UI idle spinner intermittently getting stuck during Preview on Result element.
 
 ***
