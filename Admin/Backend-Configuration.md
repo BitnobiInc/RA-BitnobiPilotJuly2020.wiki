@@ -18,7 +18,7 @@ See the page [[Changing Email Configuration]] for more detail on configuring Bit
 
 | Variable name | Description | Default value |
 |---|---|---|
-|DISABLE_EMAIL|If this variable is defined then Bitnobi will not attempt to send email notifications.|normally not defined|
+|DISABLE_EMAIL| Switch to prevent Bitnobi from trying to send email notifications.| Email is enabled if set to false or not defined, disabled if set to true.|
 | MAILER_FROM | "from" value used when Bitnobi sends an email | |
 | MAILER_HOST | host name for email server | |
 | MAILER_PORT | port number for email server | |
@@ -33,7 +33,7 @@ See the page [[Changing Email Configuration]] for more detail on configuring Bit
 
 | Variable name | Description | Default value |
 |---|---|---|
-| REPLICA | Enables replica-synthesis features in UI | if not present, the UI will disable Replica Synthesis features and labelling |
+| REPLICA | Enables replica-synthesis features and labelling in UI | Disabled if set to false or not defined, enabled if set to true. |
 | REPLICA_ANALYTICS_API_CLIENT_ID| client ID and secret needed to authenticate with replica-synthesis API calls (v1.9.x and later)| |
 | REPLICA_ANALYTICS_API_CLIENT_SECRET | client ID and secret needed to authenticate with replica-synthesis API calls (v1.9.x and later)| |
 | REPLICA_ANALYTICS_BASE_URL | base URL for making API calls to replica-synthesis processes. If the replica-synthesis process is moved to a different VM this value may need to be updated. | |
