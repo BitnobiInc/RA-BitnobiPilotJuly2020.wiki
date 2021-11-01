@@ -5,7 +5,7 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
-**Monday November 1, 2021; FE 0.6.54-hf3 built from replica-synthesis-2.0 branch**
+**Monday November 1, 2021; FE 0.4.54-hf3 built from replica-synthesis-2.0 branch**
 * hide the "rerun workflows" checkboxes in the UI [BITP-675]
 
 ***
