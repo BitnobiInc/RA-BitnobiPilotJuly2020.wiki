@@ -63,7 +63,7 @@ Only those results where the a policy matches your user attributes will appear i
 
 ## Upload
 * allows uploading an external data file to Bitnobi to use a a datasource.
-* supports comma separated values (.csv) files and JSON (.json) format files.
+* supports comma separated values (.csv) files and JSON (.json) format files. Also supports pre-zipped .csv files but in this case the zip file must contain exactly one .csv file.
 * automatically detects column data type but allows the user to over ride the data type.
 
 *** 
