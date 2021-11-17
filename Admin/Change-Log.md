@@ -6,7 +6,7 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Wednesday November 17, 2021; BE 0.6.54-hf4 and FE 0.4.54-hf4 built from replica-synthesis-2.0 branches**
-* support upload of user zipped .csv file [BITP-701]
+* support upload of user zipped .csv file [BITP-701]. The zip file must contain exactly one .csv file.
 
 ***
 
