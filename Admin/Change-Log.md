@@ -5,9 +5,13 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
-**Wednesday November 24, 2021; BE 0.6.54-debug1 and FE 0.4.54-debug1 built from replica-synthesis-2.0 branches**
-* added extra logging to Upload dialog UI for ZIP files [BITP-704  Upload zipped CSV fails with 2.48 GB csv file]. 
-* added extra logging in Workflow Synthesis execution to debug [BITP-705 workflow call to synthesis fails for large dataset].
+**Thursday November 25, 2021; BE 0.6.54-debug2 built from replica-synthesis-2.0 branches**
+* temporarily disabled token expiry date checking for upload API call [BITP-704][BIT-174]
+
+***
+
+**Wednesday November 17, 2021; BE 0.6.54-hf4 and FE 0.4.54-hf4 built from replica-synthesis-2.0 branches**
+* support upload of user zipped .csv file [BITP-701]. The zip file must contain exactly one .csv file.
 
 ***
 
