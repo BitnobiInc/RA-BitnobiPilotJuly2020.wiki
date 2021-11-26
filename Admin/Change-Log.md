@@ -5,8 +5,14 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
+**Friday November 25, 2021; BE 0.6.54-debug4 built from replica-synthesis-2.0 branches**
+* increased the timeout when communicating with replicas-synthesis-api from 30 seconds to 90 seconds. This appears to fix the problem "workflow call to synthesis fails for large dataset" [BITP-705][BIT-174]
+* added some new Replica Synthesis states for workflow to check when Synthesis is complete.
+
+***
+
 **Thursday November 25, 2021; BE 0.6.54-debug2 built from replica-synthesis-2.0 branches**
-* temporarily disabled token expiry date checking for upload API call [BITP-704][BIT-174]
+* temporarily disabled token expiry date checking for upload API call. This allows larger zipped CSV files to be uploaded without hitting a timeout [BITP-706, 704][BIT-175]
 
 ***
 
