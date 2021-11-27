@@ -3,6 +3,12 @@ The releases are summarized below based on build date. Unless otherwise noted, d
 To check the build version of Bitnobi that you are currently using:
 * Log into your Bitnobi UI as any user.
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
+
+***
+
+**Saturday November 26, 2021; BE 0.6.54-debug5 built from replica-synthesis-2.0 branches**
+* Alan still reported a problem with "workflow call to synthesis fails for large dataset" [BITP-705][BIT-174] so added a call GET /info in the workflow prior to any Synthesis or Simulator calls to guarantee a bearerToken refresh prior to the calls that send large form data to Replica. 
+
 ***
 
 **Friday November 25, 2021; BE 0.6.54-debug4 built from replica-synthesis-2.0 branches**
