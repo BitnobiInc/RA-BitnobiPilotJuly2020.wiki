@@ -87,7 +87,8 @@ These let the Bitnobi backend know how to connect to MongoDB.
 | SOCKET_PATH | path to docker socket in backend container. | /var/run/docker.sock |
 | APP_PASSWORD_HISTORY_THRESHOLD | Number of old password to be kept in history for NO-PASSWORD-REUSE policy | 12 |
 | APP_MAX_FILE_UPLOAD_SIZE_MBYTES | Maximum file size in Mbytes for uploading | 25 |
-
+| MEMORY_USE_LOGGING| Set to true to log memory use during workflow execution. | false |
+| MEMORY_USE_LOGGING_PERIOD_MSEC| sets the period in MSec for memory use logging. | 30000 |
 
 
 ***
