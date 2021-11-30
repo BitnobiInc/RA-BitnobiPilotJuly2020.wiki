@@ -6,6 +6,12 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Tuesday November 30, 2021; BE 0.6.54-hf5 built from replica-synthesis-2.0 branches**
+* fixed authentication and other errors when Uploading large Zipped CSV file. [BITP-704, 706] [BIT-175, 176]
+* fixed excessive memory consumption when sending large dataset to replica for Synthesis [BITP-705] [BIT-174]
+
+***
+
 **Saturday November 26, 2021; BE 0.6.54-debug5 built from replica-synthesis-2.0 branches**
 * Alan still reported a problem with "workflow call to synthesis fails for large dataset" [BITP-705][BIT-174] so added a call GET /info in the workflow prior to any Synthesis or Simulator calls to guarantee a bearerToken refresh prior to the calls that send large form data to Replica. 
 
