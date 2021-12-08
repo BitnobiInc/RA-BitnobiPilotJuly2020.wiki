@@ -6,8 +6,14 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Friday December 3, 2021; BE 0.6.54-hf7; built from replica-synthesis-2.0 branches**
+* completed fix for unzip problem for large zip file that was causing workflows with 3M row datasets to never finish [BITP-711][BIT-177]
+* fixed workflow status icons not refreshing correctly [BITP-710][BIT-173]
+
+***
+
 **Wednesday December 1, 2021; BE 0.6.54-hf6, FE 0.4.54-hf6; built from replica-synthesis-2.0 branches**
-* fix for unzip problem for large zip file that was causing workflows with 3M row datasets to never finish [BITP-711][BIT-177]
+* partial fix for unzip problem for large zip file that was causing workflows with 3M row datasets to never finish [BITP-711][BIT-177]
 * fixed workflow status icons not refreshing correctly [BITP-710][BIT-173]
 
 ***
