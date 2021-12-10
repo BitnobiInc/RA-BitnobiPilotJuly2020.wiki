@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Friday December 10, 2021; BE 0.6.54-hf9, FE 0.4.54-hf8; built from replica-synthesis-2.0 branches**
+* fixed issue "download of .csv Data Transfer of a large data set fails" [BITP-720] [BIT-183]
+
+***
+
 **Thursday December 9, 2021; BE 0.6.54-hf8, FE 0.4.54-hf8; built from replica-synthesis-2.0 branches**
 * fixed issue "Create Synthesis Plan progress bar never completes" [BITP-721] [BIT-181]
 
