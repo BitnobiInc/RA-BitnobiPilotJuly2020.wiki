@@ -41,6 +41,29 @@ The SCRIPT_CONTAINER_CPU_SHARES value sets how CPU cycles will be shared between
 
 The SCRIPT_CONTAINER_MEMORY_LIMIT_MBYTES value sets the maximum memory limit of the Script container. For example if it is set to 1024 and if your Script container attempts to consumes 1025 Mbytes, then docker will generate an Out Of Memory signal and terminate the container.
 
+### Memory Test Script for Backend
+The sample python program in the section above cannot be run in a Bitnobi workflow because the “Run” operation in the Script editor never finishes. Here is a modification of the python sample template that completes normally in the workflow editor, but consumes memory and runs forever when it runs in a workflow:
+
+```
+# gets and displays preview input from canvas
+bitnobi_input = io.get_input()
+for row in bitnobi_input:
+    print(row)
+
+# write to output
+io.write_output(['name','id'])
+io.write_output(['justin','1'])
+io.write_output(['john','2'])
+
+if (sys.argv[1] == '/bitnobi-canvas-obj/IO/BackEnd/inputBackend.csv'):
+    MB = 1024 * 1024
+    number_of_chunks = 1500
+    eat = "a" * (MB * number_of_chunks)
+    x = 12345.
+    while True:
+        x*x        
+```
+If you set the script memory limit to 1000 and then run a workflow containing the above Script element then the Script container will be terminated when it reaches 1000 MB and the workflow will fail with an out of memory error. 
 
 
 
