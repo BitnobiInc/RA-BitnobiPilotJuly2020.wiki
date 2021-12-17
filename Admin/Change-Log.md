@@ -3,6 +3,10 @@ The releases are summarized below based on build date. Unless otherwise noted, d
 To check the build version of Bitnobi that you are currently using:
 * Log into your Bitnobi UI as any user.
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
+***
+
+**Thursday December 16, 2021; BE 0.6.54-hf10, FE 0.4.54-hf10; built from replica-synthesis-2.0 branches**
+* fixed issue "Error while trying to upload LARGEFILE.zip" [BITP-725] [BIT-185]
 
 ***
 
