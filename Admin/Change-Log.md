@@ -5,6 +5,11 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
+**Monday January 10, 2022; BE 0.6.54-hf12, built from replica-synthesis-2.0 branches**
+* fixed issue "workflow call to create synthesis plan fails for large dataset" [BITP-740]
+
+***
+
 **Tuesday January 4, 2022; BE 0.6.54-hf11, FE 0.4.54-hf11; built from replica-synthesis-2.0 branches**
 * fixed issue ".csv DataTransfer appends header to everry 20th row" [BITP-733] [BIT-186]
 * fixed issue "after download, new Data Transfer download greyed out" [BITP-735]
