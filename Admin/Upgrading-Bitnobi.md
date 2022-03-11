@@ -15,10 +15,11 @@ For the following steps use SSH to log into the server hosting Bitnobi, open a t
 
 It is recommended that you backup the current state of Bitnobi just to be safe:
 ```
-./stop.sh  # in older versions might be named ./stop-all.sh
-sudo ./backup-bitnobi.sh
+./stop.sh  
+cd ..
+sudo cp -rp bitnobi bitnobi.bak
 ```
-This will create a new xxx.tar.gz file in your backup directory.
+This will create a new directory with a copy of your current Bitnobi system state.
 
 ### 3. Pull updated docker images
 Login to the dockerhub repository using your assigned userid/password and then pull the desired image version to your server. The bitnobi-jupter and bitnobi-mongodb images rarely need to be replaced, but check the [[Change Log]] to confirm.
