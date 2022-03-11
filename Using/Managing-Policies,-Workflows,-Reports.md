@@ -49,3 +49,12 @@ In addition to the common properties, Report List displays properties for:
   * `Info` - 
   * `Delete` - Delete the Report
 
+### Data Transfer List
+In addition to the common properties, the Data Transfer List displays properties for:
+* **Transfer Type** - csv, jupyter or powerBI
+* **Status** - displays current status for the upload/download operation.
+* **Options** - These include:
+  * **Edit**- allows the workflow name, description, tags and expiry date to be changed
+  * **Download** - start the Data Transfer operation
+  * **Info** - more details about the Data Transfer definition
+  * **Delete** - Deletes the Data Transfer definition.
