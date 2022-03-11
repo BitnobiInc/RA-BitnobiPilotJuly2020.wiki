@@ -3,6 +3,50 @@ The releases are summarized below based on build date. Unless otherwise noted, d
 To check the build version of Bitnobi that you are currently using:
 * Log into your Bitnobi UI as any user.
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
+
+***
+
+**Friday February 11, 2021; FE 0.7.0; BE 0.7.0  built from developer branch**
+* now uses a worker pool to run workflows. If upgrading an existing Bitnobi installation the following steps are required.
+
+First upgrade docker-compose to version 1.29.2:
+```
+sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+sudo chmod +x /usr/local/bin/docker-compose
+```
+Then stop bitnobi and pull in new docker images for `ra-bitnobi-backend` and `ra-bitnobi-frontend` then copy over the new `docker-compose-bitnobi.yml` file. If you customized the `docker-compose-bitnobi.yml` (e.g. added a signed certificate) then make a backup copy for reference, and you will need to edit your new `docker-compose-bitnobi.yml` file in the same way:
+```
+cd ~/ra-bitnobi
+./stop.sh
+
+docker rmi ra-bitnobi-backend 
+docker pull bitnobico/ra-bitnobi-backend
+docker tag bitnobico/ra-bitnobi-backend ra-bitnobi-backend
+docker rmi bitnobico/ra-bitnobi-backend
+
+docker rmi ra-bitnobi-frontend 
+docker pull bitnobico/ra-bitnobi-frontend
+docker tag bitnobico/ra-bitnobi-frontend ra-bitnobi-frontend
+docker rmi bitnobico/ra-bitnobi-frontend
+
+docker run --name temp-container-name ra-bitnobi-backend /bin/true
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/docker-compose-bitnobi.yml .
+docker rm temp-container-name
+
+./start.sh
+```
+
+***
+
+**Tuesday February 01, 2021; FE 0.4.59; BE 0.6.59  built from developer branch**
+* implemented first pass of Grouping Workflows.
+
+***
+
+**Thursday January 20, 2021; FE 0.4.58; BE 0.6.58  built from developer branch**
+* BE uplifted to node.js 16.13.1 and latest npm module versions [BITP-737, 738]
+* FE uplifted to Angular 12.5 and node.js 16.13.1 and latest npm module versions [BITP-736]
+
 ***
 
 **Monday January 10, 2022; BE 0.6.54-hf12, FE 0.4.54-hf12, built from replica-synthesis-2.0 branches**
