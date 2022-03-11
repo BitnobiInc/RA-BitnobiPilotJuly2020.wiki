@@ -16,24 +16,24 @@ User attributes determine which resources and datasets that a user can access th
 Note: Both attributes and values are case sensitive
 
 ### Add a New User Attribute
-# navigate to the “Admin > User Attributes Management”.
-# click the “Options” button (⋯) beside the target user and select “Edit”.
-# click the “Add Attribute” button.
-# type in an attribute or select from the drop-down menu of existing attributes.
-# type in a value or select from the drop-down menu of existing values for that attribute.
-# click “Add” and then click “Save” to confirm and save the changes.
+1. navigate to the “Admin > User Attributes Management”.
+1. click the “Options” button (⋯) beside the target user and select “Edit”.
+1. click the “Add Attribute” button.
+1. type in an attribute or select from the drop-down menu of existing attributes.
+1. type in a value or select from the drop-down menu of existing values for that attribute.
+1. click “Add” and then click “Save” to confirm and save the changes.
 
 ### Edit an Existing User Attribute
-# navigate to the “Admin > User Attributes Management”.
-# click the “Options” button (⋯) beside the target user and select “Edit”.
-# click the “Options” button (⋯) beside the attribute you would like to edit.
-# make the desired changes to the attribute and/or value and click “Save” and then “Save” again to confirm the changes.
+1. navigate to the “Admin > User Attributes Management”.
+1. click the “Options” button (⋯) beside the target user and select “Edit”.
+1. click the “Options” button (⋯) beside the attribute you would like to edit.
+1. make the desired changes to the attribute and/or value and click “Save” and then “Save” again to confirm the changes.
 
 ### Delete a User Attribute
-# navigate to the “Admin > User Attributes Management”.
-# click the “Options” button (⋯) beside the target user and select “Edit”.
-# click the “Options” button (⋯) beside the target attribute and select “Delete”.
-# click the “Delete” button when prompted and then click “Save” to confirm the change.
+1. navigate to the “Admin > User Attributes Management”.
+1. click the “Options” button (⋯) beside the target user and select “Edit”.
+1. click the “Options” button (⋯) beside the target attribute and select “Delete”.
+1. click the “Delete” button when prompted and then click “Save” to confirm the change.
 
 ### Allocating Resources
 Bitnobi resources are allocated to users by admins using policies. Any user that matches the attributes of a policy will be allocated the selected resources. 
@@ -43,7 +43,7 @@ Note: Resources are additive. If a user matches two policies with different allo
 Resources in Bitnobi include Workflows (Datasources and Operations), Policies, Reports, Data Transfer, and Admin. Admins can allocate any combination of resources to users. Allocating Admin resources to a user grants the user the admin functions (Resources Management, User Attributes Management, Network Management, and Application Registrations).  
 
 Follow the steps below to allocate resources to a policy:
-# navigate to the “Admin > Resources Management” page.
-# click the “Options” button (⋯) beside the target policy.
-# select or deselect resources as desired and click “Save” to confirm the changes.
-# any users matching that policy will have access to the allocated resources when they login.
+1. navigate to the “Admin > Resources Management” page.
+1. click the “Options” button (⋯) beside the target policy.
+1. select or deselect resources as desired and click “Save” to confirm the changes.
+1. any users matching that policy will have access to the allocated resources when they login.
