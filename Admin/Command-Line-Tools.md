@@ -7,9 +7,12 @@ These tools require that Bitnobi containers be up and running.
 
 | Name | Description | usage |
 |----|----|----|
-|`bulk-user-create.sh`| bulk creation of Bitnobi users from a .csv file. Prompts user for the Bitnobi root password. | ./bulk-user-create.sh input_file.csv |
+|`bulk-user-create.sh`| bulk creation of Bitnobi users from a .csv file. Prompts user for the Bitnobi root password. | `./bulk-user-create.sh input_file.csv` |
+|`list-attributes.sh`| lists all unique combinations of username, attribute, value in a .csv format. | `./list-attributes.sh` |
 |`list-users.sh`| lists all defined Bitnobi users along with parameters and attributes in a .csv format | ./list-users.sh |
 |`list-workflows.sh`| generates a summary of all workflows in .csv format | ./list-workflows.sh |
+|`workflow-exec-time.sh`| lists the last execution date/time for a workflow along with elapsed time for the total workflow as well as each cell. Requires a workflow-id value from list-workflows.sh command. | `./workflow-exec-time.sh <workflow-id>`|
+|`workflow-payloads.sh` | lists the cells along with their properties for a specific workflow.  Requires a workflow-id value from list-workflows.sh command. | `./workflow-payloads.sh <workflow-id>`|
 
 
 ### Bulk User Create command
