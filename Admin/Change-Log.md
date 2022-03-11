@@ -6,6 +6,17 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Friday March 11, 2021; FE 0.7.1; BE 0.7.1  built from developer branch**
+* fixed “can create user with single char but cannot login” [BITP-793]
+* fixed “No error when attempting to download expired Data Source.“ [BITP-805]
+* fixed “state of Data Transfer not being persisted“ [BITP-807]
+* fixed “Pressing Save in Synthesis Plan dialog deletes Preview Data“ [BITP-801]
+* fixed “workflow status not updated if in another UI section“ [BITP-799]
+* display workflow name in Option dialog box titles [BITP-677]
+* fixed “csv Data Transfer shows no progress while downloading file.“ [BITP-750] by replacing the Data Transfer progress bar with a “status” column that is dynamically updated. Also fixed “state of Data Transfer not being persisted“ [BITP-807]
+
+***
+
 **Friday February 11, 2021; FE 0.7.0; BE 0.7.0  built from developer branch**
 * now uses a worker pool to run workflows. If upgrading an existing Bitnobi installation the following steps are required.
 
