@@ -1,3 +1,15 @@
+### Data Owner’s Perspective
+A data sharing operation is created by the combination of attaching one or more Policies to a Workflow.
+
+**Policy **- sets "who" can access specific resources,
+**Workflow **- sets "what" specific data is to be shared.
+
+The workflow specifies which datasource, columns and rows can be shared. A workflow can also be used to hide sensitive data and create a unique identifier if needed.
+
+The sections below provide more details on how the sharing works.
+
+Note that workflows can also be used by the Data Consumer (e.g. researcher) to do additional filtering or do basic analysis with the shared data.
+
 ### Sharing your Workflow Result Set
 * when you create a new workflow and run it, initially no one will have access to its result set except for the owner. 
 * to share a workflow result set with other users, you must attach a policy to it. Any users matching the policy will be able to use it as a data source in their workflows or reports.
