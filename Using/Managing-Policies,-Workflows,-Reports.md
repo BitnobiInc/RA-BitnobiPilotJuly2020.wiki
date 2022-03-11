@@ -15,14 +15,24 @@ The Bitnobi UI displays lists of Workflows, Policies, Reports and Esports that y
 
 ### Workflows List
 In addition to the common properties, Workflow List displays properties for:
+* **Expiry Date** - when the result set for this workflow will expire.
+* **Status** - status of workflow: Ready, Complete. Stopped, Expired, Error while executing
 * **Progress** - displays a progress bar for workflow execution. If a workflow has not been run, displays an empty bar.
 * **Options** - These include:
-  * `Edit` - opens the Workflow Canvas Editor
-  * `Rename` - allows the workflow name and description to be changed
+  * `Open` - opens the Workflow Canvas Editor
+  * `Edit` - allows the workflow name, description, tags and expiry date to be changed
   * `Access Control` - allows policies to be attached to a workflow
-  * `Info` - 
-  * `Exportables` - allows setting export capabilities for the other users that use this workflow as a datasource.
+  * `Data Transfer Control` - controls the data transfer capabilities for the other users that use this workflow as a datasource ( Upload to PowerBI, Upload to Jupyter, Download as CSV ).
+  * `Info` - more details about the workflow
   * `Delete` - Deletes the workflow and result set.
+
+The Workflows List allows segregating workflows into named groups. There are buttons at the top of the page to help manage this:
+
+* **Create Group** - allows creating a new group and moving existing workflows into it
+
+* **Collapse** - hides the workflow entries showing only the group names. Clicking on a group entry will toggle between expanding/collapsing the workflows in the group.
+
+* **All / Group** - when All is pressed, the group names are hidden and a list of all the workflows is displayed and the Create Group and Collapse buttons are hidden. When Group is pressed then Workflow groups are displayed.
 
 ### Policy Control List
 In addition to the common properties, Policy List displays properties for:
