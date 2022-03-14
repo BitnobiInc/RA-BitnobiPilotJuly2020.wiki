@@ -50,7 +50,7 @@ docker rm temp-container-name
 ***
 
 **Tuesday February 01, 2021; FE 0.4.59; BE 0.6.59  built from developer branch**
-* implemented first pass of Grouping Workflows.
+* implemented first pass of Grouping Workflows. [Epic BITP-712]
 
 ***
 
