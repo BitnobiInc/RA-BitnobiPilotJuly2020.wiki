@@ -10,7 +10,7 @@ To check the build version of Bitnobi that you are currently using:
 * fixed “can create user with single char but cannot login” [BITP-793]
 * fixed “No error when attempting to download expired Data Source.“ [BITP-805]
 * fixed “state of Data Transfer not being persisted“ [BITP-807]
-* fixed “Pressing Save in Synthesis Plan dialog deletes Preview Data“ [BITP-801]
+* fixed “Pressing Save in Synthesis Plan dialog deletes Preview Data“ [BITP-801]. Part of this change hides the "Synthesis Plan" button until a successfull "Select Operation" on the Synthesis element has generated some preview data. Once there is preview data, the "Synthesis Plan" button becomes available.
 * fixed “workflow status not updated if in another UI section“ [BITP-799]
 * display workflow name in Option dialog box titles [BITP-677]
 * fixed “csv Data Transfer shows no progress while downloading file.“ [BITP-750] by replacing the Data Transfer progress bar with a “status” column that is dynamically updated. Also fixed “state of Data Transfer not being persisted“ [BITP-807]
