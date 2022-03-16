@@ -6,6 +6,20 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Wednesday March 16, 2021; FE 0.7.2; BE 0.7.2  built from developer branch**
+* fixed "running a workflow causes UI to expand all Groups" [BITP-806]
+* implemented "store RA bearerToken in vault" [BITP-808]. Previously each of the 7 Bitnobi processes that make calls to the Replica API were each doing their own login (i.e. `POST /v1/token`) and managing their own copy of a bearerToken. Unfortunately when one process created a new token, it invalidated the tokens of all the other processes, causing HTTP 401 errors and frequent Replica logins. This fix persists the bearerToken in the central Hashicorp Vault so that all Bitnobi processes can share it and eliminates un-necessary Replica logins.
+* implemented "remove '/v1' from Replica Analytics Base URL" [BITP-814]. In the previous Replica Synthesis API, all the API calls began with ‘/v1’ so we made this part of the base URL which is set in an environment variable, for example:
+```
+REPLICA_ANALYTICS_BASE_URL=https://35.171.249.68/v1
+```
+In the latest Replica Synthesis 2.1.0 API Draft document there is now a call that starts with ‘/v2’ -  '/v2/jobs/processing/preview'. We modified the Bitnobi code to add the '/vx' suffix to the base URL. If upgrading an existing Bitnobi installation you will need to edit your `~/ra-bitnobi/config/bitnobi_env.list` file to remove the trailing '/v1':
+```
+REPLICA_ANALYTICS_BASE_URL=https://35.171.249.68
+```
+
+***
+
 **Friday March 11, 2021; FE 0.7.1; BE 0.7.1  built from developer branch**
 * fixed “can create user with single char but cannot login” [BITP-793]
 * fixed “No error when attempting to download expired Data Source.“ [BITP-805]
