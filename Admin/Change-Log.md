@@ -13,7 +13,7 @@ To check the build version of Bitnobi that you are currently using:
 ```
 REPLICA_ANALYTICS_BASE_URL=https://35.171.249.68/v1
 ```
-In the latest Replica Synthesis 2.1.0 API Draft document there is now a call that starts with ‘/v2’ -  '/v2/jobs/processing/preview'. We modified the Bitnobi code to add the '/vx' suffix to the base URL. If upgrading an existing Bitnobi installation you will need to edit your `~/ra-bitnobi/config/bitnobi_env.list` file to remove the trailing '/v1' then restart Bitnobi:
+In the latest Replica Synthesis 2.1.0 API Draft document there is now a call that starts with ‘/v2’ -  '/v2/jobs/processing/preview'. We modified the Bitnobi code to append the '/v1' or '/v2' suffix as appropriate to the base URL. If upgrading an existing Bitnobi installation you will need to edit your `~/ra-bitnobi/config/bitnobi_env.list` file to remove the trailing '/v1' then restart Bitnobi:
 ```
 REPLICA_ANALYTICS_BASE_URL=https://35.171.249.68
 ```
