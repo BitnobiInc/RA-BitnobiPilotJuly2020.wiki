@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Monday March 21, 2021; FE 0.7.2; BE 0.7.3  built from developer branch**
+* fixed "csv Data Transfer only works for first download" [BITP-816]
+
+***
+
 **Wednesday March 16, 2021; FE 0.7.2; BE 0.7.2  built from developer branch**
 * fixed "running a workflow causes UI to expand all Groups" [BITP-806]
 * implemented "store RA bearerToken in vault" [BITP-808]. Previously each of the 7 Bitnobi processes that make calls to the Replica API were each doing their own login (i.e. `POST /v1/token`) and managing their own copy of a bearerToken. Unfortunately when one process created a new token, it invalidated the tokens of all the other processes, causing HTTP 401 errors and frequent Replica logins. This fix persists the bearerToken in the central Hashicorp Vault so that all Bitnobi processes can share it and eliminates un-necessary Replica logins.
