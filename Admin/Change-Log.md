@@ -6,7 +6,7 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
-**Monday March 21, 2021; FE 0.7.2; BE 0.7.3  built from developer branch**
+**Tuesday March 22, 2021; FE 0.7.3; BE 0.7.3  built from developer branch**
 * fixed "csv Data Transfer only works for first download" [BITP-816]
 
 ***
