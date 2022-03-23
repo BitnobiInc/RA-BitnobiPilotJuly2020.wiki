@@ -82,7 +82,7 @@ docker rm temp-container-name
 **Monday January 10, 2022; BE 0.6.54-hf12, FE 0.4.54-hf12, built from replica-synthesis-2.0 branches**
 * fixed issue "workflow call to create synthesis plan fails for large dataset" [BITP-740]
 * fixed issue "When uploading a synthesis plan an error is displayed even though the upload is succesful" [BITP-739]
-* fixed issue "preserve Synthesis parameters when input link re-established" [BITP-676]
+* fixed issue "preserve Synthesis parameters when input link re-established" [BITP-676][BIT-172]
 
 ***
 
