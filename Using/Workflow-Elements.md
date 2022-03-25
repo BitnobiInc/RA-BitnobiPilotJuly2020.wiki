@@ -25,6 +25,7 @@ Below is a summary of the element types. Clicking on the element name will jump 
 | **Operations**|  | elements in a workflow that modify data|
 | |[Alter](#alter)| allows renaming fields and changing field datatype|
 | |[Join](#join)| combines two data flows based on the common columns in the two flows (simulates a SQL join)|
+| |[Privacy](#privacy)| generate a Privacy Assessment report for synthetic data|
 | |[Script](#script)| allows the user to create a Python or R function to modify the row contents or create new rows. |
 | |[Select](#select)| allows filtering out columns and/or filtering rows based on matching conditions (where clause)|
 | |[Synthesis](#synthesis)| creates synthetic data with similar the input data|
@@ -75,6 +76,20 @@ Only those results where the a policy matches your user attributes will appear i
 ## Join
 * takes two data flow inputs and generates an output that is a "SQL join" of the two data sets.
 * refer to [[Join Element]] for detailed examples.
+
+## Privacy
+* Compares Synthetic data against the original data and generates a privacy assessment report.
+* there are two Privacy operators available. One with a single input and one with two inputs. The output of the Privacy operators is a "pass through" of the synthetic input data.
+* the single input Privacy operator can only be connected to the output of a Synthesis operator. It assesses the results of the Synthesis operator against its original data. Once placed on the workflow canvas, the user should press the "Select Operation" button to open the Privacy Assessment dialog and then:
+  * specify a Dataset Name and Description (which will be used in the report) ,
+  * upload an assurance plan to provide metadata needed during assessment,
+  * optionally change the user name and version to be used in the report.
+* the two input Privacy operator is designed for user-provided Synthetic data. One input must be connected to synthetic data and other to the original data. Once placed on the workflow canvas, the user should press the "Select Operation" button to open the Privacy Assessment dialog and then:
+  * indicate which input is Synthetic,
+  * specify a Dataset Name and Description (which will be used in the report) ,
+  * upload an assurance plan to provide metadata needed during assessment,
+  * optionally change the user name and version to be used in the report.
+* once the workflow containing the Privacy element is run successfully, the generated Privacy Assessment Report can be downloaded through the Data Transfer section.
 
 ## Script
 * allows writing a Python or R function to modify the data flow. 
