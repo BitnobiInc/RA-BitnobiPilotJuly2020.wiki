@@ -11,5 +11,6 @@
 - [[Upgrading Bitnobi]]
 - [[Changing Jupyter Password]]
 - [[Command Line Tools]]
+- [[Worker Pool]]
 - [[Change Log]]
 
