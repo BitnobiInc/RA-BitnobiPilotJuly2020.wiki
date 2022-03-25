@@ -80,11 +80,11 @@ Only those results where the a policy matches your user attributes will appear i
 ## Privacy
 * Compares Synthetic data against the original data and generates a privacy assessment report.
 * there are two Privacy operators available. One with a single input and one with two inputs. The output of the Privacy operators is a "pass through" of the synthetic input data.
-* the single input Privacy operator can only be connected to the output of a Synthesis operator. It assesses the results of the Synthesis operator against its original data. Once placed on the workflow canvas, the user should press the "Select Operation" button to open the Privacy Assessment dialog and then:
+* the single input Privacy operator can only be connected to the output of a Synthesis operator. It assesses the results of the Synthesis operator against its original data. Once placed on the workflow canvas and linked to the output of a Synthesis operator, the user should press the "Select Operation" button to open the Privacy Assessment dialog and then:
   * specify a Dataset Name and Description (which will be used in the report) ,
   * upload an assurance plan to provide metadata needed during assessment,
   * optionally change the user name and version to be used in the report.
-* the two input Privacy operator is designed for user-provided Synthetic data. One input must be connected to synthetic data and other to the original data. Once placed on the workflow canvas, the user should press the "Select Operation" button to open the Privacy Assessment dialog and then:
+* the two input Privacy operator is designed for user-provided Synthetic data. One input must be connected to synthetic data and other to the original data. Once placed on the workflow canvas, the user should link up both inputs, then press the "Select Operation" button to open the Privacy Assessment dialog and then:
   * indicate which input is Synthetic,
   * specify a Dataset Name and Description (which will be used in the report) ,
   * upload an assurance plan to provide metadata needed during assessment,
