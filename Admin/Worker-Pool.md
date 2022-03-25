@@ -9,7 +9,7 @@ By default 5 workers are started, but additional workers can be started to incre
 This worker pool model provides a simple mechanism to limit resource use by workflow execution and prevent system overload.
 
 ### Adjusting the Number of Workers
-The ~/ra-bitnobi/docker-compose-bitnobi.yml file controls the configuration of all the
+The `~/ra-bitnobi/docker-compose-bitnobi.yml` file controls the configuration of all the
 docker containers created during Bitnobi startup. 
 The number of worker containers can be adjusted by editing this file, 
 then stopping and restarting Bitnobi.
@@ -31,7 +31,7 @@ Go to the section `workers:` and you will see something like:
 The number to the right of `replicas:` specifies the number of worker containers to start.
 
 ### Queued Workflow Status
-Once the user Runs a workflow, as long as there is an idle worker, the workflow will start
+Once the user submits a workflow for execution, as long as there is an idle worker, the workflow will start
 executing immediately and go to `Local workflow in progress` status.
 However if all the workers are busy, then the workflow will go into `Queued for execution` status
 until one worker completes a workflow execution.
