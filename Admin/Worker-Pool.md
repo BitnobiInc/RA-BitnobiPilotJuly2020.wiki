@@ -38,9 +38,9 @@ until one worker completes a workflow execution.
 
 ### How many Workers to Start?
 If you have a lot of users with workflows that run a long time (e.g. an hour or more) then you may want
-to start up a large number of workers.
+to start up more workers.
 For example if there are typically 20 users running workflows simulateously, then you might
-want to start 20 or 40 workers to minimize the chance of getting `Queued for execution`.
+want to start 20 to 40 workers to minimize the chance of getting `Queued for execution`.
 If your workflows are fairly short then you can start fewer workers.
 
 When a worker container is idle, it consumes negligible CPU and about 70 MB of RAM 
