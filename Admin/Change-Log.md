@@ -7,7 +7,7 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Friday March 25, 2021; FE 0.7.4; BE 0.7.4  built from developer branch**
-* new "unary Privacy Assessment" and "binary Privacy Assessment" elements added to Workflow Canvas and Data Transfer for Privacy Assessment report [Epic BITP-787]. **Note: ** there is a issue that these new element will not be visible for users matching existing Policies. We are working on a migration script to update existing Policy Resources. Workaround is for admin user to create a new Policies and then "Unary Privacy Assessment" and "Binary Privacy Assessment" will appear in the corresponding Resources. 
+* new "unary Privacy Assessment" and "binary Privacy Assessment" elements added to Workflow Canvas and Data Transfer for Privacy Assessment report [Epic BITP-787]. **Note:** there is a issue that these new element will not be visible for users matching existing Policies. We are working on a migration script to update existing Policy Resources. Workaround is for admin user to create a new Policies and then "Unary Privacy Assessment" and "Binary Privacy Assessment" will appear in the corresponding Resources. 
 
 ***
 
