@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Monday March 28, 2021; FE 0.7.5; BE 0.7.5  built from developer branch**
+* added feature flag (env var) to enable Add/Link cells buttons in Workflow canvas editor [BITP-827]. Currently the Replica Analytics build disables our Accessibility enhancement buttons (Add/Link cells). Without these buttons, it is difficult to create Cypress tests that use the Workflow Canvas editor. Added new environment variable BITNOBI_ADD_LINK_CELLS to enable/disable this feature.
+
+***
+
 **Friday March 25, 2021; FE 0.7.4; BE 0.7.4  built from developer branch**
 * new "unary Privacy Assessment" and "binary Privacy Assessment" elements added to Workflow Canvas and Data Transfer for Privacy Assessment report [Epic BITP-787]. **Note:** there is a issue that these new elements will not be visible for users matching existing Policies. We are working on a migration script to update existing Policy Resources. Workaround is for admin user to create a new Policies and then "Unary Privacy Assessment" and "Binary Privacy Assessment" will appear in the corresponding Resources selection list. 
 
