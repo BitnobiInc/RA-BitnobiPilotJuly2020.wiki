@@ -6,8 +6,30 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
-**Monday March 28, 2021; FE 0.7.5; BE 0.7.5  built from developer branch**
+**Tuesday March 29, 2021; FE 0.7.5; BE 0.7.5  built from developer branch**
 * added feature flag (env var) to enable Add/Link cells buttons in Workflow canvas editor [BITP-827]. Currently the Replica Analytics build disables our Accessibility enhancement buttons (Add/Link cells). Without these buttons, it is difficult to create Cypress tests that use the Workflow Canvas editor. Added new environment variable BITNOBI_ADD_LINK_CELLS to enable/disable this feature.
+* fixed "Unary & Binary Privacy elements missing in Resources Management" [BITP-824]. 
+When upgrading existing ra-bitnobi, the Resources for existing Policies will not have the
+new Unary and Binary Privacy Assessment elements. A migration is required to fix this, with the following steps:
+First two script files need to be updated:
+```
+cd ~/ra-bitnobi
+./stop.sh
+docker run --name temp-container-name ra-bitnobi-backend /bin/true
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/migrate-bitnobi-be.sh .
+docker cp temp-container-name:/home/Bitnobi-V1/hostScripts/common.sh .
+docker rm temp-container-name
+```
+Next run the updated `./migrate-bitnobi-be.sh` command and you will be presented with 3 options
+```
+0 - clean-up-collections-and-external-folder.js
+1 - update-preloaded-simulators.js
+2 - update-user-resources.js
+```
+Select option 2 to fix up the Resources for existing Policies. 
+The other two options should not be used at this time.
+Running option 0 will delete all Bitnobi contents except for user accounts and policies. This is sometimes useful for testing purposes
+Running option 1 should have no effect unless you have a really old build (before October 18, 2021)
 
 ***
 
