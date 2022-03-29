@@ -7,6 +7,7 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Tuesday March 29, 2021; FE 0.7.5; BE 0.7.5  built from developer branch**
+* fixed issue "Workflow status not updated automatically" [BITP-828][BIT-200].
 * added feature flag (env var) to enable Add/Link cells buttons in Workflow canvas editor [BITP-827]. Currently the Replica Analytics build disables our Accessibility enhancement buttons (Add/Link cells). Without these buttons, it is difficult to create Cypress tests that use the Workflow Canvas editor. Added new environment variable BITNOBI_ADD_LINK_CELLS to enable/disable this feature.
 * fixed "Unary & Binary Privacy elements missing in Resources Management" [BITP-824]. 
 When upgrading existing an existing `ra-bitnobi` deployment, the Resources for existing Policies will not have the
