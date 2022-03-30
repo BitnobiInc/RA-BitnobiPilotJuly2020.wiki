@@ -7,6 +7,7 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Tuesday March 29, 2021; FE 0.7.5; BE 0.7.5  built from developer branch**
+* updated Policy Assessment Workflow element tooltips [BITP-829][BIT-211]
 * fixed issue "Replica Dashboard shows incorrect number of Running Workflow" [BITP-830][BIT-206]. Note that the Dashboard counts do not auto-update, but show a snapshot of the workflow status at the time the screen is opened.
 * fixed issue "Workflow status not updated automatically" [BITP-828][BIT-200]. Note that there may be a delay of 1 to 5 seconds for the workflow status to be updated.
 * added feature flag (env var) to enable Add/Link cells buttons in Workflow canvas editor [BITP-827]. Currently the Replica Analytics build disables our Accessibility enhancement buttons (Add/Link cells). Without these buttons, it is difficult to create Cypress tests that use the Workflow Canvas editor. Added new environment variable BITNOBI_ADD_LINK_CELLS to enable/disable this feature.
