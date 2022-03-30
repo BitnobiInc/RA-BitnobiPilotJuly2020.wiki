@@ -12,7 +12,7 @@ To check the build version of Bitnobi that you are currently using:
 * updated Policy Assessment Workflow element tooltips [BITP-829][BIT-211]
 * fixed issue "Workflow status not updated automatically" [BITP-828][BIT-200]. Note that there may be a delay of 1 to 5 seconds for updating workflow status after launching a workflow.
 * added feature flag (env var) to enable Add/Link cells buttons in Workflow canvas editor [BITP-827]. Currently the Replica Analytics build disables our Accessibility enhancement buttons (Add/Link cells). Without these buttons, it is difficult to create Cypress tests that use the Workflow Canvas editor. Added new environment variable BITNOBI_ADD_LINK_CELLS to enable/disable this feature.
-* fixed issue When logging out of one account and into another account on the same server, the workflow list that appears in the workflow section is the workflow list from the previous user’s account. [BITP-821]
+* fixed issue When logging out of one account and into another account on the same server, the workflow list has bogus workflows from the previous user’s account. [BITP-821]
 * fixed "Unary & Binary Privacy elements missing in Resources Management" [BITP-824]. 
 When upgrading existing an existing `ra-bitnobi` deployment, the Resources for existing Policies will not have the
 new Unary and Binary Privacy Assessment elements. A migration is required to fix this, with the following steps:
