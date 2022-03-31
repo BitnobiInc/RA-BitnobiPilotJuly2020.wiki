@@ -3,6 +3,10 @@ The releases are summarized below based on build date. Unless otherwise noted, d
 To check the build version of Bitnobi that you are currently using:
 * Log into your Bitnobi UI as any user.
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
+***
+
+**Friday April 1, 2021; FE 0.7.6; BE 0.7.6  built from developer branch**
+* fixed up error handling and error messages for Privacy Assurance operations.
 
 ***
 
