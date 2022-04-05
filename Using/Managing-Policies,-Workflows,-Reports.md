@@ -16,7 +16,7 @@ The Bitnobi UI displays lists of Workflows, Policies, Reports and Esports that y
 ### Workflows List
 In addition to the common properties, Workflow List displays properties for:
 * **Expiry Date** - when the result set for this workflow will expire.
-* **Status** - status of workflow: Ready, Complete. Stopped, Expired, Error while executing
+* **Status** - status of workflow: Ready, Complete. Stopped, Expired, Error while executing. When a workflow  expires, its result set is deleted and its status will remain Expired until you run it again to re-create the result set.
 * **Progress** - displays a progress bar for workflow execution. If a workflow has not been run, displays an empty bar.
 * **Options** - These include:
   * `Open` - opens the Workflow Canvas Editor
