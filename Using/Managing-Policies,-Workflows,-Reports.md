@@ -54,7 +54,7 @@ In addition to the common properties, the Data Transfer List displays properties
 * **Transfer Type** - csv, jupyter or powerBI
 * **Status** - displays current status for the upload/download operation.
 * **Options** - These include:
-  * **Edit**- allows the workflow name, description, tags and expiry date to be changed
+  * **Edit**- allows the data transfer name, description and datasource to be changed
   * **Download** - start the Data Transfer operation
   * **Info** - more details about the Data Transfer definition
   * **Delete** - Deletes the Data Transfer definition.
