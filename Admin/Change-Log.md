@@ -9,7 +9,7 @@ To check the build version of Bitnobi that you are currently using:
 * fixed up error handling and error messages for Privacy Assurance operations.
 * this build will be used as a basis for Replica Synthesis 2.1. 
 A new branch "replica-synthesis-2.1" was created based on this code
-and the new branch be used for delivering any "hotfixes" need for ReplicaSynthesis 2.1
+and the new branch be used for delivering any "hotfixes" needed for ReplicaSynthesis 2.1
 
 ***
 
