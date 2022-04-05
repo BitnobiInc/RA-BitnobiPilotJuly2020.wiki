@@ -5,7 +5,7 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 ***
 
-**Friday April 1, 2021; FE 0.7.6; BE 0.7.6  built from developer branch**
+**Friday April 1, 2022; FE 0.7.6; BE 0.7.6  built from developer branch**
 * fixed up error handling and error messages for Privacy Assurance operations.
 * this build will be used as a basis for Replica Synthesis 2.1. 
 A new branch "replica-synthesis-2.1" was created based on this code
@@ -13,7 +13,7 @@ and the new branch be used for delivering any "hotfixes" need for ReplicaSynthes
 
 ***
 
-**Tuesday March 29, 2021; FE 0.7.5; BE 0.7.5  built from developer branch**
+**Tuesday March 29, 2022; FE 0.7.5; BE 0.7.5  built from developer branch**
 
 * fixed issue "Replica Dashboard shows incorrect number of Running Workflow" [BITP-830][BIT-206]. Note that the Dashboard counts do not auto-update, but show a snapshot of the workflow status at the time the screen is opened.
 * updated Policy Assessment Workflow element tooltips [BITP-829][BIT-211]
@@ -45,18 +45,18 @@ Running option 1 should have no effect unless you have a really old build (befor
 
 ***
 
-**Friday March 25, 2021; FE 0.7.4; BE 0.7.4  built from developer branch**
+**Friday March 25, 2022; FE 0.7.4; BE 0.7.4  built from developer branch**
 * new "unary Privacy Assessment" and "binary Privacy Assessment" elements added to Workflow Canvas and Data Transfer for Privacy Assessment report [Epic BITP-787]. **Note:** there is a issue that these new elements will not be visible for users matching existing Policies. We are working on a migration script to update existing Policy Resources. Workaround is for admin user to create a new Policies and then "Unary Privacy Assessment" and "Binary Privacy Assessment" will appear in the corresponding Resources selection list. 
 
 ***
 
-**Tuesday March 22, 2021; FE 0.7.3; BE 0.7.3  built from developer branch**
+**Tuesday March 22, 2022; FE 0.7.3; BE 0.7.3  built from developer branch**
 * fixed "csv Data Transfer only works for first download" [BITP-816]
 * fixed "remove '/v1' from Replica Analytics Base URL" [BITP-814]
 
 ***
 
-**Wednesday March 16, 2021; FE 0.7.2; BE 0.7.2  built from developer branch**
+**Wednesday March 16, 2022; FE 0.7.2; BE 0.7.2  built from developer branch**
 * fixed "running a workflow causes UI to expand all Groups" [BITP-806]
 * implemented "store RA bearerToken in vault" [BITP-808]. Previously each of the 7 Bitnobi processes that make calls to the Replica API were each doing their own login (i.e. `POST /v1/token`) and managing their own copy of a bearerToken. Unfortunately when one process created a new token, it invalidated the tokens of all the other processes, causing HTTP 401 errors and frequent Replica logins. This fix persists the bearerToken in the central Hashicorp Vault so that all Bitnobi processes can share it and eliminates un-necessary Replica logins.
 * implemented "remove '/v1' from Replica Analytics Base URL" [BITP-814]. In the previous Replica Synthesis API, all the API calls began with ‘/v1’ so we made this part of the base URL which is set in an environment variable, for example:
@@ -70,7 +70,7 @@ REPLICA_ANALYTICS_BASE_URL=https://35.171.249.68
 
 ***
 
-**Friday March 11, 2021; FE 0.7.1; BE 0.7.1  built from developer branch**
+**Friday March 11, 2022; FE 0.7.1; BE 0.7.1  built from developer branch**
 * fixed “can create user with single char but cannot login” [BITP-793]
 * fixed “No error when attempting to download expired Data Source.“ [BITP-805]
 * fixed “state of Data Transfer not being persisted“ [BITP-807]
@@ -81,7 +81,7 @@ REPLICA_ANALYTICS_BASE_URL=https://35.171.249.68
 
 ***
 
-**Friday February 11, 2021; FE 0.7.0; BE 0.7.0  built from developer branch**
+**Friday February 11, 2022; FE 0.7.0; BE 0.7.0  built from developer branch**
 * now uses a worker pool to run workflows. If upgrading an existing Bitnobi installation the following steps are required.
 
 First upgrade docker-compose to version 1.29.2:
@@ -113,14 +113,15 @@ docker rm temp-container-name
 
 ***
 
-**Tuesday February 01, 2021; FE 0.4.59; BE 0.6.59  built from developer branch**
+**Tuesday February 01, 2022; FE 0.4.59; BE 0.6.59  built from developer branch**
 * implemented first pass of Grouping Workflows. [Epic BITP-712]
 
 ***
 
-**Thursday January 20, 2021; FE 0.4.58; BE 0.6.58  built from developer branch**
+**Thursday January 20, 2022; FE 0.4.58; BE 0.6.58  built from developer branch**
 * BE uplifted to node.js 16.13.1 and latest npm module versions [BITP-737, 738]
 * FE uplifted to Angular 12.5 and node.js 16.13.1 and latest npm module versions [BITP-736]
+* delete result set data after an “age out” period [BITP-644]. Implemented workflow expiry.
 
 ***
 
