@@ -121,7 +121,8 @@ docker rm temp-container-name
 **Thursday January 20, 2022; FE 0.4.58; BE 0.6.58  built from developer branch**
 * BE uplifted to node.js 16.13.1 and latest npm module versions [BITP-737, 738]
 * FE uplifted to Angular 12.5 and node.js 16.13.1 and latest npm module versions [BITP-736]
-* delete result set data after an “age out” period [BITP-644]. Implemented workflow expiry.
+* delete result set data after an “age out” period [BITP-644]. 
+When a workflow expires, its result set is deleted and its status will remain Expired until you run it again to re-create the result set.
 
 ***
 
