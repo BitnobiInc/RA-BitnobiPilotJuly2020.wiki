@@ -11,14 +11,16 @@ To check the build version of Bitnobi that you are currently using:
 * fixed "typo in Simulator selection error message" [BITP-860][BIT-190]
 * fixed "Update Upload block hint message" [BITP-858][BIT-222]
 * implemented "Data Transfer for Utility Assessment reports" [BITP-852][BIT-224]. 
-* added new Re-ID Risk element in workflow editor to perform Re-Identification Risk Assessment. [BITP-864][BIT-225]. Note that when upgrading a previous Bitnobi deployment, migration is necessary to add the new element to the Policy Resources. Otherwise the "Re-ID Risk" block will not be visible in the workflow palette.
+* added new Re-ID Risk element in workflow editor to perform Re-Identification Risk Assessment. [BITP-864][BIT-225]. Note that when upgrading a previous Bitnobi deployment, migration is necessary to add the new element to the Policy Resources. Otherwise the "Re-ID Risk" block will not be visible in the workflow palette. 
 Run the `./migrate-bitnobi-be.sh` command and you will be presented with 3 options
 ```
 0 - clean-up-collections-and-external-folder.js
 1 - update-preloaded-simulators.js
 2 - update-user-resources.js
 ```
-Select option 2 to fix up the Resources for existing Policies. The other two options should not be used at this time. Running option 0 will delete all Bitnobi contents except for user accounts and policies. This is sometimes useful for testing purposes Running option 1 should have no effect unless you have a really old build (before October 18, 2021)
+Select option 2 to fix up the Resources for existing Policies. The other two options should not be used at this time. Running option 0 will delete all Bitnobi contents except for user accounts and policies. This is sometimes useful for testing purposes Running option 1 should have no effect unless you have a really old build (before October 18, 2021).
+The admin user will then need to use the Resource Editor to enable the "Re-ID Risk" block for specific Policies.
+
 ***
 
 **Friday April 22, 2022; FE 0.7.8; BE 0.7.8 built from developer branch**
