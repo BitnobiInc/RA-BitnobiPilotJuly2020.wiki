@@ -3,6 +3,26 @@ The releases are summarized below based on build date. Unless otherwise noted, d
 To check the build version of Bitnobi that you are currently using:
 * Log into your Bitnobi UI as any user.
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
+
+***
+
+**Monday May 2, 2022; FE 0.7.9; BE 0.7.9 built from developer branch**
+* fixed "Update Upload block hint message" [BITP-858][BIT-222]
+* added new Re-ID Risk element in workflow editor to perform Re-Identification Risk Assessment. [BITP-864][BIT-225]. Note that when upgrading from a previous build, migration is necessary to add the new element to the Policy Resources.
+
+***
+
+**Friday April 22, 2022; FE 0.7.8; BE 0.7.8 built from developer branch**
+* fixed "Uploader dialog Apply fails on second edit of headless property" [BITP-702]
+* fixed "simulator not ready when workflow is complete" [BITP-835]
+* fixed "after upload attachment error, Synthesis element stuck in error state" [BITP-797]
+* fixed "main pages do not persist column selection" [BITP-803][BIT-145]
+* fixed "workflow status icons not refreshing correctly." [BITP-710][BIT-173]
+* fixed "cannot display a shared report from another user" [BITP-669]
+* fixed “access tokens should be hidden in browser“ [BITP-825][BIT-204, 205]. Access token is no longer being persisted to browser Local Storage. 
+* fixed vulnerabilities reported by dockerhub scan of ra-bitnobi-backend [BITP-817] [BIT-196, 228]. Now uses node:16-bullseye-slim as a base image in the Dockerfile and also installs OS patches during docker build.
+* fixed vulnerabilities reported by dockerhub scan of ra-bitnobi-frontend [BITP-818][BIT-196, 227]. Now uses nginx:1.21-alpine as a base image in the Dockerfile.
+
 ***
 
 **Friday April 1, 2022; FE 0.7.6; BE 0.7.6  built from developer branch**
