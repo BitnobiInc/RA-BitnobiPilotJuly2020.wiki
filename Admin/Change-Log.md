@@ -6,7 +6,7 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
-**Monday May 2, 2022; FE 0.7.9; BE 0.7.9 built from developer branch**
+**Monday May 2, 2022; FE:0.7.9; BE:0.7.9, bitnobi-mongodb:0.7.9 built from developer branch**
 * fixed "Incorrect spelling for 'Description' in Error Messages" [BITP-859][BIT-158]
 * fixed "typo in Simulator selection error message" [BITP-860][BIT-190]
 * fixed "Update Upload block hint message" [BITP-858][BIT-222]
