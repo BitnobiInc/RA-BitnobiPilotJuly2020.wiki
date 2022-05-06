@@ -6,6 +6,12 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Friday May 6, 2022; FE:0.7.10; BE:0.7.10 built from developer branch**
+* fixed "Workflows that create a simulator should have an accessible result set" [BITP-836][BIT-189]
+* fixed "fetch Re-identification Assessment report as .zip file" [BITP-863][BIT-230]. Version 2.2.0a1 of replicasynthesis API requires that the Re-ID Privacy report now be retreived as a .zip file instead of the previous .html format.
+
+***
+
 **Monday May 2, 2022; FE:0.7.9; BE:0.7.9, bitnobi-mongodb:0.7.9 built from developer branch**
 * fixed "Incorrect spelling for 'Description' in Error Messages" [BITP-859][BIT-158]
 * fixed "typo in Simulator selection error message" [BITP-860][BIT-190]
