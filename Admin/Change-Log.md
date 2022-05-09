@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Tuesday May 10, 2022; FE:0.7.11; BE:0.7.11 built from developer branch**
+* Fixed typo in one-input Privacy tooltip [BITP-829][BIT-211]
+
+***
+
 **Friday May 6, 2022; FE:0.7.10; BE:0.7.10 built from developer branch**
 * fixed "Workflows that create a simulator should have an accessible result set" [BITP-836][BIT-189]
 * fixed "fetch Re-identification Assessment report as .zip file" [BITP-863][BIT-230]. Version 2.2.0a1 of replicasynthesis API requires that the Re-ID Privacy report now be retreived as a .zip file instead of the previous .html format.
