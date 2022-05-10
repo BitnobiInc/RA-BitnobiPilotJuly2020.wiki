@@ -7,7 +7,9 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Tuesday May 10, 2022; FE:0.7.11; BE:0.7.11 built from developer branch**
-* Fixed typo in one-input Privacy tooltip [BITP-829][BIT-211]
+* fixed typo in one-input Privacy tooltip [BITP-829][BIT-211]
+* fixed "refreshing Dashboard page should display idle loop and blank page while reinitializing" [BITP-862][BIT-232]
+
 
 ***
 
