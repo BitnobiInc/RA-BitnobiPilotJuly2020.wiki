@@ -9,7 +9,7 @@ To check the build version of Bitnobi that you are currently using:
 **Thursday May 12, 2022; FE:0.7.12; BE:0.7.12 built from developer branch**
 * fixed "Workflow column headings scroll off the screen" [BITP-864]
 * fixed "Running a workflow after creating Synthesis Plan sometime displays a bogus Cloned workflow entry" [BITP-869][BIT-223, 236]
-* fixed "Mac Chrome page crashes with 'Aw, Snap!' while waiting for Synthesis Plan to be created" [BITP-865][BIT-220]
+* fixed "Mac Chrome crashes with 'Aw, Snap!' while waiting for Synthesis Plan to be created" [BITP-865][BIT-220]
 
 ***
 
