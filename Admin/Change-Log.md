@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Thursday May 12, 2022; FE:0.7.12; BE:0.7.12 built from developer branch**
+* fixed "Workflow column headings scroll off the screen" [BITP-864]
+
+***
+
 **Tuesday May 10, 2022; FE:0.7.11; BE:0.7.11 built from developer branch**
 * fixed typo in one-input Privacy tooltip [BITP-829][BIT-211]
 * fixed "refreshing Dashboard page should display idle loop and blank page while reinitializing" [BITP-862][BIT-232]
