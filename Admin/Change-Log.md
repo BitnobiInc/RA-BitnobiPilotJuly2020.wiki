@@ -10,6 +10,7 @@ To check the build version of Bitnobi that you are currently using:
 * fixed "Workflow column headings scroll off the screen" [BITP-864]
 * fixed "Running a workflow after creating Synthesis Plan sometime displays a bogus Cloned workflow entry" [BITP-869][BIT-223, 236]
 
+
 ***
 
 **Tuesday May 10, 2022; FE:0.7.11; BE:0.7.11 built from developer branch**
