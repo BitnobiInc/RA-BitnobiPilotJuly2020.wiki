@@ -6,10 +6,18 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Friday May 13, 2022; FE:0.7.13; BE:0.7.13 built from developer branch**
+* determined the root cause of the memory leak behind "Mac Chrome crashes with 'Aw, Snap!' while waiting for Synthesis Plan to be created" [BITP-865][BIT-220] and provided a better fix.
+* fixed "display clone workflow for 'In Progress' or 'Error' status" [BITP-872]. 
+* also switched the base image for ra-bitnobi-frontend to nginx:1.21-alpine to reduce Snyk vulnerability count.
+
+***
+
 **Thursday May 12, 2022; FE:0.7.12; BE:0.7.12 built from developer branch**
 * fixed "Workflow column headings scroll off the screen" [BITP-864]
 * fixed "Running a workflow after creating Synthesis Plan sometime displays a bogus Cloned workflow entry" [BITP-869][BIT-223, 236]
-* fixed "Mac Chrome crashes with 'Aw, Snap!' while waiting for Synthesis Plan to be created" [BITP-865][BIT-220]
+* quick fix for "Mac Chrome crashes with 'Aw, Snap!' while waiting for Synthesis Plan to be created" [BITP-865][BIT-220]. 
+We have not determined the root cause of the memory leak, but this seems to fix it.
 
 ***
 
