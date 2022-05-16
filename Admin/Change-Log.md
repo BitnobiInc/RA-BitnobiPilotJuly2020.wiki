@@ -8,7 +8,7 @@ To check the build version of Bitnobi that you are currently using:
 
 **Monday May 16, 2022; FE:0.7.14; BE:0.7.14 built from developer branch**
 * fixed issue "disable 'Create Synthesis Plan' button until process is complete" [BITP-875]. Previously a user could launch multiple cloned workflows from the same Synthesis > Variables tab. 
-* changed the base image for ra-bitnobi-backend to node:16-alpine to reduce Snyk vulnerability count. Alpine is a very stripped down version of linux that does not have Glibc and GNU Core utilities. This required changing not just the build scripts but also initialization and runtime scripts to work without bash and finding a version of OPA component that works with glibc libraries.
+* changed the base image for ra-bitnobi-backend to node:16-alpine to reduce Snyk vulnerability count. Alpine is a very stripped down version of linux that does not have Glibc and GNU Core utilities. This required changing not just the build scripts but also initialization and runtime scripts to work without bash and finding a version of OPA component that works without glibc libraries.
 
 ***
 
