@@ -6,6 +6,13 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Tuesday May 17, 2022; FE:0.7.15; BE:0.7.15 built from developer branch**
+* fixed issue "persist workflow last_error in workflows collection" [BITP-874]. 
+Previously when a workflow execution failed, the error details were sent to the FE, but not persisted to MongoDB.
+As a result when the browser page was refreshed, Options > Info only displayed a generic error with no details of where it failed.
+
+***
+
 **Monday May 16, 2022; FE:0.7.14; BE:0.7.14 built from developer branch**
 * fixed issue "disable 'Create Synthesis Plan' button until process is complete" [BITP-875]. Previously a user could launch multiple cloned workflows from the same Synthesis > Variables tab. 
 * changed the base image for ra-bitnobi-backend to node:16-alpine to reduce Snyk vulnerability count. Alpine is a very stripped down version of linux that does not have Glibc and GNU Core utilities. This required changing not just the build scripts but also initialization and runtime scripts to work without bash and finding a version of OPA component that works without glibc libraries.
