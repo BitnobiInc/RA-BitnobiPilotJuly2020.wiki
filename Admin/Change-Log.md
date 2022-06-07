@@ -165,6 +165,7 @@ REPLICA_ANALYTICS_BASE_URL=https://35.171.249.68
 * fixed “workflow status not updated if in another UI section“ [BITP-799]
 * display workflow name in Option dialog box titles [BITP-677]
 * fixed “csv Data Transfer shows no progress while downloading file.“ [BITP-750] by replacing the Data Transfer progress bar with a “status” column that is dynamically updated. Also fixed “state of Data Transfer not being persisted“ [BITP-807]
+* implemented "Data Transfer create button should automatically start the transfer" [BITP-694]
 
 ***
 
