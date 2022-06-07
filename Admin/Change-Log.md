@@ -8,7 +8,15 @@ To check the build version of Bitnobi that you are currently using:
 
 **Tuesday June 7, 2022; FE:0.8.0; BE:0.8.0 built from developer branch**
 * fixed issue "Local element allows selecting workflow in Ready state." [BITP-886]
-* 
+* fixed issue "'Select a Delimiter or Type Custom' box showing in red color after clicking on it" [BITP-896][BIT-242]
+* fixed issue "Description field in Create Workflow should be marked as mandatory" [BITP-877][BIT-234]
+* improved workflow progress display [BITP-834][BIT-193,237] 
+  * Replaced the workflow progress bar with an "Elapsed time" column
+  * Clicking on workflow status for an “In Progress” workflow opens a “Workflow Progress” dialog displaying a vertical status tracker showing the sequence of workflow steps, which ones are complete and which one is currently running.
+  * The status field in the workflow progress dialog displays more detail for the currently executing workflow element (e.g. current Job status for a Synthesis element execution).
+  * added columns for workflow “modified date”, “last run date”. These are hidden by default but the user can enable them if desired.
+  * if there is a workflow execution error, the workflow status dialog shows an error status for that step that failed. Error details are displayed at the bottom of the dialog
+
 ***
 
 **Tuesday May 17, 2022; FE:0.7.15; BE:0.7.15 built from developer branch**
