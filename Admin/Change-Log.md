@@ -17,6 +17,7 @@ To check the build version of Bitnobi that you are currently using:
   * added columns for workflow “modified date”, “last run date”. These are hidden by default but the user can enable them if desired.
   * if there is a workflow execution error, the workflow status dialog shows an error status for that step that failed. Error details are displayed at the bottom of the dialog
 * fixed issue "Update Audit hint message" [BITP-903][BIT-144]
+* fixed issue "update Replica product info link on signin page" [BITP-920]. Changed that Replica product link to https://replica-analytics.com/solutions/
 
 ***
 
