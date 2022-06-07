@@ -10,7 +10,7 @@ To check the build version of Bitnobi that you are currently using:
 * fixed issue "Local element allows selecting workflow in Ready state." [BITP-886]
 * fixed issue "'Select a Delimiter or Type Custom' box showing in red color after clicking on it" [BITP-896][BIT-242]
 * fixed issue "Description field in Create Workflow should be marked as mandatory" [BITP-877][BIT-234]
-* improved workflow progress display [BITP-834][BIT-193,237] 
+* improved workflow progress display [Epic BITP-834][BIT-193,237] 
   * Replaced the workflow progress bar with an "Elapsed time" column
   * Clicking on workflow status for an “In Progress” workflow opens a “Workflow Progress” dialog displaying a vertical status tracker showing the sequence of workflow steps, which ones are complete and which one is currently running.
   * The status field in the workflow progress dialog displays more detail for the currently executing workflow element (e.g. current Job status for a Synthesis element execution).
