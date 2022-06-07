@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Tuesday June 7, 2022; FE:0.8.0; BE:0.8.0 built from developer branch**
+* fixed issue "Local element allows selecting workflow in Ready state." [BITP-886]
+* 
+***
+
 **Tuesday May 17, 2022; FE:0.7.15; BE:0.7.15 built from developer branch**
 * fixed issue "persist workflow last_error in workflows collection" [BITP-874]. 
 Previously when a workflow execution failed, the error details were sent to the FE, but not persisted to MongoDB.
