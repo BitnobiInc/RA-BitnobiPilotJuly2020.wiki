@@ -16,6 +16,7 @@ To check the build version of Bitnobi that you are currently using:
   * The status field in the workflow progress dialog displays more detail for the currently executing workflow element (e.g. current Job status for a Synthesis element execution).
   * added columns for workflow “modified date”, “last run date”. These are hidden by default but the user can enable them if desired.
   * if there is a workflow execution error, the workflow status dialog shows an error status for that step that failed. Error details are displayed at the bottom of the dialog
+* fixed issue "Update Audit hint message" [BITP-903][BIT-144]
 
 ***
 
