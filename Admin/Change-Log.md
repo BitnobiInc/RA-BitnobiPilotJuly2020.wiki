@@ -19,6 +19,8 @@ To check the build version of Bitnobi that you are currently using:
 * fixed issue "Update Audit hint message" [BITP-903][BIT-144]
 * fixed issue "update Replica product info link on signin page" [BITP-920]. Changed that Replica product link to https://replica-analytics.com/solutions/
 * fixed issue "Select Operation not able to handle whitespace in row matching string" [BITP-853][BIT-219]
+* fixed issue "The input options dropdown menu in the script block should be alphabetized to match the order of the preview" [BITP-885]
+* fixed issue "Restrict Workflow Canvas to allow only one Synthesis operator." [BITP-901][BIT-188]
 
 ***
 
