@@ -11,13 +11,13 @@ To check the build version of Bitnobi that you are currently using:
 * fixed issue "'Select a Delimiter or Type Custom' box showing in red color after clicking on it" [BITP-896][BIT-242]
 * fixed issue "Description field in Create Workflow should be marked as mandatory" [BITP-877][BIT-234]
 * improved workflow progress display [Epic BITP-834][BIT-193,237] 
-  * Replaced the workflow progress bar with an "Elapsed time" column
+  * Replaced the workflow progress bar with an "Elapsed time" column that is updated every 10 seconds.
   * Clicking on workflow status for an “In Progress” workflow opens a “Workflow Progress” dialog displaying a vertical status tracker showing the sequence of workflow steps, which ones are complete and which one is currently running.
   * The status field in the workflow progress dialog displays more detail for the currently executing workflow element (e.g. current Job status for a Synthesis element execution).
   * added columns for workflow “modified date”, “last run date”. These are hidden by default but the user can enable them if desired.
   * if there is a workflow execution error, the workflow status dialog shows an error status for that step that failed. Error details are displayed at the bottom of the dialog
 * fixed issue "Update Audit hint message" [BITP-903][BIT-144]
-* fixed issue "update Replica product info link on signin page" [BITP-920]. Changed that Replica product link to https://replica-analytics.com/solutions/
+* fixed issue "update Replica product info link on signin page" [BITP-920]. Changed the Replica product link to https://replica-analytics.com/solutions/
 * fixed issue "Select Operation not able to handle whitespace in row matching string" [BITP-853][BIT-219]
 * fixed issue "The input options dropdown menu in the script block should be alphabetized to match the order of the preview" [BITP-885]
 * fixed issue "Restrict Workflow Canvas to allow only one Synthesis operator." [BITP-901][BIT-188]
