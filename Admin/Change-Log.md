@@ -15,7 +15,7 @@ To check the build version of Bitnobi that you are currently using:
   * Clicking on workflow status for an “In Progress” workflow opens a “Workflow Progress” dialog displaying a vertical status tracker showing the sequence of workflow steps, which ones are complete and which one is currently running.
   * The status field in the workflow progress dialog displays more detail for the currently executing workflow element (e.g. current Job status for a Synthesis element execution).
   * added columns for workflow “modified date”, “last run date”. These are hidden by default but the user can enable them if desired.
-  * if there is a workflow execution error, the workflow status dialog shows an error status for that step that failed. Error details are displayed at the bottom of the dialog
+  * if there is a workflow execution error, the workflow status dialog shows an error status for the step that failed. Error details are displayed at the bottom of the dialog
 * fixed issue "Update Audit hint message" [BITP-903][BIT-144]
 * fixed issue "update Replica product info link on signin page" [BITP-920]. Changed the Replica product link to https://replica-analytics.com/solutions/
 * fixed issue "Select Operation not able to handle whitespace in row matching string" [BITP-853][BIT-219]
