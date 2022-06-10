@@ -16,7 +16,7 @@ The Bitnobi UI displays lists of Workflows, Policies, Reports and Esports that y
 ### Workflows List
 In addition to the common properties, Workflow List displays properties for:
 * **Expiry Date** - when the result set for this workflow will expire.
-* **Last Modified Date** - (hidden by default) when the workflow was lated modified.
+* **Last Modified Date** - (hidden by default) when the workflow was last modified.
 * **Last Execution Date** - (hidden by default) when the workflow was last run.
 * **Elapsed Time** - How long the workflow took run in HH:MM:SS format. For workflows in progress, the elased time is updated every 10 seconds.
 * **Status** - status of workflow: `Ready`, `Completed`, `Error while executing`, `Expired`, `Local workflow in progress`, `Queued for execution`, `Stopped`. 
