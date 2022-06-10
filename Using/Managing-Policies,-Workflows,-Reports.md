@@ -19,7 +19,7 @@ In addition to the common properties, Workflow List displays properties for:
 * **Last Modified Date** - (hidden by default) when the workflow was lated modified.
 * **Last Execution Date** - (hidden by default) when the workflow was last run.
 * **Elapsed Time** - How long the workflow took run in HH:MM:SS format. For workflows in progress, the elased time is updated every 10 seconds.
-* **Status** - status of workflow: Ready, Completed, Error while executing. Expired, Local workflow in progress, Queued for execution, Stopped. 
+* **Status** - status of workflow: `Ready`, `Completed`, `Error while executing`, `Expired`, `Local workflow in progress`, `Queued for execution`, `Stopped`. 
 When a workflow expires, its result set is deleted and its status will remain Expired until you run it again to re-create the result set. 
 When the user requests a workflow to be run, it is placed in a first-in-first-out queue waiting for the next available Worker process to execute it. It remains in Queued for execution status until it starts running.
 Clicking on the workflow status field for an “In Progress” workflow opens the Workflow Progress dialog displaying a vertical list showing the sequence of workflow steps, which ones are complete and which one is currently running. 
