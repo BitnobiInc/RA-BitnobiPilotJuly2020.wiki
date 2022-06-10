@@ -24,7 +24,6 @@ When a workflow expires, its result set is deleted and its status will remain Ex
 When the user requests a workflow to be run, it is placed in a first-in-first-out queue waiting for the next available Worker process to execute it. It remains in Queued for execution status until it starts running.
 Clicking on the workflow status field for an “In Progress” workflow opens the Workflow Progress dialog displaying a vertical list showing the sequence of workflow steps, which ones are complete and which one is currently running. 
 If there is a workflow execution error, an error status is shown for the step that failed. Error details are then displayed at the bottom of the dialog.
-* **Progress** - displays a progress bar for workflow execution. If a workflow has not been run, displays an empty bar.
 * **Options** - These include:
   * `Open` - opens the Workflow Canvas Editor
   * `Edit` - allows the workflow name, description, tags and expiry date to be changed
