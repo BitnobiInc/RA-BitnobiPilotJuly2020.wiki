@@ -14,11 +14,11 @@ To check the build version of Bitnobi that you are currently using:
 * fixed "add a "Sampling method" dropdown in the Synthesis Plan > Variables dialog" [BITP-918][BIT-243]
 * Add user expiry field to bulk-user-create command [BITP-978]. You may want to update the "~/ra-bitnobi/tools" directory with the latest
 sample file and commands. This can be done while the ra-bitnobi containers are running:
-`
+```
 cd ~/ra-bitnobi
 rm -rf tools
 docker cp ra-bitnobi-backend:/home/Bitnobi-V1/hostScripts/tools .
-`
+```
 
 ***
 
