@@ -49,14 +49,16 @@ Bitnobi will not allow creating duplicate usernames. If one of the rows in the .
 
 Here are the contents of a sample .csv file:
 ```
-firstName,lastName,email,username,password,attr_1,value_1,attr_2,value_2,attr_3,value_3,attr_4,value_4
-Fred,Flintsone,fred.flintstone@bedrock.com,fflintstone,test1234,organization,Slate quarry,department,rocks
+firstName,lastName,email,username,password,expiryDate,attr_1,value_1,attr_2,value_2
+Fred,Flintsone,fred.flintstone@bedrock.com,fflintstone,test1234,2022/06/14,organization,Slate quarry,department,rocks
 First, Last,
-Barney,Rubble,barney.rubble@bedrock.com,barney,test1234,organization,Slate quarry,,
+Barney,Rubble,barney.rubble@bedrock.com,barney,test1234,,organization,Slate quarry,,
 ```
 
 Note that the 3rd line in this case is missing the username. This line will be ignored.
 This example contains only two of the four possible attribute name/value pairs. If you leave an attribute name blank, it will be ignored.
+The expiryDate field can contain a date (YYYY/MM/DD) after which the user account will be changed to "inactive" state.
+Leaving the expiryDate blank will allow that user to remain active until the admin changes its state via the UI.
 
 The `list-users.sh` command is useful for checking which users already exist, and then verifying which users were created during a bulk create.
 
