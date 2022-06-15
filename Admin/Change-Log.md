@@ -6,6 +6,15 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Wednesday June 15, 2022; FE:0.8.1; BE:0.8.1 built from developer branch**
+* modified Bitnobi start and stop scripts to work with new "docker compose" [BITP-984]
+* set Auto expiration for a new user[BITP-359][BIT-23]
+* Implemented a calendar for user expiry date. [BITP-921]
+* fixed "health status tab should display ReplicaSynthesis icon" [BITP-902][BIT-146]
+* fixed "add a "Sampling method" dropdown in the Synthesis Plan > Variables dialog" [BITP-918][BIT-243]
+
+***
+
 **Tuesday June 7, 2022; FE:0.8.0; BE:0.8.0 built from developer branch**
 * fixed issue "Local element allows selecting workflow in Ready state." [BITP-886]
 * fixed issue "'Select a Delimiter or Type Custom' box showing in red color after clicking on it" [BITP-896][BIT-242]
