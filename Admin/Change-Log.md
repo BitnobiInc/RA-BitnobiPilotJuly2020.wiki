@@ -12,6 +12,7 @@ To check the build version of Bitnobi that you are currently using:
 * Implemented a calendar for user expiry date. [BITP-921]
 * fixed "health status tab should display ReplicaSynthesis icon" [BITP-902][BIT-146]
 * fixed "add a "Sampling method" dropdown in the Synthesis Plan > Variables dialog" [BITP-918][BIT-243]
+* fixed "execution time set to zero when workflow hits an error" [BITP-983][BIT-193]
 * Add user expiry field to bulk-user-create command [BITP-978]. You may want to update the "~/ra-bitnobi/tools" directory with the latest
 sample file and commands. This can be done while the ra-bitnobi containers are running:
 ```
