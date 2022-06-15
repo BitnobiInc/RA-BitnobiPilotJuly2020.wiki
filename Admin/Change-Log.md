@@ -9,11 +9,16 @@ To check the build version of Bitnobi that you are currently using:
 **Wednesday June 15, 2022; FE:0.8.1; BE:0.8.1 built from developer branch**
 * modified Bitnobi start and stop scripts to work with new "docker compose" [BITP-984]
 * set Auto expiration for a new user[BITP-359][BIT-23]
-* adde
 * Implemented a calendar for user expiry date. [BITP-921]
 * fixed "health status tab should display ReplicaSynthesis icon" [BITP-902][BIT-146]
 * fixed "add a "Sampling method" dropdown in the Synthesis Plan > Variables dialog" [BITP-918][BIT-243]
-* Add user expiry field to bulk-user-create command [BITP-978]
+* Add user expiry field to bulk-user-create command [BITP-978]. You may want to update the "~/ra-bitnobi/tools" directory with the latest
+sample file and commands. This can be done while the ra-bitnobi containers are running:
+`
+cd ~/ra-bitnobi
+rm -rf tools
+docker cp ra-bitnobi-backend:/home/Bitnobi-V1/hostScripts/tools .
+`
 
 ***
 
