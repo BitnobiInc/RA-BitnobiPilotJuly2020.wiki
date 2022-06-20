@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Monday June 20, 2022; FE:0.8.2; BE:0.8.2 built from developer branch**
+* fixed "Error editing user attributes in UI" BITP-985. An unexpected side effect of adding an new expiryDate element to the user object was an API validation failure after editing user attributes and attempting to save. This is now fixed.
+
+***
+
 **Wednesday June 15, 2022; FE:0.8.1; BE:0.8.1 built from developer branch**
 * modified Bitnobi start and stop scripts to work with new "docker compose" [BITP-984]
 * set Auto expiration for a new user[BITP-359][BIT-23]
