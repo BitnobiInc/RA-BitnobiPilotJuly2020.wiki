@@ -6,8 +6,14 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Wednesday June 22, 2022; FE:0.8.3; BE:0.8.3 built from developer branch**
+* updated User Management section of Admin manual to describe the new user expiry date feature (https://github.com/BitnobiInc/RA-BitnobiPilotJuly2020/wiki/User-Management#set-an-expiry-date-for-a-user).
+
+***
+
 **Monday June 20, 2022; FE:0.8.2; BE:0.8.2 built from developer branch**
 * fixed "Error editing user attributes in UI" BITP-985. An unexpected side effect of adding an new expiryDate element to the user object was an API validation failure after editing user attributes and attempting to save. This is now fixed.
+* updated command line tools section of Admin manual to describe the new expiry date feature for `bulk-create-user.sh` command (https://github.com/BitnobiInc/RA-BitnobiPilotJuly2020/wiki/Command-Line-Tools#bulk-user-create-command)
 
 ***
 
