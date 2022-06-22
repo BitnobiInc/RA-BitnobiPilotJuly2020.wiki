@@ -9,6 +9,8 @@ To check the build version of Bitnobi that you are currently using:
 **Wednesday June 22, 2022; FE:0.8.3; BE:0.8.3 built from developer branch**
 * updated User Management section of Admin manual to describe the new user expiry date feature (https://github.com/BitnobiInc/RA-BitnobiPilotJuly2020/wiki/User-Management#set-an-expiry-date-for-a-user).
 * added new Deployment Diagram to Deployment manual (https://github.com/BitnobiInc/RA-BitnobiPilotJuly2020/wiki/Deployment-Diagram)
+* fixed "old workflows display misleading elapsed time values" [BITP-980] [BIT- ]. At Bitnobi startup, we search for the workflow execution blocks that do not have the new format introduced in 0.8.0 and set their Elapsed Time to 0.
+* Add environment variable for frequency of polling for user expiry [BITP-979]. At startup Bitnobi checks environment variable EXPIRE_USER_SERVER_POLLING_INTERVAL_SEC to set the polling period in seconds. If not specified a 10 second interval is used. Updated Admin manual section on Backend configuration ( https://github.com/BitnobiInc/RA-BitnobiPilotJuly2020/wiki/Backend-Configuration )
 
 ***
 
