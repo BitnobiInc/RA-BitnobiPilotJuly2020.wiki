@@ -8,6 +8,7 @@ To check the build version of Bitnobi that you are currently using:
 
 **Wednesday June 22, 2022; FE:0.8.3; BE:0.8.3 built from developer branch**
 * updated User Management section of Admin manual to describe the new user expiry date feature (https://github.com/BitnobiInc/RA-BitnobiPilotJuly2020/wiki/User-Management#set-an-expiry-date-for-a-user).
+* added new Deployment Diagram to Deployment manual (https://github.com/BitnobiInc/RA-BitnobiPilotJuly2020/wiki/Deployment-Diagram)
 
 ***
 
