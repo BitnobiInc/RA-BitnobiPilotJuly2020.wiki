@@ -75,20 +75,22 @@ These let the Bitnobi backend know how to connect to MongoDB.
 
 | Variable name | Description | Default value |
 |---|---|---|
-| APP_BASE_URL | The URL used in a browser to access the Bitnobi UI. Used by Bitnobi when composing password reset link. |  |
-| BITNOBI_CONSOLE_LEVEL | Controls the logging level for backend processes. Normally set to 'info' but other values are 'debug', 'error', 'warning' |  |
-| NODE_ENV | Sets the operating mode of the backend. Must be set to 'production' in a normal deployment. Other modes are used during development and testing. |  |
-| SCRIPT_IMAGE| docker image name used by backend to execute python and R code for Script workflow element. |  |
-| FAILED_LOGON_LOCKDOWN_THRESHOLD | User account will be disabled after a number of failed signin attempts | 4 |
 | APP_ACCESS_TOKEN_EXPIRY | JSON web token expiry time in seconds.  | (60 * 5)  i.e. 5 minutes |
+| APP_BASE_URL | The URL used in a browser to access the Bitnobi UI. Used by Bitnobi when composing password reset link. |  |
+| APP_MAX_FILE_UPLOAD_SIZE_MBYTES | Maximum file size in Mbytes for uploading | 25 |
+| APP_PASSWORD_HISTORY_THRESHOLD | Number of old password to be kept in history for NO-PASSWORD-REUSE policy | 12 |
 | APP_REFRESH_TOKEN_EXPIRY | JSON web token is auto-refreshed until refresh token expires. Value is in seconds. | (60 * 60 * 24) i.e. 24 Hours |
+| BITNOBI_CONSOLE_LEVEL | Controls the logging level for backend processes. Normally set to 'info' but other values are 'debug', 'error', 'warning' |  |
 | BITNOBI_UPLOAD_PATH | path in backend container for holding uploaded files for Importer element. | /External/uploads |
 | BITNOBI_USE_LINUX_USERNAME_RULES | when defined Bitnobi will enforce linux username rules when a new user is created. This means that usernames must start with a lowercase or underscore, followed by zero to thirty alphanumeric characters | undefined |
-| SOCKET_PATH | path to docker socket in backend container. | /var/run/docker.sock |
-| APP_PASSWORD_HISTORY_THRESHOLD | Number of old password to be kept in history for NO-PASSWORD-REUSE policy | 12 |
-| APP_MAX_FILE_UPLOAD_SIZE_MBYTES | Maximum file size in Mbytes for uploading | 25 |
+| DATA_MANAGEMENT_SERVER_POLLING_INTERVAL_MSEC| sets how often that Bitnobi polls the workflow result set expiry date. Value is specified in milliseconds| 9000 mSec|
+|EXPIRE_USER_POLLING_INTERVAL_SEC |sets how often that Bitnobi polls the user expiry date. Value is specified in seconds | |
+| FAILED_LOGON_LOCKDOWN_THRESHOLD | User account will be disabled after a number of failed signin attempts | 4 |
+| NODE_ENV | Sets the operating mode of the backend. Must be set to 'production' in a normal deployment. Other modes are used during development and testing. |  10 seconds|
 | MEMORY_USE_LOGGING| Set to true to log memory use during workflow execution. | false |
 | MEMORY_USE_LOGGING_PERIOD_MSEC| sets the period in MSec for memory use logging. | 30000 |
+| SCRIPT_IMAGE| docker image name used by backend to execute python and R code for Script workflow element. |  |
+| SOCKET_PATH | path to docker socket in backend container. | /var/run/docker.sock |
 
 
 ***
