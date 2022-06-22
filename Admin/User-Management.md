@@ -10,6 +10,15 @@ The admin has the power to enable or disable a user at any time. When a user is 
 2. click "Options" beside the target user, then select or unselect the "Enabled" checkbox
 3. click “Save” when prompted to confirm the change
 
+### Set an Expiry Date for a User
+The admin can set an expiry date for a user. 
+Once the expiry date passes, Bitnobi will automatically mark this user as “Inactive”. 
+By default the expiry date field is blank (i.e. never expires). 
+Once an expiry date has been set, it can be update as required but cannot be deleted. The steps for setting expiry date are:
+1. in the "Admin" section, go to the "User Attributes Management" page,
+2. click "Options" beside the target user, then select or unselect the "Enabled" checkbox 
+3. click “Save” when prompted to confirm the change
+
 ### User Attributes
 User attributes determine which resources and datasets that a user can access through matching policies. Attributes and values can be chosen and configured to suit the setup of any organization. Some common attributes include organization, role, department, project, etc. 
 
