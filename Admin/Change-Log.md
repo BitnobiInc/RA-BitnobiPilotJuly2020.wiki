@@ -9,7 +9,8 @@ To check the build version of Bitnobi that you are currently using:
 **Monday July 11, 2022; FE:0.8.7; BE:0.8.7 built from developer branch**
 * implemented "add additional User Content input parameter to Re-identification Risk block" [BITP-1023][BIT-247]
 * fixed Data Transfer to JupyterHub to support larger files [BITP-734]
-* 
+* fixed "GroupBy: Move column over and allow for more column title room." [BITP-963]
+
 ***
 
 **Monday June 27, 2022; FE:0.8.4; BE:0.8.4 built from developer branch**
