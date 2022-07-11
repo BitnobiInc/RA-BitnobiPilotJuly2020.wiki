@@ -6,6 +6,12 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Monday July 11, 2022; FE:0.8.7; BE:0.8.7 built from developer branch**
+* implemented "add additional User Content input parameter to Re-identification Risk block" [BITP-1023][BIT-247]
+* fixed Data Transfer to JupyterHub to support larger files [BITP-734]
+* 
+***
+
 **Monday June 27, 2022; FE:0.8.4; BE:0.8.4 built from developer branch**
 * fixed "Data Transfer to JupyterHub adds extra comma on every 20th line of .csv file." [BITP-995]
 
