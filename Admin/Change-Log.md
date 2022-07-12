@@ -9,7 +9,7 @@ To check the build version of Bitnobi that you are currently using:
 **Monday July 11, 2022; FE:0.8.7; BE:0.8.7 built from developer branch**
 * implemented "add additional User Content input parameter to Re-identification Risk block" [BITP-1023][BIT-247]
 * fixed Data Transfer to JupyterHub to support larger files [BITP-734]. Previously this was limited to about 10 MB. 
-We found a JupyterHub extension that allows a file to be uploaded in “chunks” with through multiple API calls.
+We found a JupyterHub extension that allows a file to be uploaded in “chunks” using multiple API calls per file.
 Tested by uploading a MEDIUMFILE.csv result set (350 MB).
 
 ***
