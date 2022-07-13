@@ -6,6 +6,14 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Tuesday July 12, 2022; FE:0.8.8; BE:0.8.7 built from developer branch**
+* fixed "Select Sampling Method should be populated from Variables response" [BITP-1024][BIT-243]. 
+The previous implementation "hard wired" the values for the "Select Sampling Method" dropdown list in Synthesis Plan > Variables.
+This is now populated dynamically from the `setting_properties.values_allowed` array returned in the rs-api call 
+to `GET /v1/jobs/{job_id}/synthesis-variables`. 
+
+***
+
 **Monday July 11, 2022; FE:0.8.7; BE:0.8.7 built from developer branch**
 * implemented "add additional User Content input parameter to Re-identification Risk block" [BITP-1023][BIT-247]
 * fixed Data Transfer to JupyterHub to support larger files [BITP-734]. Previously this was limited to about 10 MB. 
