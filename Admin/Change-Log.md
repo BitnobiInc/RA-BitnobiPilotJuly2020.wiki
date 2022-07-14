@@ -6,6 +6,12 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Wednesday July 13, 2022; FE:0.8.9; BE:0.8.9 built from developer branch**
+* updated base images for ra-bitnobi-backend and ra-bitnobi-frontend to reduce Snyk vulnerabilities.
+* fixed "Synthesis should create fake preview if input fails validation" [BITP-900][BIT-213]
+
+***
+
 **Tuesday July 12, 2022; FE:0.8.8; BE:0.8.7 built from developer branch**
 * fixed "Select Sampling Method should be populated from Variables response" [BITP-1024][BIT-243]. 
 The previous implementation "hard wired" the values for the "Select Sampling Method" dropdown list in Synthesis Plan > Variables.
