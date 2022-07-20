@@ -6,6 +6,12 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Wednesday July 20, 2022; FE:0.8.9-hf1; BE:0.8.9-hf1 built from replica-synthesis-2.3 branch**
+* fix for "entitites.name in uploaded synthesis plan does not match cell.id" [BITP-1026, BIT-249]
+* fix for description text for "Audit" and "Result" blocks in Workflow Canvas [BIT-252, 253]
+
+***
+
 **Wednesday July 13, 2022; FE:0.8.9; BE:0.8.9 built from developer branch**
 * updated base images for ra-bitnobi-backend and ra-bitnobi-frontend to reduce Snyk vulnerabilities.
 * fixed "Synthesis should create fake preview if input fails validation" [BITP-900][BIT-213]
