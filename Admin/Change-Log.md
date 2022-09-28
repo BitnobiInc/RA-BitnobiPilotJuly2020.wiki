@@ -6,6 +6,14 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Wednesday September 28, 2022; FE:0.8.9-hf3; BE:0.8.9-hf3 built from replica-synthesis-2.4 branch**
+* added a button in the UI Data Transfer section to Download Logs [BITP-1073]. 
+This button is visible only to admin users and downloads a text file containing the last 100 lines from each log file. 
+The number of lines can be adjusted with the new environment variable `BITNOBI_LOG_REPORT_LAST_NUM_LINES`. 
+* fixed issue "Data Transfer for utility report should only show sources that have utility reports" [BITP-1070][BIT-267]. 
+
+***
+
 **Thursday July 28, 2022; FE:0.8.9-hf2; BE:0.8.9-hf2 built from replica-synthesis-2.3 branch**
 * hid the "Number of preview rows" field for the Simulator configuration dialog. [BIT-265]
 
