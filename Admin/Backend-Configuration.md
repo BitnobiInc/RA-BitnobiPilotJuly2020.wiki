@@ -81,6 +81,7 @@ These let the Bitnobi backend know how to connect to MongoDB.
 | APP_PASSWORD_HISTORY_THRESHOLD | Number of old password to be kept in history for NO-PASSWORD-REUSE policy | 12 |
 | APP_REFRESH_TOKEN_EXPIRY | JSON web token is auto-refreshed until refresh token expires. Value is in seconds. | (60 * 60 * 24) i.e. 24 Hours |
 | BITNOBI_CONSOLE_LEVEL | Controls the logging level for backend processes. Normally set to 'info' but other values are 'debug', 'error', 'warning' |  |
+| BITNOBI_LOG_REPORT_LAST_NUM_LINES | Number of lines from the end of each logfile to include in "Download Logs" report | 100 |
 | BITNOBI_UPLOAD_PATH | path in backend container for holding uploaded files for Importer element. | /External/uploads |
 | BITNOBI_USE_LINUX_USERNAME_RULES | when defined Bitnobi will enforce linux username rules when a new user is created. This means that usernames must start with a lowercase or underscore, followed by zero to thirty alphanumeric characters | undefined |
 | DATA_MANAGEMENT_SERVER_POLLING_INTERVAL_MSEC| sets how often that Bitnobi polls the workflow result set expiry date. Value is specified in milliseconds| 9000 mSec|
