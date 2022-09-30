@@ -7,7 +7,7 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Friday September 30, 2022; FE:0.8.9-hf3; BE:0.8.9-hf3 built from replica-synthesis-2.4 branch**
-* fixed behaviour of "Last Execution Date" column in Workflow section [BITP-1074][BIT-264]. Still working on the "Last Modified Date" column issues.
+* fixed behaviour of "Last Execution Date" column in Workflow section [BITP-1074][BIT-264]. If a workflow has not been run successfully, the "Last Execution Date" will be displayed as "---". Still working on the "Last Modified Date" column issues.
 * added a button in the UI Data Transfer section to Download Logs [BITP-1073]. 
 This button is visible only to admin users and downloads a text file containing the last 100 lines from each log file. 
 The number of lines can be adjusted with the new environment variable `BITNOBI_LOG_REPORT_LAST_NUM_LINES`. 
