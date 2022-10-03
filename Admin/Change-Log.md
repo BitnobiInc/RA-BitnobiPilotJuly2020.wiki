@@ -7,7 +7,7 @@ To check the build version of Bitnobi that you are currently using:
 ***
 
 **Monday October 3, 2022; FE:0.8.9-hf4; BE:0.8.9-hf4 built from replica-synthesis-2.4 branch**
-* fixed workflow canvas save behaviour to update the "Last Modified Date" column in Workflow section [BITP-1074][BIT-264]. 
+* fixed workflow canvas save behaviour to update the "Last Modified Date" property of the workflow [BITP-1074][BIT-264]. Previously saving the workflow canvas did not update the modified date.
 * fixed issue "If the description in the workflow list is too largem it pushes the other fields off the screen" [BITP-1048]. Modified the Workflows list display to truncate the "name" and "description" columns after 25 characters. Editing the workflow properties displays the complete "name" and "description" strings.
 
 ***
