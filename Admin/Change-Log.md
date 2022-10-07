@@ -5,6 +5,10 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 
 ***
+**Friday October 7, 2022; FE:0.8.9-hf4; BE:0.8.9-hf5 built from replica-synthesis-2.4 branch**
+* fixed issue "workflow with synthesis fails intermittently on edit and run" [BITP-1068][BIT-268]. Problem was caused by a temporary file used for the Synthesis block in the workflow editor preview data generation conflicting with a file name used during workflow execution. These files now have different names.
+
+***
 
 **Monday October 3, 2022; FE:0.8.9-hf4; BE:0.8.9-hf4 built from replica-synthesis-2.4 branch**
 * fixed workflow canvas save behaviour to update the "Last Modified Date" property of the workflow [BITP-1074][BIT-264]. Previously saving the workflow canvas did not update the modified date.
