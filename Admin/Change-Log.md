@@ -5,6 +5,11 @@ To check the build version of Bitnobi that you are currently using:
 * Click on the user icon in the upper right hand corner of the UI and select About App. This will pop up a dialog box with version details. 
 
 ***
+
+**Friday October 7, 2022; FE:0.8.9-hf4; BE:0.8.9-hf5 built from replica-synthesis-2.4 branch**
+* the previous fix for issue [BITP-1068][BIT-268] was causing ReplicaSynthesis validation errors when the synthesis plan file name did not match the input file name. Reverted the input file name workflow editor preview data generation to previous scheme, but moved the temporary file clean up to happen before preview data is returned to the UI. This fixes the file name validation issue.
+
+***
 **Friday October 7, 2022; FE:0.8.9-hf4; BE:0.8.9-hf5 built from replica-synthesis-2.4 branch**
 * fixed issue "workflow with synthesis fails intermittently on edit and run" [BITP-1068][BIT-268]. Problem was caused by a temporary file used for the Synthesis block in the workflow editor preview data generation conflicting with a file name used during workflow execution. These files now have different names.
 
