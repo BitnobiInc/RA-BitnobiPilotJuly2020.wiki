@@ -6,7 +6,7 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
-**Friday October 7, 2022; FE:0.8.9-hf4; BE:0.8.9-hf5 built from replica-synthesis-2.4 branch**
+**Friday October 7, 2022; FE:0.8.9-hf4; BE:0.8.9-hf6 built from replica-synthesis-2.4 branch**
 * the previous fix for issue [BITP-1068][BIT-268] was causing ReplicaSynthesis validation errors when the synthesis plan file name did not match the input file name. Reverted the input file name workflow editor preview data generation to previous scheme, but moved the temporary file clean up to happen before preview data is returned to the UI. This fixes the file name validation issue.
 
 ***
