@@ -6,10 +6,16 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
-**Friday October 7, 2022; FE:0.8.9-hf4; BE:0.8.9-hf6 built from replica-synthesis-2.4 branch**
+**Friday October 14, 2022; FE:0.8.9-hf4; BE:0.8.9-hf7 built from replica-synthesis-2.4 branch**
+* the previous fix for issue [BITP-1068][BIT-268] that deleted the temporary files before sending Preview Data to Synthesis block still resulted in the Synthesis input file being deleted during workflow execution on Joy's server. For some inexplicable reason the file deletion is being delayed by many seconds. Instead of renaming the input file for Synthesis Preview Data generation, we now put in a new temporary folder so that the name in the synthesis_plan file will still match the input file name. This temporary folder is not used during Workflow execution so this should fix the “ENOENT: no such file or directory“ error.
+
+***
+
+**Wednesday October 12, 2022; FE:0.8.9-hf4; BE:0.8.9-hf6 built from replica-synthesis-2.4 branch**
 * the previous fix for issue [BITP-1068][BIT-268] was causing ReplicaSynthesis validation errors when the synthesis plan file name did not match the input file name. Reverted the input file name workflow editor preview data generation to previous scheme, but moved the temporary file clean up to happen before preview data is returned to the UI. This fixes the file name validation issue.
 
 ***
+
 **Friday October 7, 2022; FE:0.8.9-hf4; BE:0.8.9-hf5 built from replica-synthesis-2.4 branch**
 * fixed issue "workflow with synthesis fails intermittently on edit and run" [BITP-1068][BIT-268]. Problem was caused by a temporary file used for the Synthesis block in the workflow editor preview data generation conflicting with a file name used during workflow execution. These files now have different names.
 
