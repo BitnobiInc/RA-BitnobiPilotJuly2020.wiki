@@ -6,6 +6,11 @@ To check the build version of Bitnobi that you are currently using:
 
 ***
 
+**Thursday October 20, 2022; FE:0.8.9-hf5; BE:0.8.9-hf7 built from replica-synthesis-2.4 branch**
+* fixed a defect that allowed a workflow to be edited while still running [BITP-1069]. Certain editing operations while the workflow is running could cause unexpected failures if any underlying files (e.g. uploaded .csv, uploaded synthesis plan, etc.) are modified. In previous releases Bitnobi had a test that prevented this action, but this was accidentally removed while reworking the Workflow List display.
+
+***
+
 **Friday October 14, 2022; FE:0.8.9-hf4; BE:0.8.9-hf7 built from replica-synthesis-2.4 branch**
 * the previous fix for issue [BITP-1068][BIT-268] that deleted the temporary files before sending Preview Data to Synthesis block still resulted in the Synthesis input file being deleted during workflow execution on Joy's server. For some inexplicable reason the file deletion is being delayed by many seconds. Instead of renaming the input file for Synthesis Preview Data generation, we now put in a new temporary folder so that the name in the synthesis_plan file will still match the input file name. This temporary folder is not used during Workflow execution so this should fix the “ENOENT: no such file or directory“ error.
 
